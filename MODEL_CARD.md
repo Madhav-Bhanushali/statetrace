@@ -1,7 +1,5 @@
 ---
-license: other
-license_name: statetrace-all-rights-reserved
-license_link: https://github.com/Madhav-Bhanushali/statetrace/blob/main/LICENSE
+license: apache-2.0
 base_model: Qwen/Qwen3.5-0.8B
 datasets:
 - HuggingFaceFW/fineweb-edu
@@ -111,4 +109,4 @@ Attribution graphs built with these transcoders on 42 short prompts have a mean 
 }
 ```
 
-**License:** all rights reserved (see the [LICENSE](https://github.com/Madhav-Bhanushali/statetrace/blob/main/LICENSE)). Using these weights needs prior written permission from the author; open an issue on the GitHub repo to ask. The file format follows circuit-tracer (MIT).
+Licensed under the Apache License 2.0. If you redistribute these weights, keep the [NOTICE](https://github.com/Madhav-Bhanushali/statetrace/blob/main/NOTICE) with its attribution. The file format follows circuit-tracer (MIT).

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use statetrace or its transcoders, please cite it as below."
+title: "statetrace: Exact Circuit Tracing for Hybrid Linear-Attention Language Models"
+type: software
+authors:
+  - family-names: Bhanushali
+    given-names: Madhav
+repository-code: "https://github.com/Madhav-Bhanushali/statetrace"
+url: "https://huggingface.co/Fealtyy/statetrace-qwen3.5-0.8b-transcoders"
+license: Apache-2.0
+version: 0.0.1
+date-released: 2026-11-16
+keywords:
+  - interpretability
+  - mechanistic interpretability
+  - circuit tracing
+  - attribution graphs
+  - transcoders
+  - linear attention
+  - Gated DeltaNet

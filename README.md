@@ -182,4 +182,4 @@ tests/            107 tests (exactness, linearity, circuit-tracer agreement, fai
 - Gated DeltaNet: Yang, Kautz and Hatamizadeh, *Gated Delta Networks: Improving Mamba2 with Delta Rule* (ICLR 2025).
 - Models: Qwen3.5 and Qwen3 by the Qwen team. Qwen3 transcoders: `mwhanna/qwen3-0.6b-transcoders-lowl0`.
 
-**License:** all rights reserved. You may read the code and cite this work, but any other use (running, copying, modifying, redistributing, or using the transcoders) needs prior written permission; open an issue to ask. Third-party parts keep their own MIT licenses; see [LICENSE](LICENSE).
+Licensed under the [Apache License 2.0](LICENSE). If you redistribute this work, keep the [NOTICE](NOTICE) file. Third-party parts keep their own MIT licenses. To cite this work, use the entry above or the "Cite this repository" button ([CITATION.cff](CITATION.cff)).

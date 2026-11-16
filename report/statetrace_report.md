@@ -1,6 +1,6 @@
 # Circuit Tracing Through Recurrent State: Exact Attribution Graphs for Hybrid Linear-Attention Language Models
 
-*Draft, 2026-11-16. Authors: TODO. All numbers come from `results/` in the statetrace repository; `scripts/check_readme_numbers.py` checks the README copies of them.*
+*Draft, 2026-11-16. Author: Madhav Bhanushali. All numbers come from `results/` in the statetrace repository; `scripts/check_readme_numbers.py` checks the README copies of them.*
 
 ## Abstract
 
@@ -30,7 +30,7 @@ Attribution graphs (Ameisen et al., 2025; Lindsey et al., 2025) build a *replace
 
 The replacement model is linear in the residual stream. Its direct effects between features, token embeddings, error nodes and logits therefore form an exact, additive graph. The open implementation, circuit-tracer, supports pure-attention transformers.
 
-Hybrid architectures are now common among open models. Examples include Qwen3.5 and Qwen3-Next (Gated DeltaNet), Kimi Linear, Nemotron-H and Falcon-H1 (TODO: verify the architecture of each). Their recurrent layers have no attention pattern to freeze, and to our knowledge no attribution-graph tooling exists for them. Two questions follow:
+Hybrid architectures are now common among open models. Examples include Qwen3-Next and Qwen3.5 (Gated DeltaNet interleaved with gated attention, roughly 3:1; Qwen Team, 2025, 2026), Kimi Linear (Kimi Delta Attention, a channel-wise-gated refinement of Gated DeltaNet, interleaved 3:1 with MLA; Kimi Team, 2025), Nemotron-H (Mamba-2 layers with a few self-attention layers; NVIDIA, 2025) and Falcon-H1 (attention and Mamba-2 heads in parallel within each block; Falcon-LLM Team, 2025). Their recurrent layers have no attention pattern to freeze, and to our knowledge no attribution-graph tooling exists for them. Two questions follow:
 - Can the method be extended exactly, rather than by gradient approximation?
 - Do hybrids route information differently from pure-attention models?
 
@@ -198,7 +198,7 @@ Feature influence by layer is highest in the first three GDN layers (0.12, 0.08 
 
 At head level, we decompose each mixer's write to the answer position by source position (`experiments/gdn_head_contrib.py`, exact under the frozen linear map). The largest single write from " Eiff" is attention L19 H1 (0.36), then GDN L20 H4 (0.28) and GDN L17 H12 (0.14). The GDN contribution is spread over many heads. L20 H4's effective attention keeps a persistent " Eiff" column across the rest of the context (Figure d).
 
-**Sink caveat.** Many GDN heads put large effective weight on positions 0–1: the prepended token and the first content token. In 2 of the 4 two-hop prompts, at least 84% of the influence in the ten strongest cross-position edges starts at those positions. Part of the "long-range GDN" mass is therefore sink-like, not content retrieval. A version of §6.2 that excludes positions 0–1 is TODO.
+**Sink caveat.** Many GDN heads put large effective weight on positions 0–1: the prepended token and the first content token. In 2 of the 4 two-hop prompts, at least 84% of the influence in the ten strongest cross-position edges starts at those positions. We therefore recomputed the exact path split with every edge sourced at positions 0–1 removed (`experiments/sink_paths.py`; `results/qwen35_sinks/`). On two-hop prompts the far (≥ 4 tokens) GDN-only mass is barely affected: 0.236 → 0.225, against 0.034 → 0.038 for attention-only, or 0.0125 vs 0.0063 per layer, and GDN leads on all 4 prompts. Only 21% of far GDN-only mass on these prompts starts at a sink: the top edges are sink-heavy, but the long tail of content-sourced edges carries most of the mass. On induction prompts attention leads per layer once sinks are removed (0.0128 vs 0.0059). Across all 42 prompts sinks matter more (56% of far GDN-only mass vs 44% for attention), and without them the two mixer types carry about equal far mass per layer (0.0047 vs 0.0040).
 
 ### 6.4 Faithfulness
 
@@ -220,13 +220,12 @@ At head level, we decompose each mixer's write to the answer position by source 
 - **Transcoder confound.** The two models use different transcoders, differing in training data, width, sparsity and activation function. Replacement score, error mass and faithfulness differences cannot be attributed to the architecture without training matched transcoders for Qwen3. Doing so is the most important next experiment.
 - **Unequal layer counts.** Totals are dominated by the 18:6 ratio, so we report per-layer numbers alongside them.
 - **Per-layer allocation is heuristic** for paths that cross several mixers. The three-way split in §2.4 is exact.
-- **Sink positions** (§6.3).
 - **Scale.** One hybrid model at 0.8B parameters; prompts of at most 27 tokens; 50 ablations per prompt on 14 prompts. Long contexts, where a recurrent state should matter most, are untested.
 - **Per-layer transcoders only.** Cross-layer transcoders would likely lower error mass. Features are not yet auto-interpreted.
 
 ## 8. Related work
 
-- **Attribution graphs and transcoders.** Ameisen et al. (2025) and Lindsey et al. (2025) introduce attribution graphs with cross-layer transcoders. Dunefsky, Chlenski & Nanda (2024) introduce transcoders for circuit analysis. circuit-tracer (TODO: authors and citation) provides the open implementation and the viewer we reuse.
+- **Attribution graphs and transcoders.** Ameisen et al. (2025) and Lindsey et al. (2025) introduce attribution graphs with cross-layer transcoders. Dunefsky, Chlenski & Nanda (2024) introduce transcoders for circuit analysis. circuit-tracer (Hanna, Piotrowski, Lindsey & Ameisen, 2025) provides the open implementation and the viewer we reuse.
 - **Sparse dictionaries.**
   - Sparse autoencoders: Bricken et al. (2023); Cunningham et al. (2024).
   - TopK and AuxK: Gao et al. (2024).
@@ -239,27 +238,34 @@ At head level, we decompose each mixer's write to the answer position by source 
   - Gated DeltaNet: Yang, Kautz & Hatamizadeh (2025).
 
   Our closed form is the per-sequence (single-chunk) form of the WY/UT representation those papers use for chunkwise training.
-- **Implicit attention in recurrent models.** Ali, Zimerman & Wolf (2024, *The Hidden Attention of Mamba Models*) and follow-up work (TODO: Zimerman et al., unified implicit attention for gated linear RNNs) express Mamba-style layers as data-dependent attention matrices for attribution and visualisation. They do not build feature-level attribution graphs or check exactness against a linearised model.
+- **Implicit attention in recurrent models.** Ali, Zimerman & Wolf (2025, *The Hidden Attention of Mamba Models*) and Zimerman, Ali & Wolf (2025), who extend the view to gated linear RNNs such as RWKV and Griffin, express Mamba-style layers as data-dependent attention matrices for attribution and visualisation. They do not build feature-level attribution graphs or check exactness against a linearised model.
 - **Interpretability of recurrent and hybrid LMs.** Paulo, Marshall & Belrose (2024) transfer transformer interpretability methods to RNNs. Sen Sharma, Atkinson & Bau (2024) locate factual associations in Mamba.
 - **Mechanisms.** Induction heads: Olsson et al. (2022). Attention sinks: Xiao et al. (2024).
 
 ## References
 
-- Ali, A., Zimerman, I., & Wolf, L. (2024). The Hidden Attention of Mamba Models. arXiv:2403.01590. (TODO: venue)
+- Ali, A., Zimerman, I., & Wolf, L. (2025). The Hidden Attention of Mamba Models. ACL 2025 (Long Papers), 1516–1534. arXiv:2403.01590.
 - Ameisen, E., Lindsey, J., et al. (2025). Circuit Tracing: Revealing Computational Graphs in Language Models. Transformer Circuits Thread.
 - Bricken, T., et al. (2023). Towards Monosemanticity: Decomposing Language Models With Dictionary Learning. Transformer Circuits Thread.
 - Bussmann, B., Leask, P., & Nanda, N. (2024). BatchTopK Sparse Autoencoders. arXiv:2412.06410.
 - Cunningham, H., Ewart, A., Riggs, L., Huben, R., & Sharkey, L. (2024). Sparse Autoencoders Find Highly Interpretable Features in Language Models. ICLR.
 - Dunefsky, J., Chlenski, P., & Nanda, N. (2024). Transcoders Find Interpretable LLM Feature Circuits. NeurIPS.
+- Falcon-LLM Team (2025). Falcon-H1: A Family of Hybrid-Head Language Models Redefining Efficiency and Performance. arXiv:2507.22448.
 - Gao, L., et al. (2024). Scaling and Evaluating Sparse Autoencoders. arXiv:2406.04093.
+- Hanna, M., Piotrowski, M., Lindsey, J., & Ameisen, E. (2025). Circuit-Tracer: A New Library for Finding Feature Circuits. BlackboxNLP 2025, 239–249.
 - Katharopoulos, A., Vyas, A., Pappas, N., & Fleuret, F. (2020). Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention. ICML.
+- Kimi Team (2025). Kimi Linear: An Expressive, Efficient Attention Architecture. arXiv:2510.26692.
 - Lindsey, J., et al. (2025). On the Biology of a Large Language Model. Transformer Circuits Thread.
+- NVIDIA (2025). Nemotron-H: A Family of Accurate and Efficient Hybrid Mamba-Transformer Models. arXiv:2504.03624.
 - Olsson, C., et al. (2022). In-context Learning and Induction Heads. Transformer Circuits Thread.
 - Paulo, G., Marshall, T., & Belrose, N. (2024). Does Transformer Interpretability Transfer to RNNs? arXiv:2404.05971.
-- Qwen Team (2025). Qwen3 Technical Report. arXiv:2505.09388. Qwen3.5: TODO (model card / report).
+- Qwen Team (2025). Qwen3 Technical Report. arXiv:2505.09388.
+- Qwen Team (2025). Qwen3-Next. Qwen blog, September 2025.
+- Qwen Team (2026). Qwen3.5: Towards Native Multimodal Agents. Qwen / Alibaba Cloud blog, February 2026. No technical report has been published; architecture details follow the model cards.
 - Rajamanoharan, S., et al. (2024). Jumping Ahead: Improving Reconstruction Fidelity with JumpReLU Sparse Autoencoders. arXiv:2407.14435.
 - Schlag, I., Irie, K., & Schmidhuber, J. (2021). Linear Transformers Are Secretly Fast Weight Programmers. ICML.
 - Sen Sharma, A., Atkinson, D., & Bau, D. (2024). Locating and Editing Factual Associations in Mamba. COLM.
 - Xiao, G., Tian, Y., Chen, B., Han, S., & Lewis, M. (2024). Efficient Streaming Language Models with Attention Sinks. ICLR.
 - Yang, S., Wang, B., Zhang, Y., Shen, Y., & Kim, Y. (2024). Parallelizing Linear Transformers with the Delta Rule over Sequence Length. NeurIPS.
 - Yang, S., Kautz, J., & Hatamizadeh, A. (2025). Gated Delta Networks: Improving Mamba2 with Delta Rule. ICLR.
+- Zimerman, I., Ali, A., & Wolf, L. (2025). Explaining Modern Gated-Linear RNNs via a Unified Implicit Attention Formulation. ICLR 2025. arXiv:2405.16504.
