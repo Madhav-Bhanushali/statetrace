@@ -1,21 +1,45 @@
-MIT License
+statetrace: Proprietary License (All Rights Reserved)
 
-Copyright (c) 2026 statetrace contributors
+Copyright (c) 2026 Madhav Bhanushali. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This repository and everything in it, including source code, trained
+transcoder weights, figures, results, documentation and the technical report
+(together, "the Software"), is the property of the copyright holder.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Permission required. You may not use, copy, modify, merge, publish,
+   distribute, sublicense, sell, or create derivative works of the Software, in
+   whole or in part, without prior written permission from the copyright
+   holder. This includes running the Software, training or fine-tuning models
+   with it or on its outputs, and including it in other software, datasets,
+   papers or services.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Viewing only. The Software is publicly visible so that it can be read and
+   evaluated. Viewing the source on the hosting platform, and the limited
+   actions that the platform's own terms of service require (such as viewing
+   and forking within the platform), do not grant any other rights.
+
+3. Citation. Referring to or citing this work in academic writing is allowed
+   and encouraged. Please use the citation given in README.md.
+
+4. Requesting permission. To request permission, open an issue at
+   https://github.com/Madhav-Bhanushali/statetrace or contact the copyright
+   holder through their GitHub profile. Permission is valid only if it is given
+   in writing.
+
+5. Third-party components. Some files are adapted from or include third-party
+   work under their own licenses. Those licenses still apply to those parts
+   and are not replaced by this license:
+   - src/statetrace/frontend/assets/: attribution-graphs frontend, MIT License,
+     Copyright (c) 2025 Anthropic. See src/statetrace/frontend/assets/LICENSE.
+   - Graph format, pruning and export code adapted from circuit-tracer, MIT
+     License, Copyright (c) 2024 Michael Hanna and Mateusz Piotrowski. See
+     src/statetrace/frontend/LICENSE-circuit-tracer.
+   - The transcoders are trained on activations of Qwen/Qwen3.5-0.8B (Apache
+     License 2.0) using FineWeb-Edu (ODC-By 1.0). The terms of those works
+     continue to apply.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+   EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.

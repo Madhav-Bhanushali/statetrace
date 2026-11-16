@@ -4,7 +4,7 @@ version = "0.0.1"
 description = "Circuit tracing (attribution graphs) for hybrid linear-attention language models such as Qwen3.5 (Gated DeltaNet)."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "Proprietary (all rights reserved)" }
 dependencies = ["torch>=2.4", "transformers>=5.0", "safetensors", "einops", "numpy", "tqdm"]
 
 [project.optional-dependencies]
