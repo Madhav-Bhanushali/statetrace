@@ -1,0 +1,22 @@
+[project]
+name = "statetrace"
+version = "0.0.1"
+description = "Circuit tracing (attribution graphs) for hybrid linear-attention language models such as Qwen3.5 (Gated DeltaNet)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["torch>=2.4", "transformers>=5.0", "safetensors", "einops", "numpy", "tqdm"]
+
+[project.optional-dependencies]
+train = ["datasets", "zstandard"]
+dev = ["pytest", "matplotlib", "scipy"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+statetrace = ["frontend/assets/**/*"]

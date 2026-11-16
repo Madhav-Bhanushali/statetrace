@@ -1,0 +1,10 @@
+[
+ {"slug":"factual","category":"factual recall","prompt":"Fact: the capital of France is"},
+ {"slug":"twohop","category":"two-hop recall","prompt":"Fact: the capital of the country where the Colosseum stands is"},
+ {"slug":"antonym","category":"antonym","prompt":"The opposite of \"hot\" is \""},
+ {"slug":"arith","category":"arithmetic","prompt":"1+2=3, 2+3=5, 3+4="},
+ {"slug":"induction","category":"induction/copying","prompt":"blorp fenk dax ulo blorp fenk dax"},
+ {"slug":"french","category":"multilingual","prompt":"English: dog. French: chien. English: water. French:"},
+ {"slug":"agree","category":"subject-verb agreement","prompt":"The keys to the old cabinet in the corner of the room"},
+ {"slug":"dallas","category":"two-hop (Austin)","prompt":"Fact: the capital of the state containing Houston is"}
+]

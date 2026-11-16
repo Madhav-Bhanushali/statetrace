@@ -1,0 +1,247 @@
+{
+ "per_prompt": [
+  {
+   "direct": {
+    "spearman": 0.10271308523409364,
+    "pearson": 0.8210005827740874,
+    "sign": 0.58
+   },
+   "total": {
+    "spearman": 0.5031932773109244,
+    "pearson": 0.42818148326635785,
+    "sign": 0.74
+   },
+   "spearman_total_vs_demeaned": 0.5031932773109244,
+   "spearman_direct_vs_demeaned": 0.10271308523409364,
+   "sign_total_vs_demeaned": 0.74,
+   "spearman_total_vs_logprob": 0.5273949579831932,
+   "input": "<|im_end|>Fact: the capital of France is",
+   "top_token": 12095,
+   "base": {
+    "logit": 17.651660919189453,
+    "demeaned": 19.772624969482422,
+    "logprob": -0.3492324650287628
+   },
+   "n_ablated": 50,
+   "n_last_pos": 16,
+   "n_tokens": 8,
+   "graph": "runs/reference/qwen3-0.6b/factual.pt",
+   "seconds": 0.832484245300293
+  },
+  {
+   "direct": {
+    "spearman": -0.21555822328931573,
+    "pearson": -0.6970674963482478,
+    "sign": 0.54
+   },
+   "total": {
+    "spearman": -0.07063625450180072,
+    "pearson": -0.1696460331852461,
+    "sign": 0.5
+   },
+   "spearman_total_vs_demeaned": -0.07063625450180072,
+   "spearman_direct_vs_demeaned": -0.21555822328931573,
+   "sign_total_vs_demeaned": 0.5,
+   "spearman_total_vs_logprob": -0.19798319327731093,
+   "input": "<|im_end|>Fact: the capital of the country where the Colosseum stands is",
+   "top_token": 264,
+   "base": {
+    "logit": 15.084271430969238,
+    "demeaned": 15.938931465148926,
+    "logprob": -1.5772134065628052
+   },
+   "n_ablated": 50,
+   "n_last_pos": 25,
+   "n_tokens": 16,
+   "graph": "runs/reference/qwen3-0.6b/twohop.pt",
+   "seconds": 0.8295273780822754
+  },
+  {
+   "direct": {
+    "spearman": 0.333109243697479,
+    "pearson": 0.8751683553711737,
+    "sign": 0.64
+   },
+   "total": {
+    "spearman": 0.3471308523409364,
+    "pearson": 0.5727949889676577,
+    "sign": 0.9
+   },
+   "spearman_total_vs_demeaned": 0.3471308523409364,
+   "spearman_direct_vs_demeaned": 0.333109243697479,
+   "sign_total_vs_demeaned": 0.9,
+   "spearman_total_vs_logprob": 0.27884753901560627,
+   "input": "<|im_end|>The opposite of \"hot\" is \"",
+   "top_token": 87072,
+   "base": {
+    "logit": 24.720766067504883,
+    "demeaned": 25.746572494506836,
+    "logprob": -0.025644298642873764
+   },
+   "n_ablated": 50,
+   "n_last_pos": 30,
+   "n_tokens": 9,
+   "graph": "runs/reference/qwen3-0.6b/antonym.pt",
+   "seconds": 0.765681266784668
+  },
+  {
+   "direct": {
+    "spearman": -0.04518607442977191,
+    "pearson": 0.496907939256552,
+    "sign": 0.54
+   },
+   "total": {
+    "spearman": 0.2564705882352941,
+    "pearson": 0.2614705626637676,
+    "sign": 0.76
+   },
+   "spearman_total_vs_demeaned": 0.2564705882352941,
+   "spearman_direct_vs_demeaned": -0.04518607442977191,
+   "sign_total_vs_demeaned": 0.76,
+   "spearman_total_vs_logprob": 0.2200720288115246,
+   "input": "<|im_end|>1+2=3, 2+3=5, 3+4=",
+   "top_token": 22,
+   "base": {
+    "logit": 20.179407119750977,
+    "demeaned": 21.773351669311523,
+    "logprob": -0.22341425716876984
+   },
+   "n_ablated": 50,
+   "n_last_pos": 16,
+   "n_tokens": 19,
+   "graph": "runs/reference/qwen3-0.6b/arith.pt",
+   "seconds": 0.8285360336303711
+  },
+  {
+   "direct": {
+    "spearman": -0.004561824729891957,
+    "pearson": 0.13734388101912023,
+    "sign": 0.48
+   },
+   "total": {
+    "spearman": 0.3217767106842737,
+    "pearson": 0.3625277023178168,
+    "sign": 0.66
+   },
+   "spearman_total_vs_demeaned": 0.3217767106842737,
+   "spearman_direct_vs_demeaned": -0.004561824729891957,
+   "sign_total_vs_demeaned": 0.66,
+   "spearman_total_vs_logprob": 0.2656902761104442,
+   "input": "<|im_end|>blorp fenk dax ulo blorp fenk dax",
+   "top_token": 8557,
+   "base": {
+    "logit": 16.766361236572266,
+    "demeaned": 17.195749282836914,
+    "logprob": -0.29626578092575073
+   },
+   "n_ablated": 50,
+   "n_last_pos": 10,
+   "n_tokens": 15,
+   "graph": "runs/reference/qwen3-0.6b/induction.pt",
+   "seconds": 0.8266735076904297
+  },
+  {
+   "direct": {
+    "spearman": -0.024825930372148863,
+    "pearson": 0.6183989898468648,
+    "sign": 0.54
+   },
+   "total": {
+    "spearman": 0.037791116446578635,
+    "pearson": 0.42741539551608715,
+    "sign": 0.56
+   },
+   "spearman_total_vs_demeaned": 0.037791116446578635,
+   "spearman_direct_vs_demeaned": -0.024825930372148863,
+   "sign_total_vs_demeaned": 0.56,
+   "spearman_total_vs_logprob": 0.014741896758703481,
+   "input": "<|im_end|>English: dog. French: chien. English: water. French:",
+   "top_token": 3015,
+   "base": {
+    "logit": 14.47885799407959,
+    "demeaned": 15.089198112487793,
+    "logprob": -1.5929574966430664
+   },
+   "n_ablated": 50,
+   "n_last_pos": 20,
+   "n_tokens": 16,
+   "graph": "runs/reference/qwen3-0.6b/french.pt",
+   "seconds": 0.8294923305511475
+  },
+  {
+   "direct": {
+    "spearman": 0.1872268907563025,
+    "pearson": 0.47441920677871763,
+    "sign": 0.56
+   },
+   "total": {
+    "spearman": 0.16773109243697482,
+    "pearson": 0.3242161390954723,
+    "sign": 0.6
+   },
+   "spearman_total_vs_demeaned": 0.16773109243697482,
+   "spearman_direct_vs_demeaned": 0.1872268907563025,
+   "sign_total_vs_demeaned": 0.6,
+   "spearman_total_vs_logprob": 0.2026890756302521,
+   "input": "<|im_end|>The keys to the old cabinet in the corner of the room",
+   "top_token": 11,
+   "base": {
+    "logit": 15.574153900146484,
+    "demeaned": 16.26470184326172,
+    "logprob": -1.8514552116394043
+   },
+   "n_ablated": 50,
+   "n_last_pos": 35,
+   "n_tokens": 13,
+   "graph": "runs/reference/qwen3-0.6b/agree.pt",
+   "seconds": 0.8214702606201172
+  },
+  {
+   "direct": {
+    "spearman": 0.01128451380552221,
+    "pearson": -0.5051096488088784,
+    "sign": 0.46
+   },
+   "total": {
+    "spearman": -0.02319327731092437,
+    "pearson": -0.1887676465992981,
+    "sign": 0.44
+   },
+   "spearman_total_vs_demeaned": -0.02319327731092437,
+   "spearman_direct_vs_demeaned": 0.01128451380552221,
+   "sign_total_vs_demeaned": 0.44,
+   "spearman_total_vs_logprob": -0.14717887154861947,
+   "input": "<|im_end|>Fact: the capital of the state containing Houston is",
+   "top_token": 279,
+   "base": {
+    "logit": 15.132640838623047,
+    "demeaned": 15.317168235778809,
+    "logprob": -1.3159846067428589
+   },
+   "n_ablated": 50,
+   "n_last_pos": 28,
+   "n_tokens": 11,
+   "graph": "runs/reference/qwen3-0.6b/dallas.pt",
+   "seconds": 0.7755477428436279
+  }
+ ],
+ "pooled": {
+  "direct": {
+   "spearman": 0.06414490090563066,
+   "pearson": 0.6825854222671357,
+   "sign": 0.5425
+  },
+  "total": {
+   "spearman": 0.2992979956124726,
+   "pearson": 0.23174809271570848,
+   "sign": 0.645
+  },
+  "spearman_total_vs_demeaned": 0.2992979956124726,
+  "spearman_direct_vs_demeaned": 0.06414490090563066,
+  "sign_total_vs_demeaned": 0.645,
+  "spearman_total_vs_logprob": 0.13094650591566195,
+  "n": 400,
+  "frac_last_pos": 0.45
+ },
+ "top_k": 50
+}

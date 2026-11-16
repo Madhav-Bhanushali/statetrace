@@ -1,0 +1,2925 @@
+{
+ "criteria": "Qwen3.5-0.8B top-1 in accepted set with p>=0.3",
+ "n_candidates": 95,
+ "selected": [
+  {
+   "category": "factual",
+   "prompt": "The author of Romeo and Juliet is William",
+   "expected": [
+    "Shakespeare"
+   ],
+   "qwen35_0p8b": {
+    "top1": " Shakespeare",
+    "p_top1": 0.9860851764678955,
+    "correct": true,
+    "top5": [
+     [
+      " Shakespeare",
+      0.9861
+     ],
+     [
+      " Words",
+      0.0018
+     ],
+     [
+      " Blake",
+      0.0012
+     ],
+     [
+      " Sh",
+      0.0004
+     ],
+     [
+      " Cong",
+      0.0003
+     ]
+    ],
+    "n_tokens": 8
+   },
+   "qwen3_0p6b": {
+    "top1": " Shakespeare",
+    "p_top1": 0.9983044862747192,
+    "correct": true,
+    "top5": [
+     [
+      " Shakespeare",
+      0.9983
+     ],
+     [
+      " Sh",
+      0.0007
+     ],
+     [
+      " Blake",
+      0.0
+     ],
+     [
+      ".",
+      0.0
+     ],
+     [
+      ",",
+      0.0
+     ]
+    ],
+    "n_tokens": 8
+   }
+  },
+  {
+   "category": "factual",
+   "prompt": "Water is made of hydrogen and",
+   "expected": [
+    "oxygen"
+   ],
+   "qwen35_0p8b": {
+    "top1": " oxygen",
+    "p_top1": 0.9272760152816772,
+    "correct": true,
+    "top5": [
+     [
+      " oxygen",
+      0.9273
+     ],
+     [
+      " chlorine",
+      0.008
+     ],
+     [
+      " carbon",
+      0.0063
+     ],
+     [
+      " helium",
+      0.0053
+     ],
+     [
+      " nitrogen",
+      0.0049
+     ]
+    ],
+    "n_tokens": 6
+   },
+   "qwen3_0p6b": {
+    "top1": " oxygen",
+    "p_top1": 0.9947920441627502,
+    "correct": true,
+    "top5": [
+     [
+      " oxygen",
+      0.9948
+     ],
+     [
+      " carbon",
+      0.0008
+     ],
+     [
+      " Oxygen",
+      0.0008
+     ],
+     [
+      " hydro",
+      0.0003
+     ],
+     [
+      " water",
+      0.0003
+     ]
+    ],
+    "n_tokens": 6
+   }
+  },
+  {
+   "category": "factual",
+   "prompt": "The Eiffel Tower is located in the city of",
+   "expected": [
+    "Paris"
+   ],
+   "qwen35_0p8b": {
+    "top1": " Paris",
+    "p_top1": 0.46890172362327576,
+    "correct": true,
+    "top5": [
+     [
+      " Paris",
+      0.4689
+     ],
+     [
+      "\n",
+      0.0712
+     ],
+     [
+      "<|im_end|>",
+      0.0329
+     ],
+     [
+      " **",
+      0.0316
+     ],
+     [
+      " the",
+      0.0287
+     ]
+    ],
+    "n_tokens": 10
+   },
+   "qwen3_0p6b": {
+    "top1": " Paris",
+    "p_top1": 0.9118826985359192,
+    "correct": true,
+    "top5": [
+     [
+      " Paris",
+      0.9119
+     ],
+     [
+      " New",
+      0.005
+     ],
+     [
+      " the",
+      0.0046
+     ],
+     [
+      " Chicago",
+      0.0045
+     ],
+     [
+      " Saint",
+      0.004
+     ]
+    ],
+    "n_tokens": 11
+   }
+  },
+  {
+   "category": "factual",
+   "prompt": "The currency of Japan is the",
+   "expected": [
+    "yen",
+    "Yen"
+   ],
+   "qwen35_0p8b": {
+    "top1": " yen",
+    "p_top1": 0.4459328055381775,
+    "correct": true,
+    "top5": [
+     [
+      " yen",
+      0.4459
+     ],
+     [
+      " Yen",
+      0.1793
+     ],
+     [
+      " Japanese",
+      0.0736
+     ],
+     [
+      " J",
+      0.0469
+     ],
+     [
+      "\n",
+      0.0211
+     ]
+    ],
+    "n_tokens": 6
+   },
+   "qwen3_0p6b": {
+    "top1": " yen",
+    "p_top1": 0.8918560743331909,
+    "correct": true,
+    "top5": [
+     [
+      " yen",
+      0.8919
+     ],
+     [
+      " R",
+      0.0371
+     ],
+     [
+      " Japanese",
+      0.0126
+     ],
+     [
+      " Ren",
+      0.0078
+     ],
+     [
+      " J",
+      0.0058
+     ]
+    ],
+    "n_tokens": 6
+   }
+  },
+  {
+   "category": "antonym",
+   "prompt": "The opposite of big is",
+   "expected": [
+    "small",
+    "little"
+   ],
+   "qwen35_0p8b": {
+    "top1": " small",
+    "p_top1": 0.4590721130371094,
+    "correct": true,
+    "top5": [
+     [
+      " small",
+      0.4591
+     ],
+     [
+      " ______",
+      0.0472
+     ],
+     [
+      " ____",
+      0.043
+     ],
+     [
+      " what",
+      0.0394
+     ],
+     [
+      "\n\n",
+      0.0368
+     ]
+    ],
+    "n_tokens": 5
+   },
+   "qwen3_0p6b": {
+    "top1": " small",
+    "p_top1": 0.3803516924381256,
+    "correct": true,
+    "top5": [
+     [
+      " small",
+      0.3804
+     ],
+     [
+      " big",
+      0.063
+     ],
+     [
+      " what",
+      0.0445
+     ],
+     [
+      "...",
+      0.0387
+     ],
+     [
+      " a",
+      0.022
+     ]
+    ],
+    "n_tokens": 5
+   }
+  },
+  {
+   "category": "antonym",
+   "prompt": "The opposite of up is",
+   "expected": [
+    "down"
+   ],
+   "qwen35_0p8b": {
+    "top1": " down",
+    "p_top1": 0.5090588331222534,
+    "correct": true,
+    "top5": [
+     [
+      " down",
+      0.5091
+     ],
+     [
+      " ____",
+      0.0847
+     ],
+     [
+      " ______",
+      0.0364
+     ],
+     [
+      " ___",
+      0.0358
+     ],
+     [
+      " what",
+      0.0295
+     ]
+    ],
+    "n_tokens": 5
+   },
+   "qwen3_0p6b": {
+    "top1": " down",
+    "p_top1": 0.6612001657485962,
+    "correct": true,
+    "top5": [
+     [
+      " down",
+      0.6612
+     ],
+     [
+      " what",
+      0.0447
+     ],
+     [
+      " up",
+      0.0317
+     ],
+     [
+      "...",
+      0.0169
+     ],
+     [
+      " __",
+      0.0138
+     ]
+    ],
+    "n_tokens": 5
+   }
+  },
+  {
+   "category": "antonym",
+   "prompt": "The opposite of fast is",
+   "expected": [
+    "slow"
+   ],
+   "qwen35_0p8b": {
+    "top1": " slow",
+    "p_top1": 0.4790889620780945,
+    "correct": true,
+    "top5": [
+     [
+      " slow",
+      0.4791
+     ],
+     [
+      " ______",
+      0.0614
+     ],
+     [
+      "\n\n",
+      0.0513
+     ],
+     [
+      ":",
+      0.0487
+     ],
+     [
+      " what",
+      0.0296
+     ]
+    ],
+    "n_tokens": 5
+   },
+   "qwen3_0p6b": {
+    "top1": " slow",
+    "p_top1": 0.3415015935897827,
+    "correct": true,
+    "top5": [
+     [
+      " slow",
+      0.3415
+     ],
+     [
+      " what",
+      0.0464
+     ],
+     [
+      "...",
+      0.0461
+     ],
+     [
+      " ______",
+      0.0343
+     ],
+     [
+      " fast",
+      0.031
+     ]
+    ],
+    "n_tokens": 5
+   }
+  },
+  {
+   "category": "antonym",
+   "prompt": "The opposite of day is",
+   "expected": [
+    "night"
+   ],
+   "qwen35_0p8b": {
+    "top1": " night",
+    "p_top1": 0.31324276328086853,
+    "correct": true,
+    "top5": [
+     [
+      " night",
+      0.3132
+     ],
+     [
+      " ______",
+      0.0837
+     ],
+     [
+      " ____",
+      0.0707
+     ],
+     [
+      ":",
+      0.0393
+     ],
+     [
+      " what",
+      0.038
+     ]
+    ],
+    "n_tokens": 5
+   },
+   "qwen3_0p6b": {
+    "top1": " the",
+    "p_top1": 0.11545407027006149,
+    "correct": false,
+    "top5": [
+     [
+      " the",
+      0.1155
+     ],
+     [
+      " a",
+      0.0876
+     ],
+     [
+      " what",
+      0.0674
+     ],
+     [
+      "...",
+      0.0572
+     ],
+     [
+      " day",
+      0.0374
+     ]
+    ],
+    "n_tokens": 5
+   }
+  },
+  {
+   "category": "antonym",
+   "prompt": "hot -> cold, up -> down, big ->",
+   "expected": [
+    "small",
+    "little"
+   ],
+   "qwen35_0p8b": {
+    "top1": " small",
+    "p_top1": 0.9651153683662415,
+    "correct": true,
+    "top5": [
+     [
+      " small",
+      0.9651
+     ],
+     [
+      " tiny",
+      0.0047
+     ],
+     [
+      " little",
+      0.0043
+     ],
+     [
+      " big",
+      0.004
+     ],
+     [
+      " smaller",
+      0.0018
+     ]
+    ],
+    "n_tokens": 10
+   },
+   "qwen3_0p6b": {
+    "top1": " small",
+    "p_top1": 0.9492723941802979,
+    "correct": true,
+    "top5": [
+     [
+      " small",
+      0.9493
+     ],
+     [
+      " medium",
+      0.0095
+     ],
+     [
+      " big",
+      0.0067
+     ],
+     [
+      " light",
+      0.0062
+     ],
+     [
+      " little",
+      0.003
+     ]
+    ],
+    "n_tokens": 10
+   }
+  },
+  {
+   "category": "induction",
+   "prompt": "Alpha Bravo Kilo Delta Mango Alpha Bravo Kilo Delta",
+   "expected": [
+    "Mango"
+   ],
+   "qwen35_0p8b": {
+    "top1": " Mango",
+    "p_top1": 0.7505150437355042,
+    "correct": true,
+    "top5": [
+     [
+      " Mango",
+      0.7505
+     ],
+     [
+      "\n",
+      0.0351
+     ],
+     [
+      "\n\n",
+      0.0305
+     ],
+     [
+      " Alpha",
+      0.019
+     ],
+     [
+      " Delta",
+      0.0189
+     ]
+    ],
+    "n_tokens": 11
+   },
+   "qwen3_0p6b": {
+    "top1": " Mango",
+    "p_top1": 0.5281533002853394,
+    "correct": true,
+    "top5": [
+     [
+      " Mango",
+      0.5282
+     ],
+     [
+      "\n\n",
+      0.0581
+     ],
+     [
+      " -",
+      0.0424
+     ],
+     [
+      "\n",
+      0.0367
+     ],
+     [
+      " ",
+      0.0177
+     ]
+    ],
+    "n_tokens": 11
+   }
+  },
+  {
+   "category": "induction",
+   "prompt": "blorp fenk dax ulo blorp fenk dax",
+   "expected": [
+    "ulo"
+   ],
+   "qwen35_0p8b": {
+    "top1": " ulo",
+    "p_top1": 0.8815618753433228,
+    "correct": true,
+    "top5": [
+     [
+      " ulo",
+      0.8816
+     ],
+     [
+      " ul",
+      0.0365
+     ],
+     [
+      "\n\n",
+      0.0088
+     ],
+     [
+      "\n",
+      0.0073
+     ],
+     [
+      " u",
+      0.0041
+     ]
+    ],
+    "n_tokens": 11
+   },
+   "qwen3_0p6b": {
+    "top1": " ul",
+    "p_top1": 0.8186542987823486,
+    "correct": false,
+    "top5": [
+     [
+      " ul",
+      0.8187
+     ],
+     [
+      "\n\n",
+      0.0203
+     ],
+     [
+      "\n",
+      0.0134
+     ],
+     [
+      " bl",
+      0.006
+     ],
+     [
+      ",",
+      0.0039
+     ]
+    ],
+    "n_tokens": 14
+   }
+  },
+  {
+   "category": "induction",
+   "prompt": "red tree jump cloud red tree jump",
+   "expected": [
+    "cloud"
+   ],
+   "qwen35_0p8b": {
+    "top1": " cloud",
+    "p_top1": 0.6640397310256958,
+    "correct": true,
+    "top5": [
+     [
+      " cloud",
+      0.664
+     ],
+     [
+      "\n\n",
+      0.0444
+     ],
+     [
+      "\n",
+      0.0402
+     ],
+     [
+      " red",
+      0.0287
+     ],
+     [
+      " tree",
+      0.0188
+     ]
+    ],
+    "n_tokens": 7
+   },
+   "qwen3_0p6b": {
+    "top1": " cloud",
+    "p_top1": 0.6226320266723633,
+    "correct": true,
+    "top5": [
+     [
+      " cloud",
+      0.6226
+     ],
+     [
+      "\n\n",
+      0.0297
+     ],
+     [
+      "\n",
+      0.024
+     ],
+     [
+      " jump",
+      0.0215
+     ],
+     [
+      " -",
+      0.0151
+     ]
+    ],
+    "n_tokens": 7
+   }
+  },
+  {
+   "category": "multilingual",
+   "prompt": "English: water. French:",
+   "expected": [
+    "eau"
+   ],
+   "qwen35_0p8b": {
+    "top1": " eau",
+    "p_top1": 0.3357267379760742,
+    "correct": true,
+    "top5": [
+     [
+      " eau",
+      0.3357
+     ],
+     [
+      " water",
+      0.0946
+     ],
+     [
+      " Eau",
+      0.0544
+     ],
+     [
+      "\n",
+      0.0255
+     ],
+     [
+      " Water",
+      0.0189
+     ]
+    ],
+    "n_tokens": 6
+   },
+   "qwen3_0p6b": {
+    "top1": " water",
+    "p_top1": 0.1634000688791275,
+    "correct": false,
+    "top5": [
+     [
+      " water",
+      0.1634
+     ],
+     [
+      " e",
+      0.1299
+     ],
+     [
+      " \"",
+      0.0876
+     ],
+     [
+      " l",
+      0.0284
+     ],
+     [
+      "'eau",
+      0.0247
+     ]
+    ],
+    "n_tokens": 6
+   }
+  },
+  {
+   "category": "multilingual",
+   "prompt": "English: house. Spanish:",
+   "expected": [
+    "casa"
+   ],
+   "qwen35_0p8b": {
+    "top1": " casa",
+    "p_top1": 0.6805638074874878,
+    "correct": true,
+    "top5": [
+     [
+      " casa",
+      0.6806
+     ],
+     [
+      " Casa",
+      0.0523
+     ],
+     [
+      "\n",
+      0.0174
+     ],
+     [
+      " house",
+      0.012
+     ],
+     [
+      "\n\n",
+      0.0113
+     ]
+    ],
+    "n_tokens": 6
+   },
+   "qwen3_0p6b": {
+    "top1": " casa",
+    "p_top1": 0.24194654822349548,
+    "correct": true,
+    "top5": [
+     [
+      " casa",
+      0.2419
+     ],
+     [
+      " Casa",
+      0.0467
+     ],
+     [
+      " \"",
+      0.0238
+     ],
+     [
+      " ed",
+      0.0234
+     ],
+     [
+      " c",
+      0.0204
+     ]
+    ],
+    "n_tokens": 6
+   }
+  },
+  {
+   "category": "multilingual",
+   "prompt": "English: bread. French:",
+   "expected": [
+    "pain"
+   ],
+   "qwen35_0p8b": {
+    "top1": " pain",
+    "p_top1": 0.3592526912689209,
+    "correct": true,
+    "top5": [
+     [
+      " pain",
+      0.3593
+     ],
+     [
+      " le",
+      0.0241
+     ],
+     [
+      "\n",
+      0.018
+     ],
+     [
+      " pâte",
+      0.0163
+     ],
+     [
+      " Pain",
+      0.0126
+     ]
+    ],
+    "n_tokens": 6
+   },
+   "qwen3_0p6b": {
+    "top1": " \"",
+    "p_top1": 0.06436274945735931,
+    "correct": false,
+    "top5": [
+     [
+      " \"",
+      0.0644
+     ],
+     [
+      " b",
+      0.0532
+     ],
+     [
+      " bread",
+      0.0514
+     ],
+     [
+      " cro",
+      0.0444
+     ],
+     [
+      " le",
+      0.0393
+     ]
+    ],
+    "n_tokens": 6
+   }
+  },
+  {
+   "category": "agreement",
+   "prompt": "The bird flies and the birds",
+   "expected": [
+    "fly"
+   ],
+   "qwen35_0p8b": {
+    "top1": " fly",
+    "p_top1": 0.5114595890045166,
+    "correct": true,
+    "top5": [
+     [
+      " fly",
+      0.5115
+     ],
+     [
+      " are",
+      0.1048
+     ],
+     [
+      " do",
+      0.0244
+     ],
+     [
+      " sing",
+      0.0204
+     ],
+     [
+      ".",
+      0.0135
+     ]
+    ],
+    "n_tokens": 6
+   },
+   "qwen3_0p6b": {
+    "top1": " fly",
+    "p_top1": 0.6471940279006958,
+    "correct": true,
+    "top5": [
+     [
+      " fly",
+      0.6472
+     ],
+     [
+      " are",
+      0.1133
+     ],
+     [
+      " do",
+      0.0258
+     ],
+     [
+      " don",
+      0.0243
+     ],
+     [
+      " all",
+      0.0064
+     ]
+    ],
+    "n_tokens": 6
+   }
+  },
+  {
+   "category": "agreement",
+   "prompt": "The price of the apples",
+   "expected": [
+    "is",
+    "was"
+   ],
+   "qwen35_0p8b": {
+    "top1": " is",
+    "p_top1": 0.39116066694259644,
+    "correct": true,
+    "top5": [
+     [
+      " is",
+      0.3912
+     ],
+     [
+      " was",
+      0.0805
+     ],
+     [
+      " in",
+      0.0552
+     ],
+     [
+      " and",
+      0.0481
+     ],
+     [
+      ",",
+      0.0271
+     ]
+    ],
+    "n_tokens": 5
+   },
+   "qwen3_0p6b": {
+    "top1": " is",
+    "p_top1": 0.4193934500217438,
+    "correct": true,
+    "top5": [
+     [
+      " is",
+      0.4194
+     ],
+     [
+      " in",
+      0.1011
+     ],
+     [
+      " and",
+      0.0715
+     ],
+     [
+      " has",
+      0.0664
+     ],
+     [
+      " at",
+      0.0442
+     ]
+    ],
+    "n_tokens": 5
+   }
+  },
+  {
+   "category": "completion",
+   "prompt": "Roses are red, violets are",
+   "expected": [
+    "blue"
+   ],
+   "qwen35_0p8b": {
+    "top1": " blue",
+    "p_top1": 0.42119207978248596,
+    "correct": true,
+    "top5": [
+     [
+      " blue",
+      0.4212
+     ],
+     [
+      " red",
+      0.1918
+     ],
+     [
+      " violet",
+      0.1058
+     ],
+     [
+      " purple",
+      0.0964
+     ],
+     [
+      " pink",
+      0.0244
+     ]
+    ],
+    "n_tokens": 8
+   },
+   "qwen3_0p6b": {
+    "top1": " blue",
+    "p_top1": 0.9110981225967407,
+    "correct": true,
+    "top5": [
+     [
+      " blue",
+      0.9111
+     ],
+     [
+      " green",
+      0.0857
+     ],
+     [
+      " black",
+      0.0014
+     ],
+     [
+      " white",
+      0.0012
+     ],
+     [
+      " violet",
+      0.0003
+     ]
+    ],
+    "n_tokens": 9
+   }
+  },
+  {
+   "category": "completion",
+   "prompt": "Monday, Tuesday, Wednesday,",
+   "expected": [
+    "Thursday"
+   ],
+   "qwen35_0p8b": {
+    "top1": " Thursday",
+    "p_top1": 0.706615686416626,
+    "correct": true,
+    "top5": [
+     [
+      " Thursday",
+      0.7066
+     ],
+     [
+      " and",
+      0.1554
+     ],
+     [
+      "\n",
+      0.019
+     ],
+     [
+      " or",
+      0.0188
+     ],
+     [
+      " Friday",
+      0.0133
+     ]
+    ],
+    "n_tokens": 6
+   },
+   "qwen3_0p6b": {
+    "top1": " Thursday",
+    "p_top1": 0.640163004398346,
+    "correct": true,
+    "top5": [
+     [
+      " Thursday",
+      0.6402
+     ],
+     [
+      " and",
+      0.2364
+     ],
+     [
+      " Friday",
+      0.071
+     ],
+     [
+      " April",
+      0.011
+     ],
+     [
+      " ...",
+      0.0073
+     ]
+    ],
+    "n_tokens": 6
+   }
+  },
+  {
+   "category": "completion",
+   "prompt": "One, two, three, four,",
+   "expected": [
+    "five"
+   ],
+   "qwen35_0p8b": {
+    "top1": " five",
+    "p_top1": 0.8709169030189514,
+    "correct": true,
+    "top5": [
+     [
+      " five",
+      0.8709
+     ],
+     [
+      " and",
+      0.0397
+     ],
+     [
+      " or",
+      0.0151
+     ],
+     [
+      "\n",
+      0.0076
+     ],
+     [
+      " ...",
+      0.0066
+     ]
+    ],
+    "n_tokens": 8
+   },
+   "qwen3_0p6b": {
+    "top1": " five",
+    "p_top1": 0.933880627155304,
+    "correct": true,
+    "top5": [
+     [
+      " five",
+      0.9339
+     ],
+     [
+      " and",
+      0.0227
+     ],
+     [
+      " ...,",
+      0.0102
+     ],
+     [
+      " ...",
+      0.007
+     ],
+     [
+      " etc",
+      0.0044
+     ]
+    ],
+    "n_tokens": 8
+   }
+  },
+  {
+   "category": "completion",
+   "prompt": "January, February, March,",
+   "expected": [
+    "April"
+   ],
+   "qwen35_0p8b": {
+    "top1": " April",
+    "p_top1": 0.6766080856323242,
+    "correct": true,
+    "top5": [
+     [
+      " April",
+      0.6766
+     ],
+     [
+      " and",
+      0.2263
+     ],
+     [
+      " May",
+      0.014
+     ],
+     [
+      " etc",
+      0.0111
+     ],
+     [
+      " or",
+      0.009
+     ]
+    ],
+    "n_tokens": 6
+   },
+   "qwen3_0p6b": {
+    "top1": " April",
+    "p_top1": 0.840503454208374,
+    "correct": true,
+    "top5": [
+     [
+      " April",
+      0.8405
+     ],
+     [
+      " and",
+      0.1401
+     ],
+     [
+      " etc",
+      0.0061
+     ],
+     [
+      " May",
+      0.0034
+     ],
+     [
+      " ...,",
+      0.0025
+     ]
+    ],
+    "n_tokens": 6
+   }
+  },
+  {
+   "category": "arithmetic",
+   "prompt": "2+2=",
+   "expected": [
+    "4"
+   ],
+   "qwen35_0p8b": {
+    "top1": "4",
+    "p_top1": 0.38617655634880066,
+    "correct": true,
+    "top5": [
+     [
+      "4",
+      0.3862
+     ],
+     [
+      "5",
+      0.1283
+     ],
+     [
+      "2",
+      0.1133
+     ],
+     [
+      "1",
+      0.0851
+     ],
+     [
+      "0",
+      0.0275
+     ]
+    ],
+    "n_tokens": 4
+   },
+   "qwen3_0p6b": {
+    "top1": "4",
+    "p_top1": 0.29991796612739563,
+    "correct": true,
+    "top5": [
+     [
+      "4",
+      0.2999
+     ],
+     [
+      "3",
+      0.1152
+     ],
+     [
+      "2",
+      0.1031
+     ],
+     [
+      "5",
+      0.0654
+     ],
+     [
+      "?\n\n",
+      0.0628
+     ]
+    ],
+    "n_tokens": 4
+   }
+  },
+  {
+   "category": "arithmetic",
+   "prompt": "3+4=",
+   "expected": [
+    "7"
+   ],
+   "qwen35_0p8b": {
+    "top1": "7",
+    "p_top1": 0.5515458583831787,
+    "correct": true,
+    "top5": [
+     [
+      "7",
+      0.5515
+     ],
+     [
+      "1",
+      0.102
+     ],
+     [
+      "3",
+      0.0581
+     ],
+     [
+      "5",
+      0.0376
+     ],
+     [
+      "2",
+      0.0329
+     ]
+    ],
+    "n_tokens": 4
+   },
+   "qwen3_0p6b": {
+    "top1": "7",
+    "p_top1": 0.3224797248840332,
+    "correct": true,
+    "top5": [
+     [
+      "7",
+      0.3225
+     ],
+     [
+      "?\n\n",
+      0.1118
+     ],
+     [
+      "6",
+      0.0757
+     ],
+     [
+      "?\n",
+      0.0546
+     ],
+     [
+      "1",
+      0.0507
+     ]
+    ],
+    "n_tokens": 4
+   }
+  },
+  {
+   "category": "arithmetic",
+   "prompt": "5+3=",
+   "expected": [
+    "8"
+   ],
+   "qwen35_0p8b": {
+    "top1": "8",
+    "p_top1": 0.586670458316803,
+    "correct": true,
+    "top5": [
+     [
+      "8",
+      0.5867
+     ],
+     [
+      "3",
+      0.0899
+     ],
+     [
+      "1",
+      0.07
+     ],
+     [
+      "5",
+      0.0585
+     ],
+     [
+      "7",
+      0.0405
+     ]
+    ],
+    "n_tokens": 4
+   },
+   "qwen3_0p6b": {
+    "top1": "8",
+    "p_top1": 0.5876538753509521,
+    "correct": true,
+    "top5": [
+     [
+      "8",
+      0.5877
+     ],
+     [
+      "?\n\n",
+      0.1175
+     ],
+     [
+      "?\n",
+      0.0569
+     ],
+     [
+      " ",
+      0.0263
+     ],
+     [
+      " (",
+      0.021
+     ]
+    ],
+    "n_tokens": 4
+   }
+  },
+  {
+   "category": "arithmetic",
+   "prompt": "9-3=",
+   "expected": [
+    "6"
+   ],
+   "qwen35_0p8b": {
+    "top1": "6",
+    "p_top1": 0.6450045108795166,
+    "correct": true,
+    "top5": [
+     [
+      "6",
+      0.645
+     ],
+     [
+      "1",
+      0.1076
+     ],
+     [
+      "2",
+      0.0381
+     ],
+     [
+      "3",
+      0.0346
+     ],
+     [
+      "5",
+      0.032
+     ]
+    ],
+    "n_tokens": 4
+   },
+   "qwen3_0p6b": {
+    "top1": "?\n\n",
+    "p_top1": 0.3464021384716034,
+    "correct": false,
+    "top5": [
+     [
+      "?\n\n",
+      0.3464
+     ],
+     [
+      "?\n",
+      0.1287
+     ],
+     [
+      " ?\n\n",
+      0.0505
+     ],
+     [
+      " ",
+      0.0429
+     ],
+     [
+      "6",
+      0.0426
+     ]
+    ],
+    "n_tokens": 4
+   }
+  },
+  {
+   "category": "arithmetic",
+   "prompt": "6+7=1",
+   "expected": [
+    "3"
+   ],
+   "qwen35_0p8b": {
+    "top1": "3",
+    "p_top1": 0.8127631545066833,
+    "correct": true,
+    "top5": [
+     [
+      "3",
+      0.8128
+     ],
+     [
+      "2",
+      0.0592
+     ],
+     [
+      "1",
+      0.0353
+     ],
+     [
+      "0",
+      0.0187
+     ],
+     [
+      "4",
+      0.0147
+     ]
+    ],
+    "n_tokens": 5
+   },
+   "qwen3_0p6b": {
+    "top1": "4",
+    "p_top1": 0.46829754114151,
+    "correct": false,
+    "top5": [
+     [
+      "4",
+      0.4683
+     ],
+     [
+      "3",
+      0.1604
+     ],
+     [
+      "2",
+      0.0732
+     ],
+     [
+      "0",
+      0.0665
+     ],
+     [
+      "6",
+      0.0538
+     ]
+    ],
+    "n_tokens": 5
+   }
+  },
+  {
+   "category": "arithmetic",
+   "prompt": "1+1=",
+   "expected": [
+    "2"
+   ],
+   "qwen35_0p8b": {
+    "top1": "2",
+    "p_top1": 0.43379831314086914,
+    "correct": true,
+    "top5": [
+     [
+      "2",
+      0.4338
+     ],
+     [
+      "1",
+      0.2446
+     ],
+     [
+      "3",
+      0.0799
+     ],
+     [
+      "0",
+      0.0471
+     ],
+     [
+      "5",
+      0.0403
+     ]
+    ],
+    "n_tokens": 4
+   },
+   "qwen3_0p6b": {
+    "top1": "2",
+    "p_top1": 0.7722607254981995,
+    "correct": true,
+    "top5": [
+     [
+      "2",
+      0.7723
+     ],
+     [
+      "1",
+      0.0876
+     ],
+     [
+      "?\n\n",
+      0.0278
+     ],
+     [
+      "?\n",
+      0.0226
+     ],
+     [
+      "3",
+      0.0144
+     ]
+    ],
+    "n_tokens": 4
+   }
+  },
+  {
+   "category": "arithmetic",
+   "prompt": "1+2=3, 2+3=5, 3+4=",
+   "expected": [
+    "7"
+   ],
+   "qwen35_0p8b": {
+    "top1": "7",
+    "p_top1": 0.9851657152175903,
+    "correct": true,
+    "top5": [
+     [
+      "7",
+      0.9852
+     ],
+     [
+      "8",
+      0.0047
+     ],
+     [
+      "...",
+      0.0025
+     ],
+     [
+      "6",
+      0.0011
+     ],
+     [
+      "5",
+      0.0011
+     ]
+    ],
+    "n_tokens": 18
+   },
+   "qwen3_0p6b": {
+    "top1": "7",
+    "p_top1": 0.9406781196594238,
+    "correct": true,
+    "top5": [
+     [
+      "7",
+      0.9407
+     ],
+     [
+      "6",
+      0.0321
+     ],
+     [
+      "8",
+      0.0073
+     ],
+     [
+      "...",
+      0.0039
+     ],
+     [
+      "9",
+      0.0037
+     ]
+    ],
+    "n_tokens": 18
+   }
+  },
+  {
+   "category": "arithmetic",
+   "prompt": "12+5=",
+   "expected": [
+    "1"
+   ],
+   "qwen35_0p8b": {
+    "top1": "1",
+    "p_top1": 0.7798441648483276,
+    "correct": true,
+    "top5": [
+     [
+      "1",
+      0.7798
+     ],
+     [
+      "5",
+      0.0284
+     ],
+     [
+      "2",
+      0.0223
+     ],
+     [
+      "\n\n",
+      0.0216
+     ],
+     [
+      "7",
+      0.0188
+     ]
+    ],
+    "n_tokens": 5
+   },
+   "qwen3_0p6b": {
+    "top1": "1",
+    "p_top1": 0.3776296079158783,
+    "correct": true,
+    "top5": [
+     [
+      "1",
+      0.3776
+     ],
+     [
+      "?\n\n",
+      0.1775
+     ],
+     [
+      "?\n",
+      0.0962
+     ],
+     [
+      " (",
+      0.0576
+     ],
+     [
+      " ",
+      0.0369
+     ]
+    ],
+    "n_tokens": 5
+   }
+  },
+  {
+   "category": "twohop",
+   "prompt": "Fact: the Eiffel Tower is in Paris. Fact: Paris is in France. The Eiffel Tower is in the country of",
+   "expected": [
+    "France"
+   ],
+   "qwen35_0p8b": {
+    "top1": " France",
+    "p_top1": 0.9045223593711853,
+    "correct": true,
+    "top5": [
+     [
+      " France",
+      0.9045
+     ],
+     [
+      " Paris",
+      0.0264
+     ],
+     [
+      " the",
+      0.0171
+     ],
+     [
+      " which",
+      0.006
+     ],
+     [
+      "...",
+      0.0031
+     ]
+    ],
+    "n_tokens": 26
+   },
+   "qwen3_0p6b": {
+    "top1": " France",
+    "p_top1": 0.4171997308731079,
+    "correct": true,
+    "top5": [
+     [
+      " France",
+      0.4172
+     ],
+     [
+      " the",
+      0.3518
+     ],
+     [
+      " origin",
+      0.0527
+     ],
+     [
+      " which",
+      0.052
+     ],
+     [
+      " Europe",
+      0.013
+     ]
+    ],
+    "n_tokens": 28
+   }
+  },
+  {
+   "category": "twohop",
+   "prompt": "Fact: the capital of the country where the Colosseum stands is",
+   "expected": [
+    "Rome"
+   ],
+   "qwen35_0p8b": {
+    "top1": " Rome",
+    "p_top1": 0.5367878675460815,
+    "correct": true,
+    "top5": [
+     [
+      " Rome",
+      0.5368
+     ],
+     [
+      " the",
+      0.0886
+     ],
+     [
+      "\n",
+      0.0308
+     ],
+     [
+      "...",
+      0.0203
+     ],
+     [
+      " in",
+      0.0134
+     ]
+    ],
+    "n_tokens": 14
+   },
+   "qwen3_0p6b": {
+    "top1": " the",
+    "p_top1": 0.15249979496002197,
+    "correct": false,
+    "top5": [
+     [
+      " the",
+      0.1525
+     ],
+     [
+      " a",
+      0.1107
+     ],
+     [
+      " located",
+      0.048
+     ],
+     [
+      " called",
+      0.0479
+     ],
+     [
+      " in",
+      0.0416
+     ]
+    ],
+    "n_tokens": 15
+   }
+  },
+  {
+   "category": "twohop",
+   "prompt": "The currency used in the country whose capital is Tokyo is the Japanese",
+   "expected": [
+    "yen",
+    "Yen"
+   ],
+   "qwen35_0p8b": {
+    "top1": " Yen",
+    "p_top1": 0.6649261116981506,
+    "correct": true,
+    "top5": [
+     [
+      " Yen",
+      0.6649
+     ],
+     [
+      " yen",
+      0.3265
+     ],
+     [
+      " Y",
+      0.0013
+     ],
+     [
+      " dollar",
+      0.0009
+     ],
+     [
+      " currency",
+      0.0008
+     ]
+    ],
+    "n_tokens": 13
+   },
+   "qwen3_0p6b": {
+    "top1": " Y",
+    "p_top1": 0.58579421043396,
+    "correct": false,
+    "top5": [
+     [
+      " Y",
+      0.5858
+     ],
+     [
+      " yen",
+      0.3846
+     ],
+     [
+      " y",
+      0.0183
+     ],
+     [
+      " R",
+      0.0029
+     ],
+     [
+      " Ky",
+      0.0017
+     ]
+    ],
+    "n_tokens": 13
+   }
+  },
+  {
+   "category": "twohop",
+   "prompt": "Fact: the official language of the country whose capital is Madrid is",
+   "expected": [
+    "Spanish"
+   ],
+   "qwen35_0p8b": {
+    "top1": " Spanish",
+    "p_top1": 0.4527910351753235,
+    "correct": true,
+    "top5": [
+     [
+      " Spanish",
+      0.4528
+     ],
+     [
+      " French",
+      0.1081
+     ],
+     [
+      " English",
+      0.0641
+     ],
+     [
+      " Bas",
+      0.0456
+     ],
+     [
+      " Catalan",
+      0.0363
+     ]
+    ],
+    "n_tokens": 13
+   },
+   "qwen3_0p6b": {
+    "top1": " Spanish",
+    "p_top1": 0.8790913820266724,
+    "correct": true,
+    "top5": [
+     [
+      " Spanish",
+      0.8791
+     ],
+     [
+      " Catalan",
+      0.0232
+     ],
+     [
+      " the",
+      0.0218
+     ],
+     [
+      " English",
+      0.0165
+     ],
+     [
+      " French",
+      0.0058
+     ]
+    ],
+    "n_tokens": 13
+   }
+  },
+  {
+   "category": "factual",
+   "prompt": "Fact: the capital of France is",
+   "expected": [
+    "Paris"
+   ],
+   "qwen35_0p8b": {
+    "top1": " Paris",
+    "p_top1": 0.553543746471405,
+    "correct": true,
+    "top5": [
+     [
+      " Paris",
+      0.5535
+     ],
+     [
+      " the",
+      0.0543
+     ],
+     [
+      " not",
+      0.0425
+     ],
+     [
+      " London",
+      0.0332
+     ],
+     [
+      " in",
+      0.0315
+     ]
+    ],
+    "n_tokens": 7
+   },
+   "qwen3_0p6b": {
+    "top1": " Paris",
+    "p_top1": 0.898840606212616,
+    "correct": true,
+    "top5": [
+     [
+      " Paris",
+      0.8988
+     ],
+     [
+      " Lyon",
+      0.0122
+     ],
+     [
+      " its",
+      0.0067
+     ],
+     [
+      " the",
+      0.0065
+     ],
+     [
+      " Nancy",
+      0.0049
+     ]
+    ],
+    "n_tokens": 7
+   }
+  },
+  {
+   "category": "factual",
+   "prompt": "Fact: the capital of Japan is",
+   "expected": [
+    "Tokyo"
+   ],
+   "qwen35_0p8b": {
+    "top1": " Tokyo",
+    "p_top1": 0.5682424306869507,
+    "correct": true,
+    "top5": [
+     [
+      " Tokyo",
+      0.5682
+     ],
+     [
+      " Ky",
+      0.0371
+     ],
+     [
+      " Osaka",
+      0.0328
+     ],
+     [
+      " the",
+      0.0317
+     ],
+     [
+      " Seoul",
+      0.0192
+     ]
+    ],
+    "n_tokens": 7
+   },
+   "qwen3_0p6b": {
+    "top1": " Tokyo",
+    "p_top1": 0.5879642367362976,
+    "correct": true,
+    "top5": [
+     [
+      " Tokyo",
+      0.588
+     ],
+     [
+      " Kyoto",
+      0.0904
+     ],
+     [
+      " Tok",
+      0.0313
+     ],
+     [
+      " located",
+      0.0271
+     ],
+     [
+      " the",
+      0.0219
+     ]
+    ],
+    "n_tokens": 7
+   }
+  },
+  {
+   "category": "antonym",
+   "prompt": "Fact: the opposite of hot is",
+   "expected": [
+    "cold"
+   ],
+   "qwen35_0p8b": {
+    "top1": " cold",
+    "p_top1": 0.6126763820648193,
+    "correct": true,
+    "top5": [
+     [
+      " cold",
+      0.6127
+     ],
+     [
+      " cool",
+      0.0511
+     ],
+     [
+      " not",
+      0.0303
+     ],
+     [
+      "\n",
+      0.0198
+     ],
+     [
+      " ___",
+      0.019
+     ]
+    ],
+    "n_tokens": 7
+   },
+   "qwen3_0p6b": {
+    "top1": " cold",
+    "p_top1": 0.9477419257164001,
+    "correct": true,
+    "top5": [
+     [
+      " cold",
+      0.9477
+     ],
+     [
+      " cool",
+      0.022
+     ],
+     [
+      " not",
+      0.0107
+     ],
+     [
+      " colder",
+      0.0014
+     ],
+     [
+      " very",
+      0.0013
+     ]
+    ],
+    "n_tokens": 7
+   }
+  },
+  {
+   "category": "antonym",
+   "prompt": "hot -> cold, big -> small, happy ->",
+   "expected": [
+    "sad"
+   ],
+   "qwen35_0p8b": {
+    "top1": " sad",
+    "p_top1": 0.9630342721939087,
+    "correct": true,
+    "top5": [
+     [
+      " sad",
+      0.963
+     ],
+     [
+      " angry",
+      0.0069
+     ],
+     [
+      " happy",
+      0.0047
+     ],
+     [
+      " bad",
+      0.0021
+     ],
+     [
+      " unhappy",
+      0.002
+     ]
+    ],
+    "n_tokens": 10
+   },
+   "qwen3_0p6b": {
+    "top1": " sad",
+    "p_top1": 0.9323145151138306,
+    "correct": true,
+    "top5": [
+     [
+      " sad",
+      0.9323
+     ],
+     [
+      " angry",
+      0.0078
+     ],
+     [
+      " happy",
+      0.005
+     ],
+     [
+      " not",
+      0.0035
+     ],
+     [
+      " upset",
+      0.0029
+     ]
+    ],
+    "n_tokens": 10
+   }
+  },
+  {
+   "category": "antonym",
+   "prompt": "The opposite of \"hot\" is \"",
+   "expected": [
+    "cold"
+   ],
+   "qwen35_0p8b": {
+    "top1": "cold",
+    "p_top1": 0.5163973569869995,
+    "correct": true,
+    "top5": [
+     [
+      "cold",
+      0.5164
+     ],
+     [
+      "cool",
+      0.1121
+     ],
+     [
+      "____",
+      0.0781
+     ],
+     [
+      "___",
+      0.0638
+     ],
+     [
+      "c",
+      0.027
+     ]
+    ],
+    "n_tokens": 8
+   },
+   "qwen3_0p6b": {
+    "top1": "cold",
+    "p_top1": 0.9202405214309692,
+    "correct": true,
+    "top5": [
+     [
+      "cold",
+      0.9202
+     ],
+     [
+      "cool",
+      0.0398
+     ],
+     [
+      "c",
+      0.0136
+     ],
+     [
+      "w",
+      0.0033
+     ],
+     [
+      "d",
+      0.0016
+     ]
+    ],
+    "n_tokens": 8
+   }
+  },
+  {
+   "category": "antonym",
+   "prompt": "The opposite of \"happy\" is \"",
+   "expected": [
+    "sad",
+    "un"
+   ],
+   "qwen35_0p8b": {
+    "top1": "sad",
+    "p_top1": 0.6394538879394531,
+    "correct": true,
+    "top5": [
+     [
+      "sad",
+      0.6395
+     ],
+     [
+      "____",
+      0.0946
+     ],
+     [
+      "un",
+      0.0311
+     ],
+     [
+      "s",
+      0.0282
+     ],
+     [
+      "dis",
+      0.0148
+     ]
+    ],
+    "n_tokens": 8
+   },
+   "qwen3_0p6b": {
+    "top1": "sad",
+    "p_top1": 0.869316816329956,
+    "correct": true,
+    "top5": [
+     [
+      "sad",
+      0.8693
+     ],
+     [
+      "un",
+      0.05
+     ],
+     [
+      "s",
+      0.0109
+     ],
+     [
+      "happy",
+      0.0081
+     ],
+     [
+      "not",
+      0.0081
+     ]
+    ],
+    "n_tokens": 8
+   }
+  },
+  {
+   "category": "multilingual",
+   "prompt": "English: cat. French: chat. English: dog. French:",
+   "expected": [
+    "chien"
+   ],
+   "qwen35_0p8b": {
+    "top1": " chien",
+    "p_top1": 0.43949130177497864,
+    "correct": true,
+    "top5": [
+     [
+      " chien",
+      0.4395
+     ],
+     [
+      " can",
+      0.2257
+     ],
+     [
+      "chien",
+      0.0213
+     ],
+     [
+      " dog",
+      0.0213
+     ],
+     [
+      " p",
+      0.0207
+     ]
+    ],
+    "n_tokens": 14
+   },
+   "qwen3_0p6b": {
+    "top1": " ch",
+    "p_top1": 0.9251739978790283,
+    "correct": false,
+    "top5": [
+     [
+      " ch",
+      0.9252
+     ],
+     [
+      " chat",
+      0.0321
+     ],
+     [
+      " can",
+      0.017
+     ],
+     [
+      " chi",
+      0.0132
+     ],
+     [
+      " lap",
+      0.0019
+     ]
+    ],
+    "n_tokens": 14
+   }
+  },
+  {
+   "category": "multilingual",
+   "prompt": "English: dog. French: chien. English: water. French:",
+   "expected": [
+    "eau"
+   ],
+   "qwen35_0p8b": {
+    "top1": " eau",
+    "p_top1": 0.8831082582473755,
+    "correct": true,
+    "top5": [
+     [
+      " eau",
+      0.8831
+     ],
+     [
+      " Eau",
+      0.0115
+     ],
+     [
+      "'eau",
+      0.0054
+     ],
+     [
+      " l",
+      0.0045
+     ],
+     [
+      "eau",
+      0.0036
+     ]
+    ],
+    "n_tokens": 14
+   },
+   "qwen3_0p6b": {
+    "top1": " e",
+    "p_top1": 0.9409334659576416,
+    "correct": false,
+    "top5": [
+     [
+      " e",
+      0.9409
+     ],
+     [
+      " l",
+      0.0182
+     ],
+     [
+      "'eau",
+      0.0079
+     ],
+     [
+      " de",
+      0.0046
+     ],
+     [
+      " la",
+      0.0037
+     ]
+    ],
+    "n_tokens": 15
+   }
+  },
+  {
+   "category": "multilingual",
+   "prompt": "English: cat -> French: chat\nEnglish: dog -> French:",
+   "expected": [
+    "chien"
+   ],
+   "qwen35_0p8b": {
+    "top1": " chien",
+    "p_top1": 0.7469684481620789,
+    "correct": true,
+    "top5": [
+     [
+      " chien",
+      0.747
+     ],
+     [
+      " can",
+      0.0738
+     ],
+     [
+      "chien",
+      0.0416
+     ],
+     [
+      " ch",
+      0.0134
+     ],
+     [
+      " chat",
+      0.0085
+     ]
+    ],
+    "n_tokens": 14
+   },
+   "qwen3_0p6b": {
+    "top1": " ch",
+    "p_top1": 0.7067041397094727,
+    "correct": false,
+    "top5": [
+     [
+      " ch",
+      0.7067
+     ],
+     [
+      " can",
+      0.1286
+     ],
+     [
+      " g",
+      0.0231
+     ],
+     [
+      " chat",
+      0.0225
+     ],
+     [
+      " d",
+      0.0102
+     ]
+    ],
+    "n_tokens": 14
+   }
+  }
+ ],
+ "rejected": [
+  {
+   "prompt": "The capital of France is",
+   "qwen35_top1": " Paris",
+   "p": 0.1301417350769043
+  },
+  {
+   "prompt": "The capital of Japan is",
+   "qwen35_top1": " Tokyo",
+   "p": 0.20095932483673096
+  },
+  {
+   "prompt": "The chemical symbol for gold is",
+   "qwen35_top1": " Au",
+   "p": 0.24837198853492737
+  },
+  {
+   "prompt": "The largest planet in our solar system is",
+   "qwen35_top1": " the",
+   "p": 0.20671860873699188
+  },
+  {
+   "prompt": "The Great Wall is located in",
+   "qwen35_top1": " the",
+   "p": 0.3342878222465515
+  },
+  {
+   "prompt": "Albert Einstein was born in",
+   "qwen35_top1": " ",
+   "p": 0.15142253041267395
+  },
+  {
+   "prompt": "Fact: the capital of the country where the Eiffel Tower is located is",
+   "qwen35_top1": " Paris",
+   "p": 0.2570427358150482
+  },
+  {
+   "prompt": "The capital of the country that contains Tokyo is",
+   "qwen35_top1": "\n",
+   "p": 0.1276875138282776
+  },
+  {
+   "prompt": "The language spoken in the country whose capital is Berlin is",
+   "qwen35_top1": " German",
+   "p": 0.12030326575040817
+  },
+  {
+   "prompt": "The currency of the country whose capital is Tokyo is the",
+   "qwen35_top1": " yen",
+   "p": 0.2605403661727905
+  },
+  {
+   "prompt": "The author of Hamlet was born in the country of",
+   "qwen35_top1": " Denmark",
+   "p": 0.09768632799386978
+  },
+  {
+   "prompt": "Fact: the capital of the state containing Dallas is",
+   "qwen35_top1": " Dallas",
+   "p": 0.09429879486560822
+  },
+  {
+   "prompt": "The continent of the country whose capital is Cairo is",
+   "qwen35_top1": " the",
+   "p": 0.11397749930620193
+  },
+  {
+   "prompt": "The capital of the country where the Colosseum is located is",
+   "qwen35_top1": ":",
+   "p": 0.16784904897212982
+  },
+  {
+   "prompt": "The opposite of hot is",
+   "qwen35_top1": " cold",
+   "p": 0.2539786696434021
+  },
+  {
+   "prompt": "The opposite of happy is",
+   "qwen35_top1": " sad",
+   "p": 0.24293826520442963
+  },
+  {
+   "prompt": "Antonym of \"light\":",
+   "qwen35_top1": "\n\n",
+   "p": 0.28858646750450134
+  },
+  {
+   "prompt": "2 + 2 =",
+   "qwen35_top1": " ",
+   "p": 0.7493665814399719
+  },
+  {
+   "prompt": "3 + 4 =",
+   "qwen35_top1": " ",
+   "p": 0.5729122161865234
+  },
+  {
+   "prompt": "5 + 3 =",
+   "qwen35_top1": " ",
+   "p": 0.5122798085212708
+  },
+  {
+   "prompt": "10 - 4 =",
+   "qwen35_top1": " ",
+   "p": 0.7060102820396423
+  },
+  {
+   "prompt": "6 * 7 =",
+   "qwen35_top1": " ",
+   "p": 0.7675307989120483
+  },
+  {
+   "prompt": "1 + 1 =",
+   "qwen35_top1": " ",
+   "p": 0.7762128114700317
+  },
+  {
+   "prompt": "9 - 3 =",
+   "qwen35_top1": " ",
+   "p": 0.5712424516677856
+  },
+  {
+   "prompt": "Two plus three equals",
+   "qwen35_top1": " four",
+   "p": 0.11749328672885895
+  },
+  {
+   "prompt": "36 + 59 =",
+   "qwen35_top1": " ?",
+   "p": 0.4325113594532013
+  },
+  {
+   "prompt": "qzx vrt plm wob qzx vrt plm",
+   "qwen35_top1": " wob",
+   "p": 0.2180633395910263
+  },
+  {
+   "prompt": "7 3 9 1 5 7 3 9 1",
+   "qwen35_top1": " ",
+   "p": 0.8697951436042786
+  },
+  {
+   "prompt": "Zk Rm Tp Qw Zk Rm Tp",
+   "qwen35_top1": " Q",
+   "p": 0.6683370471000671
+  },
+  {
+   "prompt": "English: cat. French:",
+   "qwen35_top1": " cat",
+   "p": 0.11334319412708282
+  },
+  {
+   "prompt": "English: dog. French:",
+   "qwen35_top1": " chien",
+   "p": 0.15714870393276215
+  },
+  {
+   "prompt": "English: thank you. German:",
+   "qwen35_top1": "\n",
+   "p": 0.052287209779024124
+  },
+  {
+   "prompt": "The French word for \"book\" is",
+   "qwen35_top1": " \"",
+   "p": 0.15846863389015198
+  },
+  {
+   "prompt": "Le chat est sur la",
+   "qwen35_top1": " route",
+   "p": 0.09982118010520935
+  },
+  {
+   "prompt": "The keys to the cabinet",
+   "qwen35_top1": " are",
+   "p": 0.27155134081840515
+  },
+  {
+   "prompt": "The dog that chased the cats",
+   "qwen35_top1": " was",
+   "p": 0.20810827612876892
+  },
+  {
+   "prompt": "The teachers at the school",
+   "qwen35_top1": " are",
+   "p": 0.15587113797664642
+  },
+  {
+   "prompt": "The author of the books",
+   "qwen35_top1": " *",
+   "p": 0.21488142013549805
+  },
+  {
+   "prompt": "She said that the boys",
+   "qwen35_top1": " were",
+   "p": 0.24906885623931885
+  },
+  {
+   "prompt": "Every one of the students",
+   "qwen35_top1": " in",
+   "p": 0.22288401424884796
+  },
+  {
+   "prompt": "Calculate: 8+1=",
+   "qwen35_top1": "1",
+   "p": 0.12478255480527878
+  },
+  {
+   "prompt": "Q: What is 4+5? A:",
+   "qwen35_top1": " ",
+   "p": 0.3264014720916748
+  },
+  {
+   "prompt": "Q: What is the capital of the country where the Eiffel Tower is? A:",
+   "qwen35_top1": "\n\n",
+   "p": 0.317057728767395
+  },
+  {
+   "prompt": "Paris is the capital of France. Berlin is the capital of Germany. The capital of the country where the Brandenburg Gate stands is",
+   "qwen35_top1": " Berlin",
+   "p": 0.19971144199371338
+  },
+  {
+   "prompt": "Fact: the capital of the country containing the Taj Mahal is",
+   "qwen35_top1": " the",
+   "p": 0.10976104438304901
+  },
+  {
+   "prompt": "Fact: the capital of the country containing the Great Pyramid is",
+   "qwen35_top1": " Cairo",
+   "p": 0.21296089887619019
+  },
+  {
+   "prompt": "Fact: the currency of the country where the Colosseum is located is the",
+   "qwen35_top1": " Euro",
+   "p": 0.11825606226921082
+  },
+  {
+   "prompt": "Fact: the continent containing the country whose capital is Cairo is",
+   "qwen35_top1": " the",
+   "p": 0.1622493863105774
+  },
+  {
+   "prompt": "Fact: the capital of the country where Mount Fuji is located is",
+   "qwen35_top1": " Tokyo",
+   "p": 0.1703455001115799
+  },
+  {
+   "prompt": "Fact: the capital of the state containing Houston is",
+   "qwen35_top1": " Houston",
+   "p": 0.1692238599061966
+  },
+  {
+   "prompt": "Fact: the capital of the state containing Los Angeles is",
+   "qwen35_top1": " Los",
+   "p": 0.3815555274486542
+  },
+  {
+   "prompt": "The keys to the old cabinet in the corner of the room",
+   "qwen35_top1": ".",
+   "p": 0.2012881338596344
+  },
+  {
+   "prompt": "The teachers at the school",
+   "qwen35_top1": " are",
+   "p": 0.15587113797664642
+  }
+ ]
+}

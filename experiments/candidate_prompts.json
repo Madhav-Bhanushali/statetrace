@@ -1,0 +1,691 @@
+[
+ {
+  "category": "factual",
+  "prompt": "The capital of France is",
+  "accept": [
+   "Paris"
+  ]
+ },
+ {
+  "category": "factual",
+  "prompt": "The capital of Japan is",
+  "accept": [
+   "Tokyo"
+  ]
+ },
+ {
+  "category": "factual",
+  "prompt": "The chemical symbol for gold is",
+  "accept": [
+   "Au"
+  ]
+ },
+ {
+  "category": "factual",
+  "prompt": "The largest planet in our solar system is",
+  "accept": [
+   "Jupiter"
+  ]
+ },
+ {
+  "category": "factual",
+  "prompt": "The author of Romeo and Juliet is William",
+  "accept": [
+   "Shakespeare"
+  ]
+ },
+ {
+  "category": "factual",
+  "prompt": "Water is made of hydrogen and",
+  "accept": [
+   "oxygen"
+  ]
+ },
+ {
+  "category": "factual",
+  "prompt": "The Eiffel Tower is located in the city of",
+  "accept": [
+   "Paris"
+  ]
+ },
+ {
+  "category": "factual",
+  "prompt": "The currency of Japan is the",
+  "accept": [
+   "yen",
+   "Yen"
+  ]
+ },
+ {
+  "category": "factual",
+  "prompt": "The Great Wall is located in",
+  "accept": [
+   "China"
+  ]
+ },
+ {
+  "category": "factual",
+  "prompt": "Albert Einstein was born in",
+  "accept": [
+   "Germany",
+   "Ulm"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "Fact: the capital of the country where the Eiffel Tower is located is",
+  "accept": [
+   "Paris"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "The capital of the country that contains Tokyo is",
+  "accept": [
+   "Tokyo"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "The language spoken in the country whose capital is Berlin is",
+  "accept": [
+   "German"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "The currency of the country whose capital is Tokyo is the",
+  "accept": [
+   "yen",
+   "Yen"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "The author of Hamlet was born in the country of",
+  "accept": [
+   "England"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "Fact: the capital of the state containing Dallas is",
+  "accept": [
+   "Austin"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "The continent of the country whose capital is Cairo is",
+  "accept": [
+   "Africa"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "The capital of the country where the Colosseum is located is",
+  "accept": [
+   "Rome"
+  ]
+ },
+ {
+  "category": "antonym",
+  "prompt": "The opposite of hot is",
+  "accept": [
+   "cold"
+  ]
+ },
+ {
+  "category": "antonym",
+  "prompt": "The opposite of big is",
+  "accept": [
+   "small",
+   "little"
+  ]
+ },
+ {
+  "category": "antonym",
+  "prompt": "The opposite of up is",
+  "accept": [
+   "down"
+  ]
+ },
+ {
+  "category": "antonym",
+  "prompt": "The opposite of happy is",
+  "accept": [
+   "sad",
+   "un"
+  ]
+ },
+ {
+  "category": "antonym",
+  "prompt": "The opposite of fast is",
+  "accept": [
+   "slow"
+  ]
+ },
+ {
+  "category": "antonym",
+  "prompt": "The opposite of day is",
+  "accept": [
+   "night"
+  ]
+ },
+ {
+  "category": "antonym",
+  "prompt": "Antonym of \"light\":",
+  "accept": [
+   "dark",
+   "heavy"
+  ]
+ },
+ {
+  "category": "antonym",
+  "prompt": "hot -> cold, up -> down, big ->",
+  "accept": [
+   "small",
+   "little"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "2 + 2 =",
+  "accept": [
+   "4"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "3 + 4 =",
+  "accept": [
+   "7"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "5 + 3 =",
+  "accept": [
+   "8"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "10 - 4 =",
+  "accept": [
+   "6"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "6 * 7 =",
+  "accept": [
+   "4"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "1 + 1 =",
+  "accept": [
+   "2"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "9 - 3 =",
+  "accept": [
+   "6"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "Two plus three equals",
+  "accept": [
+   "five"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "36 + 59 =",
+  "accept": [
+   "9"
+  ]
+ },
+ {
+  "category": "induction",
+  "prompt": "Alpha Bravo Kilo Delta Mango Alpha Bravo Kilo Delta",
+  "accept": [
+   "Mango"
+  ]
+ },
+ {
+  "category": "induction",
+  "prompt": "qzx vrt plm wob qzx vrt plm",
+  "accept": [
+   "wob"
+  ]
+ },
+ {
+  "category": "induction",
+  "prompt": "7 3 9 1 5 7 3 9 1",
+  "accept": [
+   "5"
+  ]
+ },
+ {
+  "category": "induction",
+  "prompt": "blorp fenk dax ulo blorp fenk dax",
+  "accept": [
+   "ulo"
+  ]
+ },
+ {
+  "category": "induction",
+  "prompt": "red tree jump cloud red tree jump",
+  "accept": [
+   "cloud"
+  ]
+ },
+ {
+  "category": "induction",
+  "prompt": "Zk Rm Tp Qw Zk Rm Tp",
+  "accept": [
+   "Qw"
+  ]
+ },
+ {
+  "category": "multilingual",
+  "prompt": "English: cat. French:",
+  "accept": [
+   "chat"
+  ]
+ },
+ {
+  "category": "multilingual",
+  "prompt": "English: dog. French:",
+  "accept": [
+   "chien"
+  ]
+ },
+ {
+  "category": "multilingual",
+  "prompt": "English: water. French:",
+  "accept": [
+   "eau"
+  ]
+ },
+ {
+  "category": "multilingual",
+  "prompt": "English: house. Spanish:",
+  "accept": [
+   "casa"
+  ]
+ },
+ {
+  "category": "multilingual",
+  "prompt": "English: thank you. German:",
+  "accept": [
+   "Danke",
+   "danke"
+  ]
+ },
+ {
+  "category": "multilingual",
+  "prompt": "English: bread. French:",
+  "accept": [
+   "pain"
+  ]
+ },
+ {
+  "category": "multilingual",
+  "prompt": "The French word for \"book\" is",
+  "accept": [
+   "livre"
+  ]
+ },
+ {
+  "category": "multilingual",
+  "prompt": "Le chat est sur la",
+  "accept": [
+   "table",
+   "chaise"
+  ]
+ },
+ {
+  "category": "agreement",
+  "prompt": "The keys to the cabinet",
+  "accept": [
+   "are"
+  ]
+ },
+ {
+  "category": "agreement",
+  "prompt": "The dog that chased the cats",
+  "accept": [
+   "was",
+   "is",
+   "runs",
+   "ran"
+  ]
+ },
+ {
+  "category": "agreement",
+  "prompt": "The teachers at the school",
+  "accept": [
+   "are",
+   "were"
+  ]
+ },
+ {
+  "category": "agreement",
+  "prompt": "The author of the books",
+  "accept": [
+   "is",
+   "was"
+  ]
+ },
+ {
+  "category": "agreement",
+  "prompt": "She said that the boys",
+  "accept": [
+   "were",
+   "are"
+  ]
+ },
+ {
+  "category": "agreement",
+  "prompt": "The bird flies and the birds",
+  "accept": [
+   "fly"
+  ]
+ },
+ {
+  "category": "agreement",
+  "prompt": "Every one of the students",
+  "accept": [
+   "was",
+   "is",
+   "has"
+  ]
+ },
+ {
+  "category": "agreement",
+  "prompt": "The price of the apples",
+  "accept": [
+   "is",
+   "was"
+  ]
+ },
+ {
+  "category": "completion",
+  "prompt": "Roses are red, violets are",
+  "accept": [
+   "blue"
+  ]
+ },
+ {
+  "category": "completion",
+  "prompt": "Monday, Tuesday, Wednesday,",
+  "accept": [
+   "Thursday"
+  ]
+ },
+ {
+  "category": "completion",
+  "prompt": "One, two, three, four,",
+  "accept": [
+   "five"
+  ]
+ },
+ {
+  "category": "completion",
+  "prompt": "January, February, March,",
+  "accept": [
+   "April"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "2+2=",
+  "accept": [
+   "4"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "3+4=",
+  "accept": [
+   "7"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "5+3=",
+  "accept": [
+   "8"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "9-3=",
+  "accept": [
+   "6"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "6+7=1",
+  "accept": [
+   "3"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "1+1=",
+  "accept": [
+   "2"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "Calculate: 8+1=",
+  "accept": [
+   "9"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "Q: What is 4+5? A:",
+  "accept": [
+   "9",
+   " 9"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "1+2=3, 2+3=5, 3+4=",
+  "accept": [
+   "7"
+  ]
+ },
+ {
+  "category": "arithmetic",
+  "prompt": "12+5=",
+  "accept": [
+   "1"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "Q: What is the capital of the country where the Eiffel Tower is? A:",
+  "accept": [
+   "Paris"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "Paris is the capital of France. Berlin is the capital of Germany. The capital of the country where the Brandenburg Gate stands is",
+  "accept": [
+   "Berlin"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "Fact: the Eiffel Tower is in Paris. Fact: Paris is in France. The Eiffel Tower is in the country of",
+  "accept": [
+   "France"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "Fact: the capital of the country where the Colosseum stands is",
+  "accept": [
+   "Rome"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "The currency used in the country whose capital is Tokyo is the Japanese",
+  "accept": [
+   "yen",
+   "Yen"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "Fact: the official language of the country whose capital is Madrid is",
+  "accept": [
+   "Spanish"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "Fact: the capital of the country containing the Taj Mahal is",
+  "accept": [
+   "New",
+   "Delhi"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "Fact: the capital of the country containing the Great Pyramid is",
+  "accept": [
+   "Cairo"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "Fact: the currency of the country where the Colosseum is located is the",
+  "accept": [
+   "euro",
+   "Euro"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "Fact: the continent containing the country whose capital is Cairo is",
+  "accept": [
+   "Africa"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "Fact: the capital of the country where Mount Fuji is located is",
+  "accept": [
+   "Tokyo"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "Fact: the capital of the state containing Houston is",
+  "accept": [
+   "Austin"
+  ]
+ },
+ {
+  "category": "twohop",
+  "prompt": "Fact: the capital of the state containing Los Angeles is",
+  "accept": [
+   "Sacramento"
+  ]
+ },
+ {
+  "category": "factual",
+  "prompt": "Fact: the capital of France is",
+  "accept": [
+   "Paris"
+  ]
+ },
+ {
+  "category": "factual",
+  "prompt": "Fact: the capital of Japan is",
+  "accept": [
+   "Tokyo"
+  ]
+ },
+ {
+  "category": "antonym",
+  "prompt": "Fact: the opposite of hot is",
+  "accept": [
+   "cold"
+  ]
+ },
+ {
+  "category": "antonym",
+  "prompt": "hot -> cold, big -> small, happy ->",
+  "accept": [
+   "sad"
+  ]
+ },
+ {
+  "category": "antonym",
+  "prompt": "The opposite of \"hot\" is \"",
+  "accept": [
+   "cold"
+  ]
+ },
+ {
+  "category": "antonym",
+  "prompt": "The opposite of \"happy\" is \"",
+  "accept": [
+   "sad",
+   "un"
+  ]
+ },
+ {
+  "category": "multilingual",
+  "prompt": "English: cat. French: chat. English: dog. French:",
+  "accept": [
+   "chien"
+  ]
+ },
+ {
+  "category": "multilingual",
+  "prompt": "English: dog. French: chien. English: water. French:",
+  "accept": [
+   "eau"
+  ]
+ },
+ {
+  "category": "multilingual",
+  "prompt": "English: cat -> French: chat\nEnglish: dog -> French:",
+  "accept": [
+   "chien"
+  ]
+ },
+ {
+  "category": "agreement",
+  "prompt": "The keys to the old cabinet in the corner of the room",
+  "accept": [
+   "are"
+  ]
+ },
+ {
+  "category": "agreement",
+  "prompt": "The teachers at the school",
+  "accept": [
+   "are",
+   "were"
+  ]
+ }
+]

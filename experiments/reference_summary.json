@@ -1,0 +1,264 @@
+{
+ "settings": {
+  "max_n_logits": 10,
+  "desired_logit_prob": 0.95,
+  "batch_size": 64,
+  "max_feature_nodes": 4096,
+  "node_threshold": 0.8,
+  "edge_threshold": 0.98,
+  "dtype": "float32",
+  "offload": "cpu",
+  "lazy_encoder": true,
+  "lazy_decoder": true
+ },
+ "graphs": [
+  {
+   "slug": "factual",
+   "category": "factual recall",
+   "prompt": "Fact: the capital of France is",
+   "n_tokens": 8,
+   "n_active_features": 2439,
+   "n_selected_features": 2439,
+   "n_edges_nonzero": 1842911,
+   "top_logits": [
+    [
+     " Paris",
+     0.7052
+    ],
+    [
+     " the",
+     0.0273
+    ],
+    [
+     " Lyon",
+     0.0212
+    ],
+    [
+     " called",
+     0.0203
+    ],
+    [
+     " located",
+     0.0162
+    ]
+   ],
+   "seconds": 2.2,
+   "peak_gb": 4.1
+  },
+  {
+   "slug": "twohop",
+   "category": "two-hop recall",
+   "prompt": "Fact: the capital of the country where the Colosseum stands is",
+   "n_tokens": 16,
+   "n_active_features": 4882,
+   "n_selected_features": 4096,
+   "n_edges_nonzero": 4866324,
+   "top_logits": [
+    [
+     " a",
+     0.2066
+    ],
+    [
+     " the",
+     0.1925
+    ],
+    [
+     " called",
+     0.0486
+    ],
+    [
+     " known",
+     0.0387
+    ],
+    [
+     " located",
+     0.0365
+    ]
+   ],
+   "seconds": 2.6,
+   "peak_gb": 4.17
+  },
+  {
+   "slug": "antonym",
+   "category": "antonym",
+   "prompt": "The opposite of \"hot\" is \"",
+   "n_tokens": 9,
+   "n_active_features": 3253,
+   "n_selected_features": 3253,
+   "n_edges_nonzero": 3774222,
+   "top_logits": [
+    [
+     "cold",
+     0.9747
+    ]
+   ],
+   "seconds": 1.9,
+   "peak_gb": 4.14
+  },
+  {
+   "slug": "arith",
+   "category": "arithmetic",
+   "prompt": "1+2=3, 2+3=5, 3+4=",
+   "n_tokens": 19,
+   "n_active_features": 6733,
+   "n_selected_features": 4096,
+   "n_edges_nonzero": 5532415,
+   "top_logits": [
+    [
+     "7",
+     0.7998
+    ],
+    [
+     "6",
+     0.0506
+    ],
+    [
+     "5",
+     0.0284
+    ],
+    [
+     "9",
+     0.0278
+    ],
+    [
+     "8",
+     0.0274
+    ]
+   ],
+   "seconds": 2.9,
+   "peak_gb": 4.18
+  },
+  {
+   "slug": "induction",
+   "category": "induction/copying",
+   "prompt": "blorp fenk dax ulo blorp fenk dax",
+   "n_tokens": 15,
+   "n_active_features": 5522,
+   "n_selected_features": 4096,
+   "n_edges_nonzero": 4796454,
+   "top_logits": [
+    [
+     " ul",
+     0.7436
+    ],
+    [
+     "ul",
+     0.0142
+    ],
+    [
+     " bl",
+     0.0122
+    ],
+    [
+     "\n\n",
+     0.0112
+    ],
+    [
+     " u",
+     0.0079
+    ]
+   ],
+   "seconds": 2.9,
+   "peak_gb": 4.17
+  },
+  {
+   "slug": "french",
+   "category": "multilingual",
+   "prompt": "English: dog. French: chien. English: water. French:",
+   "n_tokens": 16,
+   "n_active_features": 4602,
+   "n_selected_features": 4096,
+   "n_edges_nonzero": 5247082,
+   "top_logits": [
+    [
+     " water",
+     0.2033
+    ],
+    [
+     " ch",
+     0.0447
+    ],
+    [
+     " e",
+     0.0259
+    ],
+    [
+     " l",
+     0.012
+    ],
+    [
+     " le",
+     0.0101
+    ]
+   ],
+   "seconds": 2.6,
+   "peak_gb": 4.16
+  },
+  {
+   "slug": "agree",
+   "category": "subject-verb agreement",
+   "prompt": "The keys to the old cabinet in the corner of the room",
+   "n_tokens": 13,
+   "n_active_features": 4067,
+   "n_selected_features": 4067,
+   "n_edges_nonzero": 5480128,
+   "top_logits": [
+    [
+     ",",
+     0.157
+    ],
+    [
+     " are",
+     0.1331
+    ],
+    [
+     "\n",
+     0.1174
+    ],
+    [
+     "\n\n",
+     0.0959
+    ],
+    [
+     " were",
+     0.0902
+    ]
+   ],
+   "seconds": 2.2,
+   "peak_gb": 4.16
+  },
+  {
+   "slug": "dallas",
+   "category": "two-hop (Austin)",
+   "prompt": "Fact: the capital of the state containing Houston is",
+   "n_tokens": 11,
+   "n_active_features": 3102,
+   "n_selected_features": 3102,
+   "n_edges_nonzero": 2828442,
+   "top_logits": [
+    [
+     " the",
+     0.2682
+    ],
+    [
+     " a",
+     0.1237
+    ],
+    [
+     " in",
+     0.0728
+    ],
+    [
+     " located",
+     0.0471
+    ],
+    [
+     " ",
+     0.0327
+    ]
+   ],
+   "seconds": 1.9,
+   "peak_gb": 4.14
+  }
+ ]
+}

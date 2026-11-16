@@ -1,0 +1,1195 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="762.730838pt" height="656.39952pt" viewBox="0 0 762.730838 656.39952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-16T15:27:34.839915</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7+dfsg1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 656.39952 
+L 762.730838 656.39952 
+L 762.730838 0 
+L 0 0 
+z
+" style="fill: #1a1a19"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 49.365703 362.505783 
+L 341.47303 362.505783 
+L 341.47303 70.398456 
+L 49.365703 70.398456 
+z
+" style="fill: #1a1a19"/>
+   </g>
+   <g clip-path="url(#pe35bcfd87f)">
+    <image xlink:href="data:image/png;base64,
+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3ze61HtNL5e3g+uv17fRmebuY7Ja3q1uny9uffvS+8va5P/tZp+/hQ8obCwBRwgJAlLAAECUsAEQJCwBRwgJAlLAAECUsAEQJCwBRwgJAlLAAECUsAEQJCwBRwgJAVNetbZbH0x6n74e3fljeji79c3n7yS//Q3n70my/vJ3uXCtvh2/8TXm78YU/Lm+f+60TTt8D/2feWACIEhYAooQFgChhASBKWACIEhYAooQFgChhASBKWACIEhYAooQFgChhASBKWACIEhYAorqmWZbH47f/sbydbT5Q3k4ffKa8PXvu7fL2wJHT5e1OW79Av/G5PypvX/2TJ5y+B36svLEAECUsAEQJCwBRwgJAlLAAECUsAEQJCwBRwgJAlLAAECUsAEQJCwBRwgJAlLAAECUsAER10+13y+PxYlZ/8uZHy9PVQ/Xz9cPxSnm7snZbedsern/N33n2aafvgfcNbywARAkLAFHCAkCUsAAQJSwARAkLAFHCAkCUsAAQJSwARAkLAFHCAkCUsAAQJSwARAkLAFFd09Yvss83zpS3g65+vn62e6O8bZv69/vwA/eUt3/92yedvgc+FLyxABAlLABECQsAUcICQJSwABAlLABECQsAUcICQJSwABAlLABECQsAUcICQJSwABAlLABEde3upfK4nVwrb9eO3lXebhw9Xd7+zINHy9tnf/WY0/cA/wtvLABECQsAUcICQJSwABAlLABECQsAUcICQJSwABAlLABECQsAUcICQJSwABAlLABECQsAUd3Jx3+lPL721hvl7WT7Snn75Oc+W946fQ/w/8sbCwBRwgJAlLAAECUsAEQJCwBRwgJAlLAAECUsAEQJCwBRwgJAlLAAECUsAEQJCwBRwgJAVHf94tny+ODhU+XtV770ifL2D37xkNP3AO9R3lgAiBIWAKKEBYAoYQEgSlgAiBIWAKKEBYAoYQEgSlgAiBIWAKKEBYAoYQEgSlgAiBIWAKK6+WSnPP767z1R3n7+wTWn7wE+gLyxABAlLABECQsAUcICQJSwABAlLABECQsAUcICQJSwABAlLABECQsAUcICQJSwABAlLABEtS//YLqsjj9x58jpewD+B28sAEQJCwBRwgJAlLAAECUsAEQJCwBRwgJAlLAAECUsAEQJCwBRwgJAlLAAECUsAEQJCwBR/wV44BlzCY/V/gAAAABJRU5ErkJggg==" id="image07ae405ce6" transform="scale(1 -1) translate(0 -292.32)" x="49.365703" y="-70.185783" width="292.32" height="292.32"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 92.640863 351.686993 
+L 103.459653 351.686993 
+L 103.459653 362.505783 
+L 92.640863 362.505783 
+L 92.640863 351.686993 
+z
+" clip-path="url(#pe35bcfd87f)" style="fill: none; stroke: #d95926; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(56.568692 382.567579) rotate(-90)">⟨bos⟩</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(67.387482 379.256642) rotate(-90)">Fact</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(78.206272 368.19547) rotate(-90)">:</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(89.025061 378.738673) rotate(-90)"> the</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(99.843851 378.560939) rotate(-90)"> Eiff</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(110.662641 371.811095) rotate(-90)">el</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(121.481431 386.901251) rotate(-90)"> Tower</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(132.300221 373.263439) rotate(-90)"> is</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(143.119011 373.99672) rotate(-90)"> in</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(153.937801 383.545626) rotate(-90)"> Paris</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(164.756591 368.071564) rotate(-90)">.</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(175.575381 381.322423) rotate(-90)"> Fact</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_13"/>
+     <g id="text_13">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(186.39417 368.19547) rotate(-90)">:</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_14"/>
+     <g id="text_14">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(197.21296 383.545626) rotate(-90)"> Paris</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_15"/>
+     <g id="text_15">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(208.03175 373.263439) rotate(-90)"> is</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_16"/>
+     <g id="text_16">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(218.85054 373.99672) rotate(-90)"> in</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_17"/>
+     <g id="text_17">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(229.66933 389.687111) rotate(-90)"> France</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_18"/>
+     <g id="text_18">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(240.48812 368.071564) rotate(-90)">.</text>
+     </g>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_19"/>
+     <g id="text_19">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(251.30691 380.160548) rotate(-90)"> The</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_20"/>
+     <g id="text_20">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(262.1257 378.560939) rotate(-90)"> Eiff</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_21"/>
+     <g id="text_21">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(272.94449 371.811095) rotate(-90)">el</text>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_22"/>
+     <g id="text_22">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(283.763279 386.901251) rotate(-90)"> Tower</text>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_23"/>
+     <g id="text_23">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(294.582069 373.263439) rotate(-90)"> is</text>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_24"/>
+     <g id="text_24">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(305.400859 373.99672) rotate(-90)"> in</text>
+     </g>
+    </g>
+    <g id="xtick_25">
+     <g id="line2d_25"/>
+     <g id="text_25">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(316.219649 378.738673) rotate(-90)"> the</text>
+     </g>
+    </g>
+    <g id="xtick_26">
+     <g id="line2d_26"/>
+     <g id="text_26">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(327.038439 392.928986) rotate(-90)"> country</text>
+     </g>
+    </g>
+    <g id="xtick_27">
+     <g id="line2d_27"/>
+     <g id="text_27">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(337.857229 374.336954) rotate(-90)"> of</text>
+     </g>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #c3c2b7" x="195.419367" y="403.007736" transform="rotate(-0 195.419367 403.007736)">source (key) token</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_28"/>
+     <g id="text_29">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="78.277343" transform="rotate(-0 45.865703 78.277343)">⟨bos⟩</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_29"/>
+     <g id="text_30">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="89.096133" transform="rotate(-0 45.865703 89.096133)">Fact</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_30"/>
+     <g id="text_31">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="99.914923" transform="rotate(-0 45.865703 99.914923)">:</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_31"/>
+     <g id="text_32">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="110.733712" transform="rotate(-0 45.865703 110.733712)"> the</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_32"/>
+     <g id="text_33">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="121.552502" transform="rotate(-0 45.865703 121.552502)"> Eiff</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_33"/>
+     <g id="text_34">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="132.371292" transform="rotate(-0 45.865703 132.371292)">el</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_34"/>
+     <g id="text_35">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="143.190082" transform="rotate(-0 45.865703 143.190082)"> Tower</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_35"/>
+     <g id="text_36">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="154.008872" transform="rotate(-0 45.865703 154.008872)"> is</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_36"/>
+     <g id="text_37">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="164.827662" transform="rotate(-0 45.865703 164.827662)"> in</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_37"/>
+     <g id="text_38">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="175.646452" transform="rotate(-0 45.865703 175.646452)"> Paris</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_38"/>
+     <g id="text_39">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="186.465242" transform="rotate(-0 45.865703 186.465242)">.</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_39"/>
+     <g id="text_40">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="197.284032" transform="rotate(-0 45.865703 197.284032)"> Fact</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_40"/>
+     <g id="text_41">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="208.102821" transform="rotate(-0 45.865703 208.102821)">:</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_41"/>
+     <g id="text_42">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="218.921611" transform="rotate(-0 45.865703 218.921611)"> Paris</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_42"/>
+     <g id="text_43">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="229.740401" transform="rotate(-0 45.865703 229.740401)"> is</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_43"/>
+     <g id="text_44">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="240.559191" transform="rotate(-0 45.865703 240.559191)"> in</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_44"/>
+     <g id="text_45">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="251.377981" transform="rotate(-0 45.865703 251.377981)"> France</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_45"/>
+     <g id="text_46">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="262.196771" transform="rotate(-0 45.865703 262.196771)">.</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_46"/>
+     <g id="text_47">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="273.015561" transform="rotate(-0 45.865703 273.015561)"> The</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_47"/>
+     <g id="text_48">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="283.834351" transform="rotate(-0 45.865703 283.834351)"> Eiff</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_48"/>
+     <g id="text_49">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="294.653141" transform="rotate(-0 45.865703 294.653141)">el</text>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_49"/>
+     <g id="text_50">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="305.47193" transform="rotate(-0 45.865703 305.47193)"> Tower</text>
+     </g>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_50"/>
+     <g id="text_51">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="316.29072" transform="rotate(-0 45.865703 316.29072)"> is</text>
+     </g>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_51"/>
+     <g id="text_52">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="327.10951" transform="rotate(-0 45.865703 327.10951)"> in</text>
+     </g>
+    </g>
+    <g id="ytick_25">
+     <g id="line2d_52"/>
+     <g id="text_53">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="337.9283" transform="rotate(-0 45.865703 337.9283)"> the</text>
+     </g>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_53"/>
+     <g id="text_54">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="348.74709" transform="rotate(-0 45.865703 348.74709)"> country</text>
+     </g>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_54"/>
+     <g id="text_55">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="45.865703" y="359.56588" transform="rotate(-0 45.865703 359.56588)"> of</text>
+     </g>
+    </g>
+    <g id="text_56">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #c3c2b7" x="13.27875" y="216.452119" transform="rotate(-90 13.27875 216.452119)">query token</text>
+    </g>
+   </g>
+   <g id="text_57">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #f0efec" x="49.365703" y="64.398456" transform="rotate(-0 49.365703 64.398456)">two-hop · GDN L20 H4</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_4">
+    <path d="M 391.198733 362.505783 
+L 683.30606 362.505783 
+L 683.30606 70.398456 
+L 391.198733 70.398456 
+z
+" style="fill: #1a1a19"/>
+   </g>
+   <g clip-path="url(#p15a7ea586c)">
+    <image xlink:href="data:image/png;base64,
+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" id="imaged7382bc0cb" transform="scale(1 -1) translate(0 -292.32)" x="391.198733" y="-70.185783" width="292.32" height="292.32"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 434.473893 351.686993 
+L 445.292683 351.686993 
+L 445.292683 362.505783 
+L 434.473893 362.505783 
+L 434.473893 351.686993 
+z
+" clip-path="url(#p15a7ea586c)" style="fill: none; stroke: #d95926; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_28">
+     <g id="line2d_55"/>
+     <g id="text_58">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(398.401722 382.567579) rotate(-90)">⟨bos⟩</text>
+     </g>
+    </g>
+    <g id="xtick_29">
+     <g id="line2d_56"/>
+     <g id="text_59">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(409.220512 379.256642) rotate(-90)">Fact</text>
+     </g>
+    </g>
+    <g id="xtick_30">
+     <g id="line2d_57"/>
+     <g id="text_60">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(420.039302 368.19547) rotate(-90)">:</text>
+     </g>
+    </g>
+    <g id="xtick_31">
+     <g id="line2d_58"/>
+     <g id="text_61">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(430.858092 378.738673) rotate(-90)"> the</text>
+     </g>
+    </g>
+    <g id="xtick_32">
+     <g id="line2d_59"/>
+     <g id="text_62">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(441.676881 378.560939) rotate(-90)"> Eiff</text>
+     </g>
+    </g>
+    <g id="xtick_33">
+     <g id="line2d_60"/>
+     <g id="text_63">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(452.495671 371.811095) rotate(-90)">el</text>
+     </g>
+    </g>
+    <g id="xtick_34">
+     <g id="line2d_61"/>
+     <g id="text_64">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(463.314461 386.901251) rotate(-90)"> Tower</text>
+     </g>
+    </g>
+    <g id="xtick_35">
+     <g id="line2d_62"/>
+     <g id="text_65">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(474.133251 373.263439) rotate(-90)"> is</text>
+     </g>
+    </g>
+    <g id="xtick_36">
+     <g id="line2d_63"/>
+     <g id="text_66">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(484.952041 373.99672) rotate(-90)"> in</text>
+     </g>
+    </g>
+    <g id="xtick_37">
+     <g id="line2d_64"/>
+     <g id="text_67">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(495.770831 383.545626) rotate(-90)"> Paris</text>
+     </g>
+    </g>
+    <g id="xtick_38">
+     <g id="line2d_65"/>
+     <g id="text_68">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(506.589621 368.071564) rotate(-90)">.</text>
+     </g>
+    </g>
+    <g id="xtick_39">
+     <g id="line2d_66"/>
+     <g id="text_69">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(517.408411 381.322423) rotate(-90)"> Fact</text>
+     </g>
+    </g>
+    <g id="xtick_40">
+     <g id="line2d_67"/>
+     <g id="text_70">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(528.227201 368.19547) rotate(-90)">:</text>
+     </g>
+    </g>
+    <g id="xtick_41">
+     <g id="line2d_68"/>
+     <g id="text_71">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(539.04599 383.545626) rotate(-90)"> Paris</text>
+     </g>
+    </g>
+    <g id="xtick_42">
+     <g id="line2d_69"/>
+     <g id="text_72">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(549.86478 373.263439) rotate(-90)"> is</text>
+     </g>
+    </g>
+    <g id="xtick_43">
+     <g id="line2d_70"/>
+     <g id="text_73">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(560.68357 373.99672) rotate(-90)"> in</text>
+     </g>
+    </g>
+    <g id="xtick_44">
+     <g id="line2d_71"/>
+     <g id="text_74">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(571.50236 389.687111) rotate(-90)"> France</text>
+     </g>
+    </g>
+    <g id="xtick_45">
+     <g id="line2d_72"/>
+     <g id="text_75">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(582.32115 368.071564) rotate(-90)">.</text>
+     </g>
+    </g>
+    <g id="xtick_46">
+     <g id="line2d_73"/>
+     <g id="text_76">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(593.13994 380.160548) rotate(-90)"> The</text>
+     </g>
+    </g>
+    <g id="xtick_47">
+     <g id="line2d_74"/>
+     <g id="text_77">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(603.95873 378.560939) rotate(-90)"> Eiff</text>
+     </g>
+    </g>
+    <g id="xtick_48">
+     <g id="line2d_75"/>
+     <g id="text_78">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(614.77752 371.811095) rotate(-90)">el</text>
+     </g>
+    </g>
+    <g id="xtick_49">
+     <g id="line2d_76"/>
+     <g id="text_79">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(625.59631 386.901251) rotate(-90)"> Tower</text>
+     </g>
+    </g>
+    <g id="xtick_50">
+     <g id="line2d_77"/>
+     <g id="text_80">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(636.415099 373.263439) rotate(-90)"> is</text>
+     </g>
+    </g>
+    <g id="xtick_51">
+     <g id="line2d_78"/>
+     <g id="text_81">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(647.233889 373.99672) rotate(-90)"> in</text>
+     </g>
+    </g>
+    <g id="xtick_52">
+     <g id="line2d_79"/>
+     <g id="text_82">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(658.052679 378.738673) rotate(-90)"> the</text>
+     </g>
+    </g>
+    <g id="xtick_53">
+     <g id="line2d_80"/>
+     <g id="text_83">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(668.871469 392.928986) rotate(-90)"> country</text>
+     </g>
+    </g>
+    <g id="xtick_54">
+     <g id="line2d_81"/>
+     <g id="text_84">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(679.690259 374.336954) rotate(-90)"> of</text>
+     </g>
+    </g>
+    <g id="text_85">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #c3c2b7" x="537.252397" y="403.007736" transform="rotate(-0 537.252397 403.007736)">source (key) token</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_28">
+     <g id="line2d_82"/>
+     <g id="text_86">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="78.277343" transform="rotate(-0 387.698733 78.277343)">⟨bos⟩</text>
+     </g>
+    </g>
+    <g id="ytick_29">
+     <g id="line2d_83"/>
+     <g id="text_87">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="89.096133" transform="rotate(-0 387.698733 89.096133)">Fact</text>
+     </g>
+    </g>
+    <g id="ytick_30">
+     <g id="line2d_84"/>
+     <g id="text_88">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="99.914923" transform="rotate(-0 387.698733 99.914923)">:</text>
+     </g>
+    </g>
+    <g id="ytick_31">
+     <g id="line2d_85"/>
+     <g id="text_89">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="110.733712" transform="rotate(-0 387.698733 110.733712)"> the</text>
+     </g>
+    </g>
+    <g id="ytick_32">
+     <g id="line2d_86"/>
+     <g id="text_90">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="121.552502" transform="rotate(-0 387.698733 121.552502)"> Eiff</text>
+     </g>
+    </g>
+    <g id="ytick_33">
+     <g id="line2d_87"/>
+     <g id="text_91">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="132.371292" transform="rotate(-0 387.698733 132.371292)">el</text>
+     </g>
+    </g>
+    <g id="ytick_34">
+     <g id="line2d_88"/>
+     <g id="text_92">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="143.190082" transform="rotate(-0 387.698733 143.190082)"> Tower</text>
+     </g>
+    </g>
+    <g id="ytick_35">
+     <g id="line2d_89"/>
+     <g id="text_93">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="154.008872" transform="rotate(-0 387.698733 154.008872)"> is</text>
+     </g>
+    </g>
+    <g id="ytick_36">
+     <g id="line2d_90"/>
+     <g id="text_94">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="164.827662" transform="rotate(-0 387.698733 164.827662)"> in</text>
+     </g>
+    </g>
+    <g id="ytick_37">
+     <g id="line2d_91"/>
+     <g id="text_95">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="175.646452" transform="rotate(-0 387.698733 175.646452)"> Paris</text>
+     </g>
+    </g>
+    <g id="ytick_38">
+     <g id="line2d_92"/>
+     <g id="text_96">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="186.465242" transform="rotate(-0 387.698733 186.465242)">.</text>
+     </g>
+    </g>
+    <g id="ytick_39">
+     <g id="line2d_93"/>
+     <g id="text_97">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="197.284032" transform="rotate(-0 387.698733 197.284032)"> Fact</text>
+     </g>
+    </g>
+    <g id="ytick_40">
+     <g id="line2d_94"/>
+     <g id="text_98">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="208.102821" transform="rotate(-0 387.698733 208.102821)">:</text>
+     </g>
+    </g>
+    <g id="ytick_41">
+     <g id="line2d_95"/>
+     <g id="text_99">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="218.921611" transform="rotate(-0 387.698733 218.921611)"> Paris</text>
+     </g>
+    </g>
+    <g id="ytick_42">
+     <g id="line2d_96"/>
+     <g id="text_100">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="229.740401" transform="rotate(-0 387.698733 229.740401)"> is</text>
+     </g>
+    </g>
+    <g id="ytick_43">
+     <g id="line2d_97"/>
+     <g id="text_101">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="240.559191" transform="rotate(-0 387.698733 240.559191)"> in</text>
+     </g>
+    </g>
+    <g id="ytick_44">
+     <g id="line2d_98"/>
+     <g id="text_102">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="251.377981" transform="rotate(-0 387.698733 251.377981)"> France</text>
+     </g>
+    </g>
+    <g id="ytick_45">
+     <g id="line2d_99"/>
+     <g id="text_103">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="262.196771" transform="rotate(-0 387.698733 262.196771)">.</text>
+     </g>
+    </g>
+    <g id="ytick_46">
+     <g id="line2d_100"/>
+     <g id="text_104">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="273.015561" transform="rotate(-0 387.698733 273.015561)"> The</text>
+     </g>
+    </g>
+    <g id="ytick_47">
+     <g id="line2d_101"/>
+     <g id="text_105">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="283.834351" transform="rotate(-0 387.698733 283.834351)"> Eiff</text>
+     </g>
+    </g>
+    <g id="ytick_48">
+     <g id="line2d_102"/>
+     <g id="text_106">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="294.653141" transform="rotate(-0 387.698733 294.653141)">el</text>
+     </g>
+    </g>
+    <g id="ytick_49">
+     <g id="line2d_103"/>
+     <g id="text_107">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="305.47193" transform="rotate(-0 387.698733 305.47193)"> Tower</text>
+     </g>
+    </g>
+    <g id="ytick_50">
+     <g id="line2d_104"/>
+     <g id="text_108">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="316.29072" transform="rotate(-0 387.698733 316.29072)"> is</text>
+     </g>
+    </g>
+    <g id="ytick_51">
+     <g id="line2d_105"/>
+     <g id="text_109">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="327.10951" transform="rotate(-0 387.698733 327.10951)"> in</text>
+     </g>
+    </g>
+    <g id="ytick_52">
+     <g id="line2d_106"/>
+     <g id="text_110">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="337.9283" transform="rotate(-0 387.698733 337.9283)"> the</text>
+     </g>
+    </g>
+    <g id="ytick_53">
+     <g id="line2d_107"/>
+     <g id="text_111">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="348.74709" transform="rotate(-0 387.698733 348.74709)"> country</text>
+     </g>
+    </g>
+    <g id="ytick_54">
+     <g id="line2d_108"/>
+     <g id="text_112">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="387.698733" y="359.56588" transform="rotate(-0 387.698733 359.56588)"> of</text>
+     </g>
+    </g>
+    <g id="text_113">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #c3c2b7" x="355.11178" y="216.452119" transform="rotate(-90 355.11178 216.452119)">query token</text>
+    </g>
+   </g>
+   <g id="text_114">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #f0efec" x="391.198733" y="64.398456" transform="rotate(-0 391.198733 64.398456)">two-hop · attention L19 H1</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_6">
+    <path d="M 155.534889 617.395223 
+L 341.47303 617.395223 
+L 341.47303 431.457082 
+L 155.534889 431.457082 
+z
+" style="fill: #1a1a19"/>
+   </g>
+   <g clip-path="url(#p790bb1d0ca)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAQMAAAEDCAYAAAAx0WHLAAAFQklEQVR4nO3cv4rldx3H4dfMOTOzO7ubZHRZMG5WhGAQCQja2IiNYjrvQbBSEBGvwUsQbbwBSzHYWkpAkIBVkDRuYSIo2TA7f46Fnwuw+P6Qwee5gDc/DocX3+pz9Jnv/PzQBn70wx8s3/zFT769fLPq+tW3lm8e3V4v36w67O4t37x58HT5ZtXuweNNdg8f/WX95qMvLN+s6sXflk/uLt5cvll1vMkqcOeIAVCJATDEAKjEABhiAFRiAAwxACoxAIYYAJUYAEMMgEoMgCEGQCUGwBADoBIDYIgBUIkBMMQAqMQAGPvd2YNNhq9vNji6fLhdv7nV7kbfenP++vrR3dn6zeroeLfJ7s299VeXj/cnyzerbk9fW77599/++Gj5aF4GwBADoBIDYIgBUIkBMMQAqMQAGGIAVGIADDEAKjEAhhgAlRgAQwyASgyAIQZAJQbAEAOgEgNgiAFQ1f700ZNNhv/418vlm1dPvrF8s+ro5T+Xb+4/fm/5ZtXtk68v3zw+ubd8s2p/9nCT3cPN1fLNrX6Dj9/92SbHS7fgZQBUYgAMMQAqMQCGGACVGABDDIBKDIAhBkAlBsAQA6ASA2CIAVCJATDEAKjEABhiAFRiAAwxACoxAIYYAFXtby7/tcnwt966v3zzT/94f/lm1fVrX16/efGV5ZtVt1cv1m9er79kXXV0vNtk9+byk+WbH/3up3fmivFWvAyASgyAIQZAJQbAEAOgEgNgiAFQiQEwxACoxAAYYgBUYgAMMQAqMQCGGACVGABDDIBKDIAhBkAlBsDYHw7bDP/+/fWHO28efXH5ZlWH6+WTN6+8uXyzan9+sXzz3sUbyzerTs8fbrL7wS+/+39/vHQLXgZAJQbAEAOgEgNgiAFQiQEwxACoxAAYYgBUYgAMMQAqMQCGGACVGABDDIBKDIAhBkAlBsAQA6ASA2CIAVDV/nBztcnwN790f/nmn29fLt+suj1/ffnm8afPl29WdfRs+eRW/wFXjO8WLwOgEgNgiAFQiQEwxACoxAAYYgBUYgAMMQAqMQCGGACVGABDDIBKDIAhBkAlBsAQA6ASA2CIAVCJATDEAKhqvzs732T4k8vb5Zunz/+wfLPq8u2vLt88evB4+WbV+eP115E//PX3XDHGywD4DzEAKjEAhhgAlRgAQwyASgyAIQZAJQbAEAOgEgNgiAFQiQEwxACoxAAYYgBUYgAMMQAqMQCGGABV7Y92J//rb/ivXT59Z5Pd04frj5fuTu4v3yzHS9mOlwFQiQEwxACoxAAYYgBUYgAMMQAqMQCGGACVGABDDIBKDIAhBkAlBsAQA6ASA2CIAVCJATDEAKjEABhiAFS1Pzt/dZPhT68Oyzd3T95evll1fvG55Zsf/OodV4y5U7wMgEoMgCEGQCUGwBADoBIDYIgBUIkBMMQAqMQAGGIAVGIADDEAKjEAhhgAlRgAQwyASgyAIQZAJQbA2N9/5bObDD+92C/f3J2eL98sx0uhvAyAIQZAJQbAEAOgEgNgiAFQiQEwxACoxAAYYgBUYgAMMQAqMQCGGACVGABDDIBKDIAhBkAlBsAQA6ASA2DsP//Gs02GX7y8Xb75/Dffd8UYNuJlAFRiAAwxACoxAIYYAJUYAEMMgEoMgCEGQCUGwBADoBIDYIgBUIkBMMQAqMQAGGIAVGIADDEAKjEAxtF7H14dthj+2rMTx0vhDvEyACoxAIYYAJUYAEMMgEoMgCEGQCUGwBADoBIDYIgBUIkBMMQAqMQAGGIAVGIADDEAKjEAhhgAlRgAQwyAqv4NPn13ljVx+mIAAAAASUVORK5CYII=" id="image800539907e" transform="scale(1 -1) translate(0 -186.48)" x="155.534889" y="-430.915223" width="186.48" height="186.48"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_55">
+     <g id="line2d_109"/>
+     <g id="text_115">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(165.075906 637.45702) rotate(-90)">⟨bos⟩</text>
+     </g>
+    </g>
+    <g id="xtick_56">
+     <g id="line2d_110"/>
+     <g id="text_116">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(180.570751 626.827489) rotate(-90)">bl</text>
+     </g>
+    </g>
+    <g id="xtick_57">
+     <g id="line2d_111"/>
+     <g id="text_117">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(196.065596 631.671004) rotate(-90)">orp</text>
+     </g>
+    </g>
+    <g id="xtick_58">
+     <g id="line2d_112"/>
+     <g id="text_118">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(211.560441 633.368114) rotate(-90)"> fen</text>
+     </g>
+    </g>
+    <g id="xtick_59">
+     <g id="line2d_113"/>
+     <g id="text_119">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(227.055286 624.659129) rotate(-90)">k</text>
+     </g>
+    </g>
+    <g id="xtick_60">
+     <g id="line2d_114"/>
+     <g id="text_120">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(242.550131 634.917957) rotate(-90)"> dax</text>
+     </g>
+    </g>
+    <g id="xtick_61">
+     <g id="line2d_115"/>
+     <g id="text_121">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(258.044976 632.863348) rotate(-90)"> ulo</text>
+     </g>
+    </g>
+    <g id="xtick_62">
+     <g id="line2d_116"/>
+     <g id="text_122">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(273.539821 628.89327) rotate(-90)"> bl</text>
+     </g>
+    </g>
+    <g id="xtick_63">
+     <g id="line2d_117"/>
+     <g id="text_123">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(289.034666 631.671004) rotate(-90)">orp</text>
+     </g>
+    </g>
+    <g id="xtick_64">
+     <g id="line2d_118"/>
+     <g id="text_124">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(304.529511 633.368114) rotate(-90)"> fen</text>
+     </g>
+    </g>
+    <g id="xtick_65">
+     <g id="line2d_119"/>
+     <g id="text_125">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(320.024356 624.659129) rotate(-90)">k</text>
+     </g>
+    </g>
+    <g id="xtick_66">
+     <g id="line2d_120"/>
+     <g id="text_126">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(335.519201 634.917957) rotate(-90)"> dax</text>
+     </g>
+    </g>
+    <g id="text_127">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #c3c2b7" x="248.50396" y="647.53577" transform="rotate(-0 248.50396 647.53577)">source (key) token</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_55">
+     <g id="line2d_121"/>
+     <g id="text_128">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="152.034889" y="441.673997" transform="rotate(-0 152.034889 441.673997)">⟨bos⟩</text>
+     </g>
+    </g>
+    <g id="ytick_56">
+     <g id="line2d_122"/>
+     <g id="text_129">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="152.034889" y="457.168842" transform="rotate(-0 152.034889 457.168842)">bl</text>
+     </g>
+    </g>
+    <g id="ytick_57">
+     <g id="line2d_123"/>
+     <g id="text_130">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="152.034889" y="472.663687" transform="rotate(-0 152.034889 472.663687)">orp</text>
+     </g>
+    </g>
+    <g id="ytick_58">
+     <g id="line2d_124"/>
+     <g id="text_131">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="152.034889" y="488.158532" transform="rotate(-0 152.034889 488.158532)"> fen</text>
+     </g>
+    </g>
+    <g id="ytick_59">
+     <g id="line2d_125"/>
+     <g id="text_132">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="152.034889" y="503.653377" transform="rotate(-0 152.034889 503.653377)">k</text>
+     </g>
+    </g>
+    <g id="ytick_60">
+     <g id="line2d_126"/>
+     <g id="text_133">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="152.034889" y="519.148222" transform="rotate(-0 152.034889 519.148222)"> dax</text>
+     </g>
+    </g>
+    <g id="ytick_61">
+     <g id="line2d_127"/>
+     <g id="text_134">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="152.034889" y="534.643067" transform="rotate(-0 152.034889 534.643067)"> ulo</text>
+     </g>
+    </g>
+    <g id="ytick_62">
+     <g id="line2d_128"/>
+     <g id="text_135">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="152.034889" y="550.137912" transform="rotate(-0 152.034889 550.137912)"> bl</text>
+     </g>
+    </g>
+    <g id="ytick_63">
+     <g id="line2d_129"/>
+     <g id="text_136">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="152.034889" y="565.632758" transform="rotate(-0 152.034889 565.632758)">orp</text>
+     </g>
+    </g>
+    <g id="ytick_64">
+     <g id="line2d_130"/>
+     <g id="text_137">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="152.034889" y="581.127603" transform="rotate(-0 152.034889 581.127603)"> fen</text>
+     </g>
+    </g>
+    <g id="ytick_65">
+     <g id="line2d_131"/>
+     <g id="text_138">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="152.034889" y="596.622448" transform="rotate(-0 152.034889 596.622448)">k</text>
+     </g>
+    </g>
+    <g id="ytick_66">
+     <g id="line2d_132"/>
+     <g id="text_139">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="152.034889" y="612.117293" transform="rotate(-0 152.034889 612.117293)"> dax</text>
+     </g>
+    </g>
+    <g id="text_140">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #c3c2b7" x="129.809342" y="524.426153" transform="rotate(-90 129.809342 524.426153)">query token</text>
+    </g>
+   </g>
+   <g id="text_141">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #f0efec" x="155.534889" y="425.457082" transform="rotate(-0 155.534889 425.457082)">induction · GDN L22 H13 (sink)</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_7">
+    <path d="M 497.367919 617.395223 
+L 683.30606 617.395223 
+L 683.30606 431.457082 
+L 497.367919 431.457082 
+z
+" style="fill: #1a1a19"/>
+   </g>
+   <g clip-path="url(#p93bfe41979)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAQMAAAEDCAYAAAAx0WHLAAAFN0lEQVR4nO3cO6vlZxmH4XvtvWbcDsETmkaIoogiaKGNouIHGAwMiKCV2NpaWNsKFiKIhz5GBCEGew/pPKNONHhAhYjmYAIZhpnJXjbPR3jfYpPr+gC/av3v9VbP4a0ffPTUDucXyyePL/x2+WbV4dW76zcv7y3frDqdXV+++cOfPbN8s+rWJ96zZXeL0+WW2cPpwfLN0+G4fLPqbMsqcOWIAVCJATDEAKjEABhiAFRiAAwxACoxAIYYAJUYAEMMgEoMgCEGQCUGwBADoBIDYIgBUIkBMMQAqMQAGMdrL/5hy/Dl696yfPPs/svLN6tO5zeWb9553xeWb1b96FtfXr556+PvXr5Zey4D77Lr4vC9hz+2fPO53/zgsHw0LwNgiAFQiQEwxACoxAAYYgBUYgAMMQAqMQCGGACVGABDDIBKDIAhBkAlBsAQA6ASA2CIAVCJATDEAKjqeDrbcwjywRvfu3zz/M6/lm/u8p2vfmnL7ue+8uT60cOm/4TTntktNn0Hu46X7uBlAFRiAAwxACoxAIYYAJUYAEMMgEoMgCEGQCUGwBADoBIDYIgBUIkBMMQAqMQAGGIAVGIADDEAKjEAhhgAVR0Plw/2DL90e/nm6fzG8s2qJ596evnmpz7yyPLNqtNh/RXfw2nPb+B0dn3LbqfL5ZPP/vNvV+aK8S5eBkAlBsAQA6ASA2CIAVCJATDEAKjEABhiAFRiAAwxACoxAIYYAJUYAEMMgEoMgCEGQCUGwBADoBIDYBxPhz09OLv73PLNJ556Zvlm1c1Pfmj55q7K7jheuutw6asPvXPL7n+e/slr/njpDl4GQCUGwBADoBIDYIgBUIkBMMQAqMQAGGIAVGIADDEAKjEAhhgAlRgAQwyASgyAIQZAJQbAEAOgEgNgiAFQ1eH7v3jltGP4i5//9PLN4/s/u3yz6u6zv1u+efHXx5dvVrXhmvW9hz+6fLPq+V99zxXjK8TLAKjEABhiAFRiAAwxACoxAIYYAJUYAEMMgEoMgCEGQCUGwBADoBIDYIgBUIkBMMQAqMQAGGIAVGIADDEAqjq+6camHrzr5vLJB398bPlm1cVLf14/enZ9/WZ1ee2h5ZuuGFNeBsAQA6ASA2CIAVCJATDEAKjEABhiAFRiAAwxACoxAIYYAJUYAEMMgEoMgCEGQCUGwBADoBIDYIgBUNXhbY9+47Rj+P4rLyzfvHH7m8s3q07nN5ZvfvfHv1++WXXzA693vJQtvAyASgyAIQZAJQbAEAOgEgNgiAFQiQEwxACoxAAYYgBUYgAMMQAqMQCGGACVGABDDIBKDIAhBkAlBsAQA6Cqw7d/+vKW68hff+JPyzeff/wzyzerTucXyzf//ffbrhhzpXgZAJUYAEMMgEoMgCEGQCUGwBADoBIDYIgBUIkBMMQAqMQAGGIAVGIADDEAKjEAhhgAlRgAQwyASgyAcXz7m69tGf7vX369fPPeO24t36x68edfc7yU1zwvA6ASA2CIAVCJATDEAKjEABhiAFRiAAwxACoxAIYYAJUYAEMMgEoMgCEGQCUGwBADoBIDYIgBUIkBMMQAqOr4hos9Pbh/53/LN10xhn28DIBKDIAhBkAlBsAQA6ASA2CIAVCJATDEAKjEABhiAFRiAAwxACoxAIYYAJUYAEMMgEoMgCEGQCUGwDj88h/3TzuGP/zINcdL4QrxMgAqMQCGGACVGABDDIBKDIAhBkAlBsAQA6ASA2CIAVCJATDEAKjEABhiAFRiAAwxACoxAIYYAJUYAEMMgKr+D4FehK791E2eAAAAAElFTkSuQmCC" id="imageac7c396f9e" transform="scale(1 -1) translate(0 -186.48)" x="497.367919" y="-430.915223" width="186.48" height="186.48"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_67">
+     <g id="line2d_133"/>
+     <g id="text_142">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(506.908936 637.45702) rotate(-90)">⟨bos⟩</text>
+     </g>
+    </g>
+    <g id="xtick_68">
+     <g id="line2d_134"/>
+     <g id="text_143">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(522.403781 626.827489) rotate(-90)">bl</text>
+     </g>
+    </g>
+    <g id="xtick_69">
+     <g id="line2d_135"/>
+     <g id="text_144">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(537.898626 631.671004) rotate(-90)">orp</text>
+     </g>
+    </g>
+    <g id="xtick_70">
+     <g id="line2d_136"/>
+     <g id="text_145">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(553.393471 633.368114) rotate(-90)"> fen</text>
+     </g>
+    </g>
+    <g id="xtick_71">
+     <g id="line2d_137"/>
+     <g id="text_146">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(568.888316 624.659129) rotate(-90)">k</text>
+     </g>
+    </g>
+    <g id="xtick_72">
+     <g id="line2d_138"/>
+     <g id="text_147">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(584.383161 634.917957) rotate(-90)"> dax</text>
+     </g>
+    </g>
+    <g id="xtick_73">
+     <g id="line2d_139"/>
+     <g id="text_148">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(599.878006 632.863348) rotate(-90)"> ulo</text>
+     </g>
+    </g>
+    <g id="xtick_74">
+     <g id="line2d_140"/>
+     <g id="text_149">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(615.372851 628.89327) rotate(-90)"> bl</text>
+     </g>
+    </g>
+    <g id="xtick_75">
+     <g id="line2d_141"/>
+     <g id="text_150">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(630.867696 631.671004) rotate(-90)">orp</text>
+     </g>
+    </g>
+    <g id="xtick_76">
+     <g id="line2d_142"/>
+     <g id="text_151">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(646.362541 633.368114) rotate(-90)"> fen</text>
+     </g>
+    </g>
+    <g id="xtick_77">
+     <g id="line2d_143"/>
+     <g id="text_152">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(661.857386 624.659129) rotate(-90)">k</text>
+     </g>
+    </g>
+    <g id="xtick_78">
+     <g id="line2d_144"/>
+     <g id="text_153">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #c3c2b7" transform="translate(677.352231 634.917957) rotate(-90)"> dax</text>
+     </g>
+    </g>
+    <g id="text_154">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #c3c2b7" x="590.33699" y="647.53577" transform="rotate(-0 590.33699 647.53577)">source (key) token</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_67">
+     <g id="line2d_145"/>
+     <g id="text_155">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="493.867919" y="441.673997" transform="rotate(-0 493.867919 441.673997)">⟨bos⟩</text>
+     </g>
+    </g>
+    <g id="ytick_68">
+     <g id="line2d_146"/>
+     <g id="text_156">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="493.867919" y="457.168842" transform="rotate(-0 493.867919 457.168842)">bl</text>
+     </g>
+    </g>
+    <g id="ytick_69">
+     <g id="line2d_147"/>
+     <g id="text_157">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="493.867919" y="472.663687" transform="rotate(-0 493.867919 472.663687)">orp</text>
+     </g>
+    </g>
+    <g id="ytick_70">
+     <g id="line2d_148"/>
+     <g id="text_158">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="493.867919" y="488.158532" transform="rotate(-0 493.867919 488.158532)"> fen</text>
+     </g>
+    </g>
+    <g id="ytick_71">
+     <g id="line2d_149"/>
+     <g id="text_159">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="493.867919" y="503.653377" transform="rotate(-0 493.867919 503.653377)">k</text>
+     </g>
+    </g>
+    <g id="ytick_72">
+     <g id="line2d_150"/>
+     <g id="text_160">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="493.867919" y="519.148222" transform="rotate(-0 493.867919 519.148222)"> dax</text>
+     </g>
+    </g>
+    <g id="ytick_73">
+     <g id="line2d_151"/>
+     <g id="text_161">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="493.867919" y="534.643067" transform="rotate(-0 493.867919 534.643067)"> ulo</text>
+     </g>
+    </g>
+    <g id="ytick_74">
+     <g id="line2d_152"/>
+     <g id="text_162">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="493.867919" y="550.137912" transform="rotate(-0 493.867919 550.137912)"> bl</text>
+     </g>
+    </g>
+    <g id="ytick_75">
+     <g id="line2d_153"/>
+     <g id="text_163">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="493.867919" y="565.632758" transform="rotate(-0 493.867919 565.632758)">orp</text>
+     </g>
+    </g>
+    <g id="ytick_76">
+     <g id="line2d_154"/>
+     <g id="text_164">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="493.867919" y="581.127603" transform="rotate(-0 493.867919 581.127603)"> fen</text>
+     </g>
+    </g>
+    <g id="ytick_77">
+     <g id="line2d_155"/>
+     <g id="text_165">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="493.867919" y="596.622448" transform="rotate(-0 493.867919 596.622448)">k</text>
+     </g>
+    </g>
+    <g id="ytick_78">
+     <g id="line2d_156"/>
+     <g id="text_166">
+      <text style="font-size: 6.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #c3c2b7" x="493.867919" y="612.117293" transform="rotate(-0 493.867919 612.117293)"> dax</text>
+     </g>
+    </g>
+    <g id="text_167">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #c3c2b7" x="471.642372" y="524.426153" transform="rotate(-90 471.642372 524.426153)">query token</text>
+    </g>
+   </g>
+   <g id="text_168">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #f0efec" x="497.367919" y="425.457082" transform="rotate(-0 497.367919 425.457082)">induction · attention L11 H1</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_8">
+    <path d="M 715.003078 424.334592 
+L 725.398651 424.334592 
+L 725.398651 216.423143 
+L 715.003078 216.423143 
+z
+" style="fill: #1a1a19"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAA4AAAEhCAYAAABPxZGGAAABY0lEQVR4nO2aQRKDMAwDgfKJ9v//pC/IZc1ICDt3jbG9UZy0++/3vTawzm0/iG5jqkrE84JBeUSDkOZ4qT/VAICjqh8Y8f3IcQDkrBrI4S7XYSPnOLmBVXVxHEd5THEsyNFDR+7kUVUd5FarcJQnFWeHwg0KYcBCRJpjwQF4cdTtgLqkHCtOPrvjQRFhbaIAKBQnxx7VOTYBgK2kHPVHQAdDbjB1VAB4/e5Igpy2w3Fa8T7C2xyPKM8xqY8c8unjUpjk5Lw46meZnD5GOUBOH/VDoHxbVRxg+ni/MGqWoydyzKDbo48NJuSDXsrwbe7gObKIHABDcZguDABxxAoA6reOqHbIkWO6LAcY5O6P2MMBmC7JAQy/sIwDPCmi4V2uMJJB4SC3XlkOEINcDjlJsxx+zzF86gCwFhYAgMIcQ64gp37Q6zBa5wDguJTRiDlVNVhHkpPL/7w0AKxXAQAqzHkn/wNmjhHnTS6VDAAAAABJRU5ErkJggg==" id="image267166bbf1" transform="scale(1 -1) translate(0 -208.08)" x="714.96" y="-216" width="10.08" height="208.08"/>
+   <g id="matplotlib.axis_9"/>
+   <g id="matplotlib.axis_10">
+    <g id="ytick_79">
+     <g id="line2d_157">
+      <defs>
+       <path id="mcce12d4d2d" d="M 0 0 
+L 3.5 0 
+" style="stroke: #898781; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mcce12d4d2d" x="725.398651" y="424.334592" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_169">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #c3c2b7" x="732.398651" y="426.994045" transform="rotate(-0 732.398651 426.994045)">0.0</text>
+     </g>
+    </g>
+    <g id="ytick_80">
+     <g id="line2d_158">
+      <g>
+       <use xlink:href="#mcce12d4d2d" x="725.398651" y="331.353765" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_170">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #c3c2b7" x="732.398651" y="334.013218" transform="rotate(-0 732.398651 334.013218)">0.2</text>
+     </g>
+    </g>
+    <g id="ytick_81">
+     <g id="line2d_159">
+      <g>
+       <use xlink:href="#mcce12d4d2d" x="725.398651" y="292.839846" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_171">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #c3c2b7" x="732.398651" y="295.499299" transform="rotate(-0 732.398651 295.499299)">0.4</text>
+     </g>
+    </g>
+    <g id="ytick_82">
+     <g id="line2d_160">
+      <g>
+       <use xlink:href="#mcce12d4d2d" x="725.398651" y="263.287076" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_172">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #c3c2b7" x="732.398651" y="265.946529" transform="rotate(-0 732.398651 265.946529)">0.6</text>
+     </g>
+    </g>
+    <g id="ytick_83">
+     <g id="line2d_161">
+      <g>
+       <use xlink:href="#mcce12d4d2d" x="725.398651" y="238.372938" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_173">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #c3c2b7" x="732.398651" y="241.032391" transform="rotate(-0 732.398651 241.032391)">0.8</text>
+     </g>
+    </g>
+    <g id="ytick_84">
+     <g id="line2d_162">
+      <g>
+       <use xlink:href="#mcce12d4d2d" x="725.398651" y="216.423143" style="fill: #898781; stroke: #898781; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_174">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #c3c2b7" x="732.398651" y="219.082596" transform="rotate(-0 732.398651 219.082596)">1.0</text>
+     </g>
+    </g>
+    <g id="text_175">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: middle; fill: #c3c2b7" x="753.644588" y="320.378867" transform="rotate(-90 753.644588 320.378867)">|effective attention|, row-normalised (sqrt scale)</text>
+    </g>
+   </g>
+   <g id="LineCollection_1"/>
+  </g>
+  <g id="text_176">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: start; fill: #f0efec" x="19.31976" y="15.178359" transform="rotate(-0 19.31976 15.178359)">Frozen Gated DeltaNet heads as attention matrices, next to attention heads</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe35bcfd87f">
+   <rect x="49.365703" y="70.398456" width="292.107327" height="292.107327"/>
+  </clipPath>
+  <clipPath id="p15a7ea586c">
+   <rect x="391.198733" y="70.398456" width="292.107327" height="292.107327"/>
+  </clipPath>
+  <clipPath id="p790bb1d0ca">
+   <rect x="155.534889" y="431.457082" width="185.938141" height="185.938141"/>
+  </clipPath>
+  <clipPath id="p93bfe41979">
+   <rect x="497.367919" y="431.457082" width="185.938141" height="185.938141"/>
+  </clipPath>
+ </defs>
+</svg>
