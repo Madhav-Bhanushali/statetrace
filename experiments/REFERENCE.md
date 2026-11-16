@@ -1,6 +1,6 @@
 # Reference environment and graphs (Qwen3-0.6B, circuit-tracer)
 
-## Environment (`/opt/bonsai/dev-tools/.venv-ct`, server)
+## Environment (separate venv with circuit-tracer, transformers ≤ 4.57)
 - `uv venv --system-site-packages --python /usr/bin/python3`; torch 2.12.0+cu130 and numpy 2.4.6 come from the
   system site-packages (NOT reinstalled; torch.__file__ is /usr/local/lib/python3.12/dist-packages).
 - circuit-tracer from https://github.com/decoderesearch/circuit-tracer, **commit 255d989e93be1299d53d67b59e9fd76a0e274b14**

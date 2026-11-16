@@ -30,10 +30,13 @@ def _faith_block(rows, key):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--graphs", default="runs/qwen3/graphs")
+    ap.add_argument("--results", default="results/qwen3", help="where the JSON/CSV results go")
+    ap.add_argument("--summary-out", default="runs/qwen3/summary.json")
+    ap.add_argument("--transcoders-label", default="mwhanna/qwen3-0.6b-transcoders-lowl0@f28e5268")
     a = ap.parse_args()
     gd = ROOT / a.graphs
     rows = [json.load(open(p)) for p in sorted(gd.glob("p*.summary.json"))]
-    res_dir = ROOT / "results" / "qwen3"
+    res_dir = ROOT / a.results
     res_dir.mkdir(parents=True, exist_ok=True)
 
     # per-prompt table
@@ -104,7 +107,7 @@ def main():
         return dict(median=statistics.median(v), min=min(v), max=max(v)) if v else None
 
     summary = dict(
-        model="Qwen/Qwen3-0.6B", transcoders="mwhanna/qwen3-0.6b-transcoders-lowl0@f28e5268", n_layers=N_LAYERS,
+        model="Qwen/Qwen3-0.6B", transcoders=a.transcoders_label, n_layers=N_LAYERS,
         n_prompts=len(rows), n_answer_rank0=len(correct),
         flagged_not_rank0=[(r["index"], r["slug"], r["answer_token"], r["qwen3_top1"]) for r in rows
                            if r["answer_rank"] != 0],
@@ -121,7 +124,8 @@ def main():
                "Logit 0 is Qwen3.5's top-1 string tokenised by Qwen3 (first token if it splits).",
                "path_mass cross_by_mixer_* uses mixer_write_norms weights (analysis_common)."],
     )
-    out = ROOT / "runs" / "qwen3" / "summary.json"
+    out = ROOT / a.summary_out
+    out.parent.mkdir(parents=True, exist_ok=True)
     json.dump(summary, open(out, "w"), indent=1, default=str)
     json.dump(summary, open(res_dir / "summary.json", "w"), indent=1, default=str)
     print(json.dumps({k: summary[k] for k in ("n_prompts", "n_answer_rank0", "replacement_score",

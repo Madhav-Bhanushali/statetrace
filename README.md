@@ -84,12 +84,12 @@ All numbers are means over prompts and come from [results/](results).
 - The ordering holds in every prompt category ([fig a](figures/fig_a_paths_by_category_light.png)).
 - Assigning a mixed path to individual layers is a heuristic (proportional to mixer write norms). The three-way split is exact.
 
-**2. Copying runs through attention heads; long-range recall leans on the recurrent state.**
-- The strongest induction heads are all attention heads (L11 H1 induction score 0.95, L15 H7 0.92).
-- On the 7 induction and two-hop prompts, influence from 4 or more tokens back is 0.19 GDN-only against 0.05 attention-only ([fig b](figures/fig_b_distance_light.png)).
+**2. Copying runs through attention heads; long-range two-hop recall runs through the recurrent state.**
+- The strongest induction heads are all attention heads (L11 H1 induction score 0.95, L15 H7 0.92). Per layer, attention also carries more far (≥ 4 tokens) influence on induction prompts: 0.0128 vs 0.0059 per GDN layer, with sink edges excluded.
+- On two-hop prompts, influence from 4 or more tokens back is 0.236 GDN-only against 0.034 attention-only ([fig b](figures/fig_b_distance_light.png)). With every edge sourced at positions 0–1 removed, it is 0.225 vs 0.038, or 0.0125 vs 0.0063 per layer. GDN leads on all 4 two-hop prompts ([results/qwen35_sinks](results/qwen35_sinks/FINDINGS.md)).
 - In the Eiffel prompt, the strongest edge reaches 22 tokens back from " Eiff" to the answer. Its weight is 0.75 GDN-only out of 1.09.
   - At head level, the largest single direct write along that edge is attention L19 H1 (0.36), then GDN L20 H4 (0.28) ([experiments/gdn_head_contrib.py](experiments/gdn_head_contrib.py)). The GDN share is spread over many heads.
-- **Caveat:** many GDN heads put large weight on positions 0–1. In 2 of the 4 two-hop prompts, at least 84% of the influence in the 10 strongest cross-position edges starts there, so part of the long-range GDN mass is sink-like rather than content retrieval.
+- **Sinks:** many GDN heads put large weight on positions 0–1, and in 2 of the 4 two-hop prompts at least 84% of the influence in the 10 strongest cross-position edges starts there. But the long tail of content-sourced edges carries most of the far GDN mass: on two-hop prompts only 21% of it starts at a sink. Across all 42 prompts sinks matter more (56% of far GDN-only mass vs 44% for attention), and without them the per-layer far mass of the two mixer types is about equal (0.0047 vs 0.0040).
 
 **3. Faithfulness: the hybrid's graphs are as faithful as the pure-attention ones, and better only in late layers.**
 
@@ -162,17 +162,16 @@ tests/            107 tests (exactness, linearity, circuit-tracer agreement, fai
   - Qwen3 traces the first sub-token of 6 multi-token answers.
 - **Small ablation sample.** 50 ablations per prompt on 14 prompts, so per-layer faithfulness is noisy.
 - **Per-layer transcoders, not CLTs.** Features are not yet labelled.
-- **Sink positions not separated.** The cross-position split still includes paths from positions 0–1. Rerunning it without them needs the full graphs again (~14 GB VRAM per prompt).
 - **Unmatched baseline.** A fair architecture comparison needs Qwen3 transcoders trained with our recipe; see the confound note under Results.
 
 ## Citation
 
 ```bibtex
 @misc{statetrace2026,
-  author = {TODO},
+  author = {Madhav Bhanushali},
   title  = {statetrace: Exact Circuit Tracing for Hybrid Linear-Attention Language Models},
   year   = {2026},
-  url    = {https://github.com/TODO/statetrace}
+  url    = {https://github.com/Madhav-Bhanushali/statetrace}
 }
 ```
 

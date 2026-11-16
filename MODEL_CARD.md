@@ -18,7 +18,7 @@ tags:
 
 Per-layer transcoders (PLTs) for all 24 layers of [Qwen/Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B). That model is a hybrid: 18 Gated DeltaNet layers and 6 full-attention layers.
 
-Each transcoder reads the MLP input and predicts the MLP output through 16,384 sparse JumpReLU features. They were trained for [statetrace](https://github.com/TODO/statetrace), which computes attribution graphs (circuit tracing) for hybrid linear-attention models.
+Each transcoder reads the MLP input and predicts the MLP output through 16,384 sparse JumpReLU features. They were trained for [statetrace](https://github.com/Madhav-Bhanushali/statetrace), which computes attribution graphs (circuit tracing) for hybrid linear-attention models.
 
 The files are in [circuit-tracer](https://github.com/safety-research/circuit-tracer)'s transcoder format:
 - `config.yaml`, with hooks `mlp.hook_in` → `mlp.hook_out`;
@@ -105,7 +105,7 @@ Attribution graphs built with these transcoders on 42 short prompts have a mean 
 @software{statetrace2026,
   title  = {statetrace: circuit tracing for hybrid linear-attention language models},
   year   = {2026},
-  url    = {https://github.com/TODO/statetrace}
+  url    = {https://github.com/Madhav-Bhanushali/statetrace}
 }
 ```
 

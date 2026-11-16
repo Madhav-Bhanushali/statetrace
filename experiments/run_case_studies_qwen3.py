@@ -114,6 +114,7 @@ def main():
     ap.add_argument("--out", default="runs/qwen3/graphs")
     ap.add_argument("--only", default=None)
     ap.add_argument("--max-gb", type=float, default=15.0)
+    ap.add_argument("--transcoders", default=TC, help="HF repo id or local circuit-tracer-format transcoder dir")
     a = ap.parse_args()
     torch.cuda.set_per_process_memory_fraction(a.max_gb / (torch.cuda.get_device_properties(0).total_memory / 2**30))
 
@@ -128,7 +129,7 @@ def main():
     todo = [int(x) for x in a.only.split(",")] if a.only else list(range(len(cases)))
     fsub = json.load(open(ROOT / "experiments" / "faithfulness_subset.json"))
     t0 = time.time()
-    rm = ReplacementModel.from_pretrained(MODEL, TC, dtype=torch.float32)
+    rm = ReplacementModel.from_pretrained(MODEL, a.transcoders, dtype=torch.float32)
     print(f"loaded in {time.time() - t0:.1f}s", flush=True)
     ltypes = ac.layer_types_of(rm.model)
 
@@ -191,7 +192,7 @@ def main():
         gp.to_pt(str(out / f"{slug}.pruned.pt"))
         res["pruned_feature_nodes"] = int(gp.n_features)
         del gp
-        res["graph_files"] = create_graph_files(g, slug, str(out), scan_name="qwen3-0.6b-transcoders-lowl0",
+        res["graph_files"] = create_graph_files(g, slug, str(out), scan_name=Path(a.transcoders.rstrip("/")).name,
                                                 tokenizer=rm.tokenizer)
         import gzip, shutil
         with open(out / f"{slug}.json", "rb") as fi, gzip.open(out / f"{slug}.json.gz", "wb") as fo:
@@ -208,7 +209,7 @@ def main():
 
     # collect
     rows = [json.load(open(p)) for p in sorted(out.glob("*.summary.json"))]
-    json.dump(dict(settings=dict(SET, model=MODEL, transcoders=TC), graphs=rows), open(out / "all_summaries.json", "w"),
+    json.dump(dict(settings=dict(SET, model=MODEL, transcoders=a.transcoders), graphs=rows), open(out / "all_summaries.json", "w"),
               indent=1, default=str)
     print(f"done: {len(rows)} summaries", flush=True)
 

@@ -65,7 +65,6 @@ def main() -> int:
         ("per-layer alloc", f"{pa['alloc_gdn_per_layer']:.3f} for a GDN layer and {pa['alloc_attn_per_layer']:.3f}"),
         ("per-layer feature mass", f"{s35['layer_mass']['feature_gdn_per_layer']:.3f} vs "
                                    f"{s35['layer_mass']['feature_attn_per_layer']:.3f}"),
-        ("far GDN vs attn (long-range prompts)", f"{f2(pl['far_gdn_only'])} GDN-only against {f2(pl['far_attn_only'])}"),
         ("replacement", f"{f2(s35['graph']['mean_replacement_score'])} vs "
                         f"{f2(mean(float(r['replacement_score']) for r in pp3))}"),
         ("completeness score", f"{f2(s35['graph']['mean_completeness_score'])} vs "
@@ -123,7 +122,22 @@ def main() -> int:
         sink = sum(abs(float(r["influence"])) for r in es if int(r["source"].split(":p")[1]) <= 1)
         shares.append(sink / tot)
     hi = sorted(shares)[-2:]
-    checks.append(("sink caveat", f"In {len(hi)} of the {len(two)} two-hop prompts, at least {100 * min(hi):.0f}%"))
+    checks.append(("sink caveat", f"in {len(hi)} of the {len(two)} two-hop prompts at least {100 * min(hi):.0f}%"))
+
+    # sink-excluded far-mass split (experiments/sink_paths.py)
+    sk = json.load(open(ROOT / "results/qwen35_sinks/summary.json"))["models"]["qwen35"]
+    f3 = lambda x: f"{x:.3f}"
+    f4 = lambda x: f"{x:.4f}"
+    th, ind, al = sk["twohop"], sk["induction"], sk["all"]
+    checks += [
+        ("two-hop far, all", f"{f3(th['all']['far_split']['gdn_only'])} GDN-only against {f3(th['all']['far_split']['attn_only'])} attention-only"),
+        ("two-hop far, no sink", f"it is {f3(th['no_sink']['far_split']['gdn_only'])} vs {f3(th['no_sink']['far_split']['attn_only'])}, or "
+                                 f"{f4(th['no_sink']['far_per_layer']['gdn_only_per_gdn_layer'])} vs {f4(th['no_sink']['far_per_layer']['attn_only_per_attn_layer'])} per layer"),
+        ("induction per layer, no sink", f"{f4(ind['no_sink']['far_per_layer']['attn_only_per_attn_layer'])} vs {f4(ind['no_sink']['far_per_layer']['gdn_only_per_gdn_layer'])} per GDN layer"),
+        ("two-hop sink share", f"only {100 * th['removed']['share_of_far_removed']['gdn_only']:.0f}% of it starts at a sink"),
+        ("all-prompt sink share", f"{100 * al['removed']['share_of_far_removed']['gdn_only']:.0f}% of far GDN-only mass vs {100 * al['removed']['share_of_far_removed']['attn_only']:.0f}% for attention"),
+        ("all-prompt per layer, no sink", f"({f4(al['no_sink']['far_per_layer']['gdn_only_per_gdn_layer'])} vs {f4(al['no_sink']['far_per_layer']['attn_only_per_attn_layer'])})"),
+    ]
 
     pmin = min(v["pearson_r"] for v in val["Qwen3-0.6B/circuit_tracer_agreement"].values())
     checks.append(("circuit-tracer min Pearson (lower bound)",
