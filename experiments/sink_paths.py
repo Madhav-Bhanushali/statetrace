@@ -157,9 +157,10 @@ def run_qwen35(a):
     from statetrace.replacement import ReplacementModel
 
     cases = json.load(open(ROOT / "experiments" / "case_study_prompts.json"))["selected"]
-    out = OUT / "qwen35"
+    out = OUT / (a.out_tag or "qwen35")
     out.mkdir(parents=True, exist_ok=True)
     rm = ReplacementModel.from_pretrained(a.model or "Qwen/Qwen3.5-0.8B", ROOT / a.ckpt, dtype=torch.float32)
+    rm.prepend_special = not a.no_prefix
     todo = range(len(cases)) if a.only is None else [int(x) for x in a.only.split(",")]
     for i in todo:
         case = cases[i]
@@ -189,7 +190,7 @@ def run_qwen35(a):
             A_a = QP.variant_adjacency(rm, ctx, QP.PathMaskBackend(diag_gdn=True, diag_attn=False), lv)
             res = _dev_try(sink_path_split, g, A_g, A_a)
             # cross-check variant (a) against the stored exact split of runs/qwen35
-            ref_p = ROOT / "runs" / "qwen35" / "prompts" / f"p{i:02d}" / "summary.json"
+            ref_p = ROOT / "runs" / ("np/qwen35" if a.no_prefix else "qwen35") / "prompts" / f"p{i:02d}" / "summary.json"
             if ref_p.exists():
                 ref = json.load(open(ref_p)).get("exact_paths", {}).get("cross_split")
                 if ref:
@@ -221,6 +222,7 @@ def run_qwen3(a):
     if (ROOT / tc).exists():
         tc = ROOT / tc
     rm = ReplacementModel.from_pretrained(a.model or Q3.MODEL, tc, dtype=torch.float32)
+    rm.prepend_special = not a.no_prefix
     todo = range(len(cases)) if a.only is None else [int(x) for x in a.only.split(",")]
     for i in todo:
         case = cases[i]
@@ -273,7 +275,7 @@ def aggregate(a):
         rows = [json.load(open(p)) for p in sorted(d.glob("p*.json"))]
         if rows:
             models[m] = rows
-    n_layers = {m: ({"gdn": 18, "attn": 6} if m == "qwen35" else {"gdn": 0, "attn": 28}) for m in models}
+    n_layers = {m: ({"gdn": 18, "attn": 6} if m.endswith("qwen35") else {"gdn": 0, "attn": 28}) for m in models}
     groups = {"all": lambda r: True,
               "induction+twohop": lambda r: r["category"] in ("induction", "twohop"),
               "induction": lambda r: r["category"] == "induction",
@@ -281,7 +283,7 @@ def aggregate(a):
     summary = {"definition": __doc__.split("\n\n")[1].strip(), "far_means_distance_ge": 4, "models": {}}
     for m, rows in models.items():
         md = {"n_prompts": len(rows)}
-        if m == "qwen3":
+        if not m.endswith("qwen35"):
             md["n_prompts_qwen3_correct"] = sum(bool(r.get("qwen3_correct")) for r in rows)
         for gname, f in groups.items():
             rs = [r for r in rows if f(r)]
@@ -348,8 +350,9 @@ def main():
     ap.add_argument("--ckpt", default="runs/transcoders/qwen35_plt16k_k48/ckpt_000399M")
     ap.add_argument("--model", default=None)
     ap.add_argument("--transcoders", default=None, help="qwen3: transcoder repo / path (default mwhanna lowl0)")
-    ap.add_argument("--out-tag", default=None, help="qwen3: subfolder name instead of 'qwen3' (e.g. qwen3_matched)")
+    ap.add_argument("--out-tag", default=None, help="output subfolder name (default qwen35 / qwen3)")
     ap.add_argument("--only", default=None)
+    ap.add_argument("--no-prefix", action="store_true", help="trace the raw prompt (no prepended special token)")
     ap.add_argument("--gpu-gb", type=float, default=14.5)
     ap.add_argument("--threads", type=int, default=16, help="torch CPU threads (shared server)")
     a = ap.parse_args()

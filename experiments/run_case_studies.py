@@ -90,6 +90,9 @@ def main():
     ap.add_argument("--only", default=None, help="comma-separated prompt indices")
     ap.add_argument("--gpu-gb", type=float, default=14.5)
     ap.add_argument("--no-paths", action="store_true")
+    ap.add_argument("--no-prefix", action="store_true", help="trace the raw prompt (no prepended special token)")
+    ap.add_argument("--faith-all", action="store_true", help="faithfulness on all prompts, not the shared subset")
+    ap.add_argument("--top-k", type=int, default=None, help="ablations per prompt (default: subset file)")
     a = ap.parse_args()
     if torch.cuda.is_available():
         torch.cuda.set_per_process_memory_fraction(a.gpu_gb / (torch.cuda.get_device_properties(0).total_memory / 2**30))
@@ -109,6 +112,10 @@ def main():
     cases = json.load(open(ROOT / "experiments" / "case_study_prompts.json"))["selected"]
     fsub = json.load(open(ROOT / "experiments" / "faithfulness_subset.json"))
     faith_idx, top_k = set(fsub["indices"]), int(fsub["top_k"])
+    if a.faith_all:
+        faith_idx = set(range(len(cases)))
+    if a.top_k is not None:
+        top_k = a.top_k
     todo = range(len(cases)) if a.only is None else [int(x) for x in a.only.split(",")]
 
     t0 = time.time()
@@ -117,6 +124,7 @@ def main():
     layer_types = AC.layer_types_of(rm.model)
     print(f"loaded in {time.time() - t0:.1f}s; layer types: {''.join('G' if v == 'gdn' else 'A' for v in layer_types.values())}",
           flush=True)
+    rm.prepend_special = not a.no_prefix
     decoder_fn = lambda l, f: rm.transcoders[l]._get_decoder_vectors(f.cpu())  # noqa: E731
 
     for i in todo:

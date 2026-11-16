@@ -1,0 +1,1160 @@
+{
+ "method": "labelled by hand from top-activating held-out contexts and decoder logit lens",
+ "n_features": 60,
+ "n_labelled": 35,
+ "n_dense": 10,
+ "features": [
+  {
+   "layer": 23,
+   "feature": 12905,
+   "density": 0.00305249343832021,
+   "influence": 0.036351680755615234,
+   "prompts": [
+    25
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    "亲王",
+    "htt",
+    "гина",
+    "byte",
+    "liers",
+    "�"
+   ]
+  },
+  {
+   "layer": 23,
+   "feature": 10251,
+   "density": 0.4934409448818898,
+   "influence": 0.030172251164913177,
+   "prompts": [
+    2,
+    10,
+    12
+   ],
+   "label": "dense (fires on >25% of tokens), not interpretable",
+   "category": null,
+   "promotes": [
+    " competi",
+    " docum",
+    " diges",
+    " projec",
+    " collec",
+    " Conheça"
+   ]
+  },
+  {
+   "layer": 0,
+   "feature": 12437,
+   "density": 0.001062992125984252,
+   "influence": 0.02681916207075119,
+   "prompts": [
+    25
+   ],
+   "label": "'+' sign in formulas",
+   "category": "arithmetic",
+   "promotes": [
+    " cœur",
+    "cles",
+    ".\"</",
+    "iculo",
+    " Against",
+    "час"
+   ]
+  },
+  {
+   "layer": 23,
+   "feature": 14404,
+   "density": 0.4493175853018373,
+   "influence": 0.024213192984461784,
+   "prompts": [
+    12,
+    32,
+    36
+   ],
+   "label": "dense (fires on >25% of tokens), not interpretable",
+   "category": null,
+   "promotes": [
+    "ly",
+    "ed",
+    "ing",
+    " As",
+    " Nice",
+    " Far"
+   ]
+  },
+  {
+   "layer": 22,
+   "feature": 974,
+   "density": 0.003110236220472441,
+   "influence": 0.021876363083720207,
+   "prompts": [
+    25
+   ],
+   "label": "number three; promotes 3, three",
+   "category": "arithmetic",
+   "promotes": [
+    "3",
+    "３",
+    "three",
+    "�",
+    " three",
+    "³"
+   ]
+  },
+  {
+   "layer": 23,
+   "feature": 2266,
+   "density": 0.4983254593175853,
+   "influence": 0.020976660773158073,
+   "prompts": [
+    10,
+    25,
+    36
+   ],
+   "label": "dense (fires on >25% of tokens), not interpretable",
+   "category": null,
+   "promotes": [
+    "ately",
+    ",/",
+    "-'",
+    "'d",
+    "too",
+    "ioned"
+   ]
+  },
+  {
+   "layer": 18,
+   "feature": 2170,
+   "density": 0.005559055118110236,
+   "influence": 0.019158417358994484,
+   "prompts": [
+    8
+   ],
+   "label": "'big and small' pairing; promotes small / large",
+   "category": "antonym",
+   "promotes": [
+    " small",
+    " Small",
+    "Small",
+    "小的",
+    " large",
+    "小"
+   ]
+  },
+  {
+   "layer": 22,
+   "feature": 8878,
+   "density": 0.003251968503937008,
+   "influence": 0.017412079498171806,
+   "prompts": [
+    8
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    "nern",
+    "ate",
+    "ssen",
+    "ful",
+    "�",
+    "ages"
+   ]
+  },
+  {
+   "layer": 1,
+   "feature": 1208,
+   "density": 0.0014986876640419949,
+   "influence": 0.017273491248488426,
+   "prompts": [
+    25
+   ],
+   "label": "'=' sign in equations",
+   "category": "arithmetic",
+   "promotes": [
+    " نظرة",
+    "共产",
+    "enerate",
+    "ρη",
+    " info",
+    "feit"
+   ]
+  },
+  {
+   "layer": 23,
+   "feature": 15034,
+   "density": 0.41700524934383204,
+   "influence": 0.016607392579317093,
+   "prompts": [
+    0,
+    31
+   ],
+   "label": "dense (fires on >25% of tokens), not interpretable",
+   "category": null,
+   "promotes": [
+    "gebaut",
+    " prefeit",
+    " filha",
+    " lavorativi",
+    "läss",
+    " farinha"
+   ]
+  },
+  {
+   "layer": 21,
+   "feature": 3987,
+   "density": 0.0019763779527559055,
+   "influence": 0.015471130609512329,
+   "prompts": [
+    25
+   ],
+   "label": "number three / third; promotes 3, third",
+   "category": "arithmetic",
+   "promotes": [
+    " Third",
+    " third",
+    "third",
+    "Third",
+    "第三个",
+    "第三"
+   ]
+  },
+  {
+   "layer": 0,
+   "feature": 2944,
+   "density": 0.0014593175853018373,
+   "influence": 0.014544498175382614,
+   "prompts": [
+    0
+   ],
+   "label": "'author (of the paper)'",
+   "category": "factual",
+   "promotes": [
+    "\\u",
+    " (`",
+    " d",
+    " `",
+    "《",
+    " Roc"
+   ]
+  },
+  {
+   "layer": 23,
+   "feature": 12016,
+   "density": 0.4074540682414698,
+   "influence": 0.014478816650807858,
+   "prompts": [
+    0,
+    18,
+    30
+   ],
+   "label": "dense (fires on >25% of tokens), not interpretable",
+   "category": null,
+   "promotes": [
+    "\".\"",
+    ")\").",
+    " Tiles",
+    " Cars",
+    "/Edit",
+    " Weeks"
+   ]
+  },
+  {
+   "layer": 14,
+   "feature": 2501,
+   "density": 0.013178477690288714,
+   "influence": 0.01446850411593914,
+   "prompts": [
+    18
+   ],
+   "label": "weekday names in dates",
+   "category": "completion",
+   "promotes": [
+    "-quarters",
+    "rd",
+    "дание",
+    "abay",
+    "шь",
+    "дется"
+   ]
+  },
+  {
+   "layer": 21,
+   "feature": 6267,
+   "density": 0.0030341207349081365,
+   "influence": 0.014452354051172733,
+   "prompts": [
+    8
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    "aray",
+    "arul",
+    "霊",
+    "ابع",
+    "arate",
+    "ould"
+   ]
+  },
+  {
+   "layer": 21,
+   "feature": 1823,
+   "density": 0.00013910761154855642,
+   "influence": 0.01418380532413721,
+   "prompts": [
+    0
+   ],
+   "label": "' William' before a famous surname",
+   "category": "factual",
+   "promotes": [
+    "att",
+    "play",
+    "manship",
+    "cert",
+    "c",
+    "cal"
+   ]
+  },
+  {
+   "layer": 23,
+   "feature": 561,
+   "density": 6.824146981627296e-05,
+   "influence": 0.013998487032949924,
+   "prompts": [
+    0
+   ],
+   "label": "' William' before a famous surname",
+   "category": "factual",
+   "promotes": [
+    "ohn",
+    "os",
+    "other",
+    "if",
+    "int",
+    "ic"
+   ]
+  },
+  {
+   "layer": 2,
+   "feature": 11374,
+   "density": 0.0006036745406824146,
+   "influence": 0.013945359736680984,
+   "prompts": [
+    0
+   ],
+   "label": "famous surnames (Shakespeare, III)",
+   "category": "factual",
+   "promotes": [
+    "x",
+    " \n",
+    "id",
+    "own",
+    "\n",
+    "2"
+   ]
+  },
+  {
+   "layer": 2,
+   "feature": 13410,
+   "density": 0.0024488188976377954,
+   "influence": 0.013611096888780594,
+   "prompts": [
+    12
+   ],
+   "label": "the word 'water'",
+   "category": "multilingual",
+   "promotes": [
+    "ization",
+    "活水",
+    "ály",
+    "干湿",
+    "轻",
+    "ilk"
+   ]
+  },
+  {
+   "layer": 2,
+   "feature": 9129,
+   "density": 0.00029921259842519685,
+   "influence": 0.013445243239402771,
+   "prompts": [
+    31
+   ],
+   "label": "'Japanese'",
+   "category": "twohop",
+   "promotes": [
+    "几十个",
+    "alna",
+    "胺",
+    " eternity",
+    "几条",
+    "anging"
+   ]
+  },
+  {
+   "layer": 21,
+   "feature": 8057,
+   "density": 0.005154855643044619,
+   "influence": 0.013373454101383686,
+   "prompts": [
+    18
+   ],
+   "label": "number four / counting; promotes 4, four",
+   "category": "completion",
+   "promotes": [
+    "四",
+    "4",
+    " four",
+    "four",
+    "的四",
+    " Four"
+   ]
+  },
+  {
+   "layer": 14,
+   "feature": 7085,
+   "density": 0.00012598425196850394,
+   "influence": 0.01333504170179367,
+   "prompts": [
+    31
+   ],
+   "label": "'Japan' / 'Japanese'",
+   "category": "twohop",
+   "promotes": [
+    "ements",
+    "大小为",
+    "izzlies",
+    "eworthy",
+    " Bulldogs",
+    " السن"
+   ]
+  },
+  {
+   "layer": 19,
+   "feature": 5883,
+   "density": 0.004393700787401575,
+   "influence": 0.012764529325067997,
+   "prompts": [
+    8
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    "ست",
+    " escl",
+    "池",
+    " béné",
+    "éos",
+    "ИС"
+   ]
+  },
+  {
+   "layer": 21,
+   "feature": 4631,
+   "density": 0.004761154855643044,
+   "influence": 0.012577584944665432,
+   "prompts": [
+    8
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    "нитель",
+    "iqueta",
+    "טיפול",
+    "atamente",
+    "rimi",
+    "书记"
+   ]
+  },
+  {
+   "layer": 0,
+   "feature": 11713,
+   "density": 0.0009422572178477691,
+   "influence": 0.012529821135103703,
+   "prompts": [
+    36
+   ],
+   "label": "arrow / '->' symbol",
+   "category": "antonym",
+   "promotes": [
+    "但至少",
+    "土地抵押",
+    "应有",
+    " Ecke",
+    "有你",
+    " Listed"
+   ]
+  },
+  {
+   "layer": 22,
+   "feature": 15819,
+   "density": 0.015433070866141733,
+   "influence": 0.012421157211065292,
+   "prompts": [
+    29
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    " \\(",
+    "ся",
+    "qq",
+    "alph",
+    "care",
+    "ful"
+   ]
+  },
+  {
+   "layer": 3,
+   "feature": 2874,
+   "density": 0.008044619422572178,
+   "influence": 0.012118487618863583,
+   "prompts": [
+    8
+   ],
+   "label": "size / magnitude adjectives (big, great, smaller)",
+   "category": "antonym",
+   "promotes": [
+    "-size",
+    " size",
+    "大的",
+    "规模的",
+    "规模",
+    "-scale"
+   ]
+  },
+  {
+   "layer": 23,
+   "feature": 6042,
+   "density": 0.34640682414698165,
+   "influence": 0.011896909214556217,
+   "prompts": [
+    30,
+    32
+   ],
+   "label": "dense (fires on >25% of tokens), not interpretable",
+   "category": null,
+   "promotes": [
+    "克拉玛",
+    "吉安",
+    " Gujar",
+    " Salvatore",
+    " Джон",
+    " Gianni"
+   ]
+  },
+  {
+   "layer": 18,
+   "feature": 8470,
+   "density": 0.0076771653543307086,
+   "influence": 0.011739464476704597,
+   "prompts": [
+    32
+   ],
+   "label": "languages; promotes English, Spanish, Mandarin",
+   "category": "twohop",
+   "promotes": [
+    " English",
+    "English",
+    "英语",
+    " Mandarin",
+    "中文",
+    "英語"
+   ]
+  },
+  {
+   "layer": 23,
+   "feature": 11847,
+   "density": 0.454992125984252,
+   "influence": 0.01145229022949934,
+   "prompts": [
+    29
+   ],
+   "label": "dense (fires on >25% of tokens), not interpretable",
+   "category": null,
+   "promotes": [
+    "...\",",
+    "...\"",
+    " ...\"",
+    "!\")",
+    " Obamacare",
+    "...)"
+   ]
+  },
+  {
+   "layer": 2,
+   "feature": 5076,
+   "density": 0.00030971128608923884,
+   "influence": 0.011335416696965694,
+   "prompts": [
+    31
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    "uant",
+    "律师事务所律师",
+    "uly",
+    " appropriately",
+    "aurus",
+    "ulously"
+   ]
+  },
+  {
+   "layer": 23,
+   "feature": 13875,
+   "density": 0.00029921259842519685,
+   "influence": 0.011148236691951752,
+   "prompts": [
+    18
+   ],
+   "label": "next weekday, multilingual; promotes Thursday also in Chinese, Indonesian and French",
+   "category": "completion",
+   "promotes": [
+    "Thursday",
+    "周六",
+    " Rabu",
+    "Wednesday",
+    "周四",
+    " sunday"
+   ]
+  },
+  {
+   "layer": 2,
+   "feature": 5493,
+   "density": 0.002099737532808399,
+   "influence": 0.011110964231193066,
+   "prompts": [
+    12
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    "公道",
+    "zel",
+    "мене",
+    "仅需",
+    "-headed",
+    "俗称"
+   ]
+  },
+  {
+   "layer": 14,
+   "feature": 5343,
+   "density": 0.001963254593175853,
+   "influence": 0.011103115975856781,
+   "prompts": [
+    12
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    "melon",
+    "izations",
+    "た",
+    "falls",
+    "isateur",
+    "houses"
+   ]
+  },
+  {
+   "layer": 22,
+   "feature": 620,
+   "density": 0.0006561679790026247,
+   "influence": 0.010955103673040867,
+   "prompts": [
+    18
+   ],
+   "label": "weekday sequence; promotes Friday, Thursday, Monday",
+   "category": "completion",
+   "promotes": [
+    " Friday",
+    " Week",
+    " WEEK",
+    " Monday",
+    "Monday",
+    " Thursday"
+   ]
+  },
+  {
+   "layer": 2,
+   "feature": 9902,
+   "density": 0.0006824146981627297,
+   "influence": 0.010911627672612667,
+   "prompts": [
+    31
+   ],
+   "label": "currency / money",
+   "category": "twohop",
+   "promotes": [
+    "up",
+    " Secondary",
+    " secondaire",
+    " formul",
+    "ician",
+    " acquired"
+   ]
+  },
+  {
+   "layer": 19,
+   "feature": 3470,
+   "density": 0.004921259842519685,
+   "influence": 0.010751854628324509,
+   "prompts": [
+    18
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    "等你",
+    "ocos",
+    "aderos",
+    " reprint",
+    "尽く",
+    "ellis"
+   ]
+  },
+  {
+   "layer": 14,
+   "feature": 13153,
+   "density": 0.00034908136482939635,
+   "influence": 0.010397868230938911,
+   "prompts": [
+    36
+   ],
+   "label": "the word 'happy'",
+   "category": "antonym",
+   "promotes": [
+    "agner",
+    " wrong",
+    "ify",
+    "FULL",
+    "ariah",
+    "开朗"
+   ]
+  },
+  {
+   "layer": 20,
+   "feature": 13189,
+   "density": 0.022199475065616796,
+   "influence": 0.010337037034332752,
+   "prompts": [
+    36
+   ],
+   "label": "negative emotions; promotes stress, anxiety, sadness",
+   "category": "antonym",
+   "promotes": [
+    " stress",
+    "焦虑",
+    " anxiety",
+    "stress",
+    " sadness",
+    " Anxiety"
+   ]
+  },
+  {
+   "layer": 18,
+   "feature": 137,
+   "density": 0.035330708661417326,
+   "influence": 0.010287408716976643,
+   "prompts": [
+    29
+   ],
+   "label": "country/place context; promotes France, Germany, Spain, Italy",
+   "category": "twohop",
+   "promotes": [
+    "Germany",
+    " Spain",
+    " Germany",
+    " France",
+    " Europe",
+    " Italy"
+   ]
+  },
+  {
+   "layer": 18,
+   "feature": 3590,
+   "density": 0.0011338582677165355,
+   "influence": 0.009958302602171898,
+   "prompts": [
+    32
+   ],
+   "label": "languages; promotes Mandarin, English, Spanish",
+   "category": "twohop",
+   "promotes": [
+    " Mandarin",
+    " English",
+    " Russo",
+    "英语",
+    " Canton",
+    " Spanish"
+   ]
+  },
+  {
+   "layer": 2,
+   "feature": 3332,
+   "density": 0.0005118110236220473,
+   "influence": 0.009825726971030235,
+   "prompts": [
+    32
+   ],
+   "label": "the word 'language(s)'",
+   "category": "twohop",
+   "promotes": [
+    "жности",
+    "词",
+    "dra",
+    " word",
+    "erie",
+    "-word"
+   ]
+  },
+  {
+   "layer": 23,
+   "feature": 12554,
+   "density": 0.35410498687664044,
+   "influence": 0.009791760705411434,
+   "prompts": [
+    29,
+    30,
+    32
+   ],
+   "label": "dense (fires on >25% of tokens), not interpretable",
+   "category": null,
+   "promotes": [
+    " Brazilian",
+    " Colombian",
+    " Brasília",
+    "日本",
+    " Prague",
+    "西班牙"
+   ]
+  },
+  {
+   "layer": 18,
+   "feature": 14817,
+   "density": 0.006774278215223097,
+   "influence": 0.009538369253277779,
+   "prompts": [
+    31
+   ],
+   "label": "currency; promotes Dollar, USD, currency",
+   "category": "twohop",
+   "promotes": [
+    " Dollar",
+    " US",
+    "美元的",
+    "美元",
+    " currency",
+    "USD"
+   ]
+  },
+  {
+   "layer": 0,
+   "feature": 4983,
+   "density": 0.0015065616797900261,
+   "influence": 0.009259296581149101,
+   "prompts": [
+    36
+   ],
+   "label": "the word 'cold'",
+   "category": "antonym",
+   "promotes": [
+    "相对比较",
+    "ounded",
+    "使用时间",
+    "fell",
+    "式设计",
+    "اده"
+   ]
+  },
+  {
+   "layer": 14,
+   "feature": 2801,
+   "density": 0.0005380577427821522,
+   "influence": 0.009188295342028141,
+   "prompts": [
+    12
+   ],
+   "label": "the word 'French' (nationality)",
+   "category": "multilingual",
+   "promotes": [
+    "akes",
+    "elles",
+    "生的",
+    "liefer",
+    "es",
+    "ake"
+   ]
+  },
+  {
+   "layer": 23,
+   "feature": 15844,
+   "density": 0.0036246719160104987,
+   "influence": 0.007439870852977037,
+   "prompts": [
+    10
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    "enci",
+    "eni",
+    "enic",
+    "加利",
+    "ocar",
+    "ENCI"
+   ]
+  },
+  {
+   "layer": 21,
+   "feature": 9948,
+   "density": 0.006464566929133858,
+   "influence": 0.00724564865231514,
+   "prompts": [
+    29
+   ],
+   "label": "'in' before a place / country",
+   "category": "twohop",
+   "promotes": [
+    "保温",
+    "org",
+    "ulina",
+    "versa",
+    "umen",
+    "M"
+   ]
+  },
+  {
+   "layer": 21,
+   "feature": 807,
+   "density": 0.0006666666666666666,
+   "influence": 0.007107634097337723,
+   "prompts": [
+    2
+   ],
+   "label": "'of' before a place name",
+   "category": "factual",
+   "promotes": [
+    "对公司",
+    "ventura",
+    "igente",
+    "�",
+    " ols",
+    " coils"
+   ]
+  },
+  {
+   "layer": 23,
+   "feature": 7978,
+   "density": 0.37551443569553805,
+   "influence": 0.0070622768253088,
+   "prompts": [
+    10
+   ],
+   "label": "dense (fires on >25% of tokens), not interpretable",
+   "category": null,
+   "promotes": [
+    " Anime",
+    "�",
+    "Anime",
+    " Ballet",
+    " Horror",
+    " Musik"
+   ]
+  },
+  {
+   "layer": 23,
+   "feature": 8034,
+   "density": 0.44545669291338585,
+   "influence": 0.006980749778449535,
+   "prompts": [
+    30
+   ],
+   "label": "dense (fires on >25% of tokens), not interpretable",
+   "category": null,
+   "promotes": [
+    " Virtu",
+    " Commer",
+    " BUP",
+    " Telkom",
+    " NRL",
+    " Rass"
+   ]
+  },
+  {
+   "layer": 3,
+   "feature": 6402,
+   "density": 0.005816272965879265,
+   "influence": 0.006947763729840517,
+   "prompts": [
+    2
+   ],
+   "label": "French proper-noun fragments ('Eiff', 'Reynaud')",
+   "category": "twohop",
+   "promotes": [
+    "pret",
+    " des",
+    " ",
+    " p",
+    " pre",
+    " pap"
+   ]
+  },
+  {
+   "layer": 0,
+   "feature": 16288,
+   "density": 0.0038398950131233595,
+   "influence": 0.00657461816444993,
+   "prompts": [
+    30
+   ],
+   "label": "colon after a label ('Fact:', 'Where:')",
+   "category": "factual",
+   "promotes": [
+    " idea",
+    "三个方面",
+    "四个方面",
+    "以下步骤",
+    " Pues",
+    "ampf"
+   ]
+  },
+  {
+   "layer": 18,
+   "feature": 6932,
+   "density": 0.01569028871391076,
+   "influence": 0.006539042107760906,
+   "prompts": [
+    2
+   ],
+   "label": "'city of / suburbs of'; promotes city names (Washington, London)",
+   "category": "factual",
+   "promotes": [
+    "Washington",
+    " Washington",
+    "London",
+    " London",
+    " กรุง",
+    "大城市"
+   ]
+  },
+  {
+   "layer": 21,
+   "feature": 3220,
+   "density": 0.0023727034120734907,
+   "influence": 0.0064893183298408985,
+   "prompts": [
+    29
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    "缩",
+    " ols",
+    " orderly",
+    "向上",
+    "桐",
+    "彩"
+   ]
+  },
+  {
+   "layer": 16,
+   "feature": 8760,
+   "density": 0.0013569553805774278,
+   "influence": 0.00645043607801199,
+   "prompts": [
+    2
+   ],
+   "label": "French place-name fragments",
+   "category": "twohop",
+   "promotes": [
+    "会",
+    "astica",
+    "esor",
+    " horor",
+    "agger",
+    " ukr"
+   ]
+  },
+  {
+   "layer": 15,
+   "feature": 4896,
+   "density": 0.002131233595800525,
+   "influence": 0.0064386120066046715,
+   "prompts": [
+    2
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    "汕",
+    " Lég",
+    "éro",
+    "cmp",
+    "encode",
+    "榜"
+   ]
+  },
+  {
+   "layer": 0,
+   "feature": 9095,
+   "density": 0.0014671916010498688,
+   "influence": 0.006428444292396307,
+   "prompts": [
+    10
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    "ially",
+    "ciate",
+    " acc",
+    " estable",
+    "—I",
+    " apprec"
+   ]
+  },
+  {
+   "layer": 14,
+   "feature": 9594,
+   "density": 0.05506299212598425,
+   "influence": 0.006288576405495405,
+   "prompts": [
+    10
+   ],
+   "label": null,
+   "category": null,
+   "promotes": [
+    "inous",
+    "ierrez",
+    "aderno",
+    "rious",
+    "ulent",
+    "вало"
+   ]
+  },
+  {
+   "layer": 0,
+   "feature": 2984,
+   "density": 0.00047506561679790024,
+   "influence": 0.006128749810159206,
+   "prompts": [
+    30
+   ],
+   "label": "the word 'capital'",
+   "category": "twohop",
+   "promotes": [
+    "еды",
+    "母子",
+    "勉",
+    " bacter",
+    "惹",
+    "’:"
+   ]
+  }
+ ]
+}

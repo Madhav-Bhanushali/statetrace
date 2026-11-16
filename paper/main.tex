@@ -1,0 +1,263 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,bm}
+\usepackage{booktabs,multirow,tabularx,longtable}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{cleveref}
+\graphicspath{{../figures/}}
+\setlist{itemsep=2pt,topsep=4pt}
+
+% every number in this paper is generated from results/ by scripts/make_paper_numbers.py
+\input{numbers.tex}
+\makeatletter
+\newcommand{\val}[1]{\@ifundefined{v@#1}{\textbf{\textcolor{red}{??\detokenize{#1}}}}{\@nameuse{v@#1}}}
+\makeatother
+
+\newtheorem{proposition}{Proposition}
+\newcommand{\tr}{^{\top}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\tril}{\operatorname{tril}}
+
+\title{Circuit Tracing Through Recurrent State:\\Exact Attribution Graphs for Hybrid Linear-Attention Language Models}
+\author{Madhav Bhanushali\\\small\url{https://github.com/Madhav-Bhanushali/statetrace}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Attribution graphs trace how a language model computes its answer on a prompt, through sparse transcoder features, and have become a standard tool of mechanistic interpretability. To our knowledge they have so far been limited to pure-attention transformers, while many recent open models are hybrids that interleave a few softmax-attention layers with recurrent linear-attention layers such as Gated DeltaNet (GDN). We show that freezing a GDN layer's queries, keys, write strengths and decays---the exact counterpart of freezing softmax attention patterns---turns each head into a fixed lower-triangular \emph{effective attention} matrix with a closed form, so the attribution-graph construction applies to hybrids exactly, in the same sense as for transformers. Our engine, \texttt{statetrace}, reproduces the reference implementation edge for edge on a pure-attention model (relative error $\le$\,\val{val.ct_l2}) and its graphs add up exactly (largest additivity residual \val{val.q35_logit_compl}) on Qwen3.5-0.8B. We train transcoders for all 24 Qwen3.5-0.8B layers and, as a matched baseline, for all 28 layers of the pure-attention Qwen3-0.6B with the same recipe. An exact decomposition of every cross-position edge into recurrent-only, attention-only and mixed paths shows that (i) \val{p.q35.cross}\,of the hybrid's edge influence crosses token positions, \val{p.q35.gdn}\,on recurrent-only paths versus \val{p.q35.attn}\,on attention-only paths, a \val{p.q35.ratio_total} gap that shrinks to \val{p.q35.ratio_pl} when normalised by the 18:6 layer count; (ii) on induction prompts attention layers carry more far-reaching influence per layer, whereas on two-hop prompts recurrent layers do, also after excluding the first two positions; and (iii) on prompts of 100--370 tokens, \val{long.q35.needle} of the influence on the answer originates in a single ``needle'' sentence. Cutting each route in the real, unfrozen network, however, shows that exact retrieval and copying \emph{need} the attention route (cutting it removes the answer from the top-1 position on every such prompt) while the recurrent route is redundant---attribution and causal necessity diverge (\cref{sec:causal}). With matched transcoders, the hybrid moves more of its computation across positions than the pure-attention model (\val{p.q35.cross} vs \val{p.q3m.cross}), and across \val{f.n_ablations} single-feature ablations its graphs are at least as faithful to the real model (pooled Spearman \val{f.q35.real.pooled} vs \val{f.q3m.real.pooled}).
+\end{abstract}
+
+\section{Introduction}
+
+Attribution graphs~\citep{ameisen2025circuit,lindsey2025biology} explain a single forward pass by building a \emph{replacement model}: MLPs are replaced by sparse transcoders~\citep{dunefsky2024transcoders}, the remaining nonlinearities (attention patterns, normalisation scales) are frozen at their values on the prompt, and reconstruction errors are kept as constant error nodes. The replacement model is linear in the residual stream, so the direct effects between features, token embeddings, error nodes and logits form an exact additive graph that can be pruned, visualised and tested by intervention. The open implementation, \texttt{circuit-tracer}~\citep{hanna2025circuittracer}, supports pure-attention transformers.
+
+The architectures of open models are changing. Qwen3-Next and Qwen3.5~\citep{qwen3next,qwen35} interleave Gated DeltaNet~\citep{yang2025gated} with gated attention roughly 3:1; Kimi Linear~\citep{kimilinear} uses a channel-wise-gated refinement of Gated DeltaNet interleaved 3:1 with MLA; Nemotron-H~\citep{nemotronh} combines Mamba-2 with a few attention layers, and Falcon-H1~\citep{falconh1} runs attention and Mamba-2 heads in parallel. Recurrent layers have no explicit attention pattern to freeze, and, to our knowledge, no attribution-graph method exists for them. Two questions follow: can attribution graphs be extended to hybrids \emph{exactly}, and do hybrids route information differently from pure-attention models?
+
+\paragraph{Contributions.}
+\begin{enumerate}
+\item \textbf{An exact linearisation of Gated DeltaNet} (\cref{sec:method}). Freezing $q,k,\beta,\alpha$ turns each GDN head into a fixed causal mixing matrix with a closed form computable by one triangular solve. This is the precise analogue of freezing softmax patterns, so every edge remains an exact direct effect.
+\item \textbf{A standalone engine} on transformers~5 that reproduces \texttt{circuit-tracer} on Qwen3-0.6B and exports its graph format, so the existing viewer works unchanged (\cref{sec:validation}).
+\item \textbf{Transcoders} for all layers of Qwen3.5-0.8B and, with an identical recipe, of Qwen3-0.6B, enabling a matched hybrid-vs-attention comparison (\cref{sec:transcoders}).
+\item \textbf{An exact path decomposition} of cross-position influence into recurrent-only, attention-only and mixed paths, applied to 42 short prompts, 42 long-context prompts and \val{f.n_ablations} ablations (\cref{sec:results}).
+\end{enumerate}
+
+\section{Method}\label{sec:method}
+
+\subsection{Gated DeltaNet}
+A GDN head~\citep{yang2025gated} keeps a matrix state $S_t\in\mathbb{R}^{d_v\times d_k}$,
+\begin{equation}
+S_t=\alpha_t S_{t-1}\bigl(I-\beta_t k_t k_t\tr\bigr)+\beta_t v_t k_t\tr,\qquad o_t=S_t q_t,
+\end{equation}
+with L2-normalised $q_t,k_t$, write strength $\beta_t\in(0,1)$ and decay $\alpha_t=e^{g_t}\in(0,1)$. In Qwen3.5, $q,k,v$ pass through a short causal depthwise convolution and SiLU; the head output passes through an RMSNorm gated by $\mathrm{SiLU}(z_t)$ and an output projection.
+
+\subsection{Effective attention}
+Let $D_r=\alpha_r(I-\beta_r k_r k_r\tr)$. Unrolling the recurrence gives
+\begin{equation}
+o_t=\sum_{s\le t}\beta_s v_s k_s\tr\Bigl(\prod_{r=s+1}^{t}D_r\Bigr)q_t=\sum_{s\le t}A_{t,s}v_s,\qquad
+A_{t,s}=\beta_s\,k_s\tr\Bigl[\prod_{r=s+1}^{t}\alpha_r\bigl(I-\beta_r k_r k_r\tr\bigr)\Bigr]q_t .
+\end{equation}
+Here $Q,K,V\in\mathbb{R}^{T\times d}$ have rows $q_t\tr$, $k_t\tr$, $v_t\tr$, the product is ordered $D_{s+1}\cdots D_t$, and the $d_k^{-1/2}$ query scale is absorbed into $q$. $A$ depends only on $(q,k,\beta,\alpha)$. Freezing a softmax pattern $P$ makes an attention head the linear map $v\mapsto Pv$; freezing $(q,k,\beta,\alpha)$ makes a GDN head the linear map $v\mapsto Av$. In both cases the quantities that do not flow through the values are frozen, and the result is a fixed, causal, per-head mixing matrix. In Qwen3.5 the value path also passes a short causal convolution $C$ (kernel 4, per channel), so the frozen layer applies $A_h C$; the convolution is linear and needs no freezing. What freezing hides is the same in kind as for attention: effects of features on $q$, $k$, $\beta$ and $\alpha$---what is written, read or forgotten---are not represented in the graph.
+
+\begin{proposition}[Closed form]
+Let $\Gamma_{t,s}=\prod_{r=s+1}^{t}\alpha_r$ for $s\le t$ (and $0$ otherwise) and $L=\tril_{-1}\!\bigl(\diag(\beta)\,(KK\tr\circ\Gamma)\bigr)$, where $\tril_{-1}$ keeps the strictly lower-triangular part. Then
+\begin{equation}
+A=\bigl[(QK\tr)\circ\Gamma\bigr]\,(I+L)^{-1}\,\diag(\beta).
+\end{equation}
+\end{proposition}
+\begin{proof}[Proof sketch]
+Write the delta rule as $S_t=\alpha_t S_{t-1}+u_t k_t\tr$ with $u_t=\beta_t(v_t-\alpha_t S_{t-1}k_t)$. Then $S_t=\sum_{s\le t}\Gamma_{t,s}u_s k_s\tr$; substituting $\alpha_t S_{t-1}$ into $u_t$ and using $\alpha_t\Gamma_{t-1,s}=\Gamma_{t,s}$ gives $u_t+\beta_t\sum_{s<t}\Gamma_{t,s}(k_t\tr k_s)u_s=\beta_t v_t$, i.e.\ $(I+L)U=\diag(\beta)V$. Finally $o_t=\sum_{s\le t}\Gamma_{t,s}(k_s\tr q_t)u_s$, so $O=[(QK\tr)\circ\Gamma]\,U=[(QK\tr)\circ\Gamma](I+L)^{-1}\diag(\beta)V$.
+\end{proof}
+$I+L$ is unit lower-triangular, so $A$ costs one triangular solve with $T$ right-hand sides per head ($O(T^3)$, negligible at our lengths); it is an $O(T^2)$ object, the same size as an attention pattern. This is the single-chunk form of the WY/UT representation used for chunkwise training~\citep{yang2024parallelizing,yang2025gated}. We compute it in fp64 from fp32 inputs.
+
+\subsection{The frozen replacement model}
+The value path stays linear (input projection, causal convolution, and SiLU written as $c\cdot\sigma(c)$ with $\sigma(c)$ detached). The output gate $\mathrm{SiLU}(z)$ and the gated RMSNorm's scale are frozen. Attention layers freeze the softmax pattern (with q/k norms, partial RoPE and GQA) and the sigmoid output gate. All RMSNorms are frozen at their scale. MLPs are replaced by transcoders whose outputs are written as constants, and gradients stop at the MLPs, as in \texttt{circuit-tracer}. The resulting map from token embeddings and MLP-output writes to every MLP input and to the final normed residual is exactly linear. An edge weight is the gradient of the target's pre-activation with respect to the source, times the source activation; error nodes, demeaned logits, node ordering, pruning (node 0.8, edge 0.98) and the replacement and completeness scores follow \texttt{circuit-tracer}.
+
+\subsection{Exact path decomposition}\label{sec:paths}
+Every path behind a cross-position edge must cross positions in at least one mixer. Besides the adjacency $A_{\text{full}}$ we compute $A_{\text{gdn}}$, with every attention layer restricted to the diagonal of its pattern, and $A_{\text{attn}}$, with every GDN layer restricted to the diagonal of its effective attention. $A_{\text{gdn}}$ contains exactly the paths that cross positions only in GDN layers, and $A_{\text{attn}}$ those that cross only in attention layers; for cross-position edges, $A_{\text{mixed}}=A_{\text{full}}-A_{\text{gdn}}-A_{\text{attn}}$. Restricting GDN to its diagonal also keeps only the current-position tap of its convolution, so convolution crossings count as recurrent. Same-position edges must agree across the three backends, which holds to \val{val.same_pos}. The edge decomposition is exact; each cross-position edge's influence---\texttt{circuit-tracer}'s row-normalised $|A|$ propagated from the logits---is then allocated in proportion to $|A_{\text{gdn}}|$, $|A_{\text{attn}}|$ and $|A_{\text{mixed}}|$. We also report values normalised by layer count, dividing recurrent-only mass by the 18 GDN layers and attention-only mass by the 6 attention layers. Distances of at least 4 tokens are called \emph{far}. The variants are computed only for the graph's selected features, so memory scales with the graph, not with the number of active features.
+
+\section{Validation}\label{sec:validation}
+
+\begin{table}[t]\centering\small
+\begin{tabular}{lr}\toprule
+Property & Result\\\midrule
+Frozen Qwen3.5 forward vs.\ HF forward (final logits, fp32) & \val{val.hf} relative\\
+Frozen GDN is linear (Jacobian at $x$ equals Jacobian at $x_0$) & $<10^{-12}$ relative\\
+Closed-form $A$ vs.\ step-by-step recurrence & $<10^{-6}$ relative\\
+Agreement with \texttt{circuit-tracer} on Qwen3-0.6B (8 prompts, \val{val.ct_edges} edges) & max rel.\ L2 \val{val.ct_l2}\\
+Additivity residual, 42 Qwen3.5 graphs (logit rows / feature rows) & \val{val.q35_logit_compl} / \val{val.q35_feat_compl}\\
+$\varepsilon$-intervention vs.\ predicted total effect (20 features) & max rel.\ error \val{val.eps}\\
+Path backends: same-position edges identical & \val{val.same_pos}\\
+Test suite & \val{val.tests} tests pass\\\bottomrule
+\end{tabular}
+\caption{Exactness checks. FLA's Triton GDN kernel is accurate to only $\sim10^{-3}$ in fp32, so exactness is asserted against the pure-torch reference implementation.}\label{tab:validation}
+\end{table}
+
+\Cref{tab:validation} summarises the checks. The engine is a reimplementation, not a port: it runs on transformers~5, which Qwen3.5 requires and \texttt{circuit-tracer} does not support. On Qwen3-0.6B with the same public transcoders it reproduces \texttt{circuit-tracer}'s adjacency matrices edge for edge.
+
+\section{Transcoders}\label{sec:transcoders}
+
+We train per-layer transcoders (MLP input $\to$ MLP output) for every layer of both models with one recipe: 16{,}384 features per layer; BatchTopK ($k=48$)~\citep{bussmann2024batchtopk} with an AuxK dead-feature loss~\citep{gao2024scaling}, converted to per-feature JumpReLU thresholds~\citep{rajamanoharan2024jumprelu} at export; 400M FineWeb-Edu tokens in 1024-token contexts; Adam at $2\cdot10^{-4}$ with linear decay over the last 20\% of steps. Training uses one H200 (Qwen3.5: \val{tc.q35.hours}\,h, peak \val{tc.q35.mem}\,GB).
+
+\begin{table}[t]\centering\small
+\begin{tabular}{lrr}\toprule
+Held-out metric (32{,}736 tokens) & Qwen3.5-0.8B & Qwen3-0.6B\\\midrule
+Layers (GDN + attention) & 18 + 6 & 0 + 28\\
+CE, original model & \val{tc.q35.ce_orig} & \val{tc.q3m.ce_orig}\\
+CE, all layers spliced & \val{tc.q35.ce_all} & \val{tc.q3m.ce_all}\\
+$\Delta$CE, all layers spliced & \val{tc.q35.dce} & \val{tc.q3m.dce}\\
+FVU (mean over layers) & \val{tc.q35.fvu} & \val{tc.q3m.fvu}\\
+L0 (active features per token) & \val{tc.q35.l0} & \val{tc.q3m.l0}\\
+Dead features & \val{tc.q35.dead} & \val{tc.q3m.dead}\\\bottomrule
+\end{tabular}
+\caption{Transcoder quality, identical recipe for both models.}\label{tab:transcoders}
+\end{table}
+
+\section{Experimental setup}\label{sec:setup}
+
+\paragraph{Prompts.} 42 short prompts (6--27 tokens) in 8 categories that Qwen3.5-0.8B answers correctly: factual (6), two-hop (4), induction (3), translation (6), antonym (9), completion (4), agreement (2), arithmetic (8). For long contexts we build 42 prompts of 100--370 tokens in three families (\cref{sec:long}), each with a ``needle'' sentence early in the context and a query at the end.
+
+\paragraph{No prepended token.} \texttt{circuit-tracer} prepends a special token (for Qwen, \texttt{<|im\_end|>}) and treats position~0 as constant. This changes the models' answers: Qwen3.5 answers \val{pre.q35.none} of 42 prompts correctly with no prefix, \val{pre.q35.imend} with \texttt{<|im\_end|>}, and \val{pre.q35.eot} with \texttt{<|endoftext|>}; Qwen3 answers \val{pre.q3.none}, \val{pre.q3.imend} and \val{pre.q3.eot}. We therefore trace the raw prompt; position~0 is then the first content token, whose MLP write is folded into a constant, while its token embedding remains a node.
+
+\paragraph{Graphs.} Short-prompt graphs keep all active features (mean \val{g.q35.nf} for Qwen3.5); long-prompt graphs keep the 8{,}192 most influential features.
+
+\paragraph{Faithfulness.} On all 42 prompts we ablate, one at a time, the 200 features with the largest predicted total effect on the answer, $a\cdot(I+N+N^2+\dots)$ with $N_{ij}=A_{ij}/a_i$ (\val{f.n_ablations} ablations per model), and compare with the measured change in the demeaned answer logit, both in the real model and in the frozen replacement model. Layers are banded early/mid/late by relative depth.
+
+\section{Results}\label{sec:results}
+
+\subsection{Graph quality}
+\begin{table}[t]\centering\small
+\begin{tabular}{lccc}\toprule
+Mean over 42 prompts & Qwen3.5 & Qwen3 (matched) & Qwen3 (public)\\\midrule
+Replacement score & \val{g.q35.repl} & \val{g.q3m.repl} & \val{g.q3p.repl}\\
+Completeness score & \val{g.q35.compl} & \val{g.q3m.compl} & \val{g.q3p.compl}\\
+Influence through error nodes & \val{g.q35.err} & \val{g.q3m.err} & \val{g.q3p.err}\\
+Active features per graph & \val{g.q35.nf} & \val{g.q3m.nf} & \val{g.q3p.nf}\\\bottomrule
+\end{tabular}
+\caption{Graph quality. ``Public'' are the \texttt{mwhanna/qwen3-0.6b-transcoders-lowl0} transcoders used by \texttt{circuit-tracer}; ``matched'' are ours, trained with the Qwen3.5 recipe.}\label{tab:graphs}
+\end{table}
+With matched transcoders (\cref{tab:graphs}) the two models' graphs are of equal quality by completeness (\val{g.q35.compl} vs \val{g.q3m.compl}) and error-node influence (\val{g.q35.err} vs \val{g.q3m.err}), so the comparisons below reflect the architectures rather than the dictionaries. The public transcoders give much lower replacement scores (\val{g.q3p.repl}), which shows how strongly graph quality depends on the dictionary.
+
+\subsection{Where information crosses positions}
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{fig_a_paths_by_category_light.png}
+\caption{Share of edge influence on same-position, recurrent-only, attention-only and mixed paths, by prompt category.}\label{fig:paths}
+\end{figure}
+In the hybrid, \val{p.q35.cross} of all edge influence crosses positions, against \val{p.q3m.cross} in Qwen3 with matched transcoders (\val{p.q3p.cross} with the public ones, so this measure is insensitive to the dictionary). Of all edge influence, \val{p.q35.gdn} travels on recurrent-only paths, \val{p.q35.attn} on attention-only paths and \val{p.q35.mixed} on mixed paths (\cref{fig:paths}; parts are rounded). Much of this gap reflects the 18:6 layer ratio: normalised by layer count, a GDN layer carries \val{p.q35.gdn_pl} of total influence on recurrent-only paths and an attention layer \val{p.q35.attn_pl} on attention-only paths, so the \val{p.q35.ratio_total} total gap shrinks to \val{p.q35.ratio_pl}. The hybrid delegates most of its cross-position traffic to its recurrent layers, and each recurrent layer also carries somewhat more of it than each attention layer.
+
+\subsection{Copying versus recall}
+\paragraph{Induction leans on attention.} The two heads with the highest induction scores are attention heads (L11\,H1 \val{h.l11h1}, L15\,H7 \val{h.l15h7}). On the three induction prompts, attention layers carry more far influence per layer than GDN layers once the first two positions are excluded (\val{s.ind.attn_pl} vs \val{s.ind.gdn_pl}); in total, recurrent-only paths carry comparable far influence (\val{s.ind.gdn} vs \val{s.ind.attn}).
+
+\paragraph{Two-hop attribution favours the recurrent state.} On the four two-hop prompts, far influence on recurrent-only paths is \val{s.two.gdn} against \val{s.two.attn} attention-only (\val{s.two.gdn_pl} vs \val{s.two.attn_pl} per layer) with sink positions excluded, and GDN leads on each of the four. In \emph{``Fact: the Eiffel Tower is in Paris. Fact: Paris is in France. The Eiffel Tower is in the country of''}, the strongest long-range edge reaches 22 tokens back from \texttt{Eiff} to the answer, and most of its weight is recurrent-only.
+
+\paragraph{First positions.} Many heads of both kinds place large weight on the first positions, analogous to attention sinks~\citep{xiao2024efficient}. Because we trace without a prepended token these are content tokens, so we report far influence with edges sourced at positions 0--1 excluded. Excluding them removes \val{s.all.gdn_removed} of far recurrent-only mass across all prompts (\val{s.all.attn_removed} for attention) but only \val{s.two.gdn_removed} on two-hop prompts, so the recall result is carried by content-sourced edges.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{fig_d_effective_attention_light.png}
+\caption{Frozen Gated DeltaNet heads shown as effective attention matrices, next to softmax attention heads. Top: the heads that write most from \texttt{Eiff} (22 tokens back) to the answer. Bottom: a sink-dominated GDN head and the attention induction head L11\,H1.}\label{fig:attn}
+\end{figure}
+
+\subsection{Long contexts}\label{sec:long}
+\begin{table}[t]\centering\small
+\begin{tabular}{llcccc}\toprule
+Family & Model & Tokens & Needle share & \multicolumn{2}{c}{Needle share via}\\
+ & & & of influence & recurrent-only & attention-only\\\midrule
+Retrieval & Qwen3.5 & \val{long.q35.ret.T} & \val{long.q35.ret.needle} & \val{long.q35.ret.gdn} & \val{long.q35.ret.attn}\\
+          & Qwen3   & \val{long.q3m.ret.T} & \val{long.q3m.ret.needle} & --- & \val{long.q3m.ret.attn}\\
+Two-hop   & Qwen3.5 & \val{long.q35.two.T} & \val{long.q35.two.needle} & \val{long.q35.two.gdn} & \val{long.q35.two.attn}\\
+          & Qwen3   & \val{long.q3m.two.T} & \val{long.q3m.two.needle} & --- & \val{long.q3m.two.attn}\\
+Induction & Qwen3.5 & \val{long.q35.ind.T} & \val{long.q35.ind.needle} & \val{long.q35.ind.gdn} & \val{long.q35.ind.attn}\\
+          & Qwen3   & \val{long.q3m.ind.T} & \val{long.q3m.ind.needle} & --- & \val{long.q3m.ind.attn}\\\bottomrule
+\end{tabular}
+\caption{Long-context prompts: the share of total edge influence whose source lies in the needle sentence, and the parts of it carried on recurrent-only and attention-only paths (as shares of total influence). Tokens: mean prompt length. Qwen3 uses matched transcoders.}\label{tab:long}
+\end{table}
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{fig_f_long_context_light.png}
+\caption{Needle-sourced influence as a function of the distance between needle and query, for the three long-context families.}\label{fig:long}
+\end{figure}
+A recurrent state is where long-range information must be stored if it is not attended to, so long contexts are the natural test. We place a needle sentence early in the context, add 1--6 paragraphs of neutral filler, and query it at the end: \emph{retrieval} (``The secret word for today is W.''), \emph{two-hop} (a person's city early, the city's country later, the person's country queried) and \emph{induction} (a nonsense code, repeated at the end). Over all long prompts, \val{long.q35.needle} of the influence on the Qwen3.5 answer originates in the needle sentence (\cref{tab:long,fig:long}). Of the needle's cross-position influence, \val{long.q35.needle_gdn_share} arrives on recurrent-only paths; normalised by layer count, however, each attention layer carries more of it than each GDN layer (\val{long.q35.gdn_pl} vs \val{long.q35.attn_pl} of total influence per layer). Distance separates the two routes: as the needle--query distance grows from \val{long.q35.gap1.dist} to \val{long.q35.gap6.dist} tokens, the recurrent-only share falls from \val{long.q35.gap1.gdn} to \val{long.q35.gap6.gdn}, while the attention-only share stays flat (\val{long.q35.gap1.attn} vs \val{long.q35.gap6.attn}), as expected if a decaying state forgets and attention does not. The pure-attention Qwen3 draws a larger share of its answer from the needle (\val{long.q3m.needle}), with all of its cross-position part carried by attention. In the hybrid the attributed transport is spread over many recurrent layers, but \cref{sec:causal} shows that the exact recall still depends on the attention layers.
+
+\subsection{Causal test: cutting each route in the real network}\label{sec:causal}
+Attribution measures how influence is distributed in the linearised replacement model; it does not say which routes the real network \emph{needs}. We therefore cut routes in the real, unfrozen Qwen3.5 on all \val{ra.all.n} long-context prompts. Every mixer of the cut type is run twice---once normally, once with the needle positions $P$ removed as sources (GDN: zero q/k/v input and $\beta$ at $P$, which also stops the convolution from carrying $P$ forward; attention: zero values at $P$)---and the outputs are spliced by query position: rows in $P$ keep the normal output, all later rows get the cut output. The needle is thus still processed where it is, but cannot leave it through the cut mixer type. As a control we apply the same cuts to an equally long span of filler.
+
+\begin{table}[t]\centering\small
+\begin{tabular}{lccccc}\toprule
+ & \multicolumn{4}{c}{$\Delta\log p(\text{answer})$, nats} & \\\cmidrule(lr){2-5}
+Family (n) & cut recurrent & cut attention & cut both & control & answer still top-1\\\midrule
+Retrieval (\val{ra.ret.n}) & \val{ra.ret.gdn} & \val{ra.ret.attn} & \val{ra.ret.both} & \val{ra.ret.ctrl_both} & \val{ra.ret.gdn_top1} / \val{ra.ret.attn_top1} / \val{ra.ret.both_top1}\\
+Induction (\val{ra.ind.n}) & \val{ra.ind.gdn} & \val{ra.ind.attn} & \val{ra.ind.both} & \val{ra.ind.ctrl_both} & \val{ra.ind.gdn_top1} / \val{ra.ind.attn_top1} / \val{ra.ind.both_top1}\\
+Two-hop (\val{ra.two.n}) & \val{ra.two.gdn} & \val{ra.two.attn} & \val{ra.two.both} & \val{ra.two.ctrl_both} & \val{ra.two.gdn_top1} / \val{ra.two.attn_top1} / \val{ra.two.both_top1}\\\bottomrule
+\end{tabular}
+\caption{Route cuts in the real Qwen3.5-0.8B on long-context prompts. Top-1 rates are after cutting the recurrent / attention / both routes (all prompts are top-1 before). The control cuts both routes on a filler span of the same length.}\label{tab:causal}
+\end{table}
+
+The result (\cref{tab:causal}) qualifies the attribution picture. For exact retrieval and copying, the attention route is necessary and the recurrent route is not: cutting attention removes the answer from the top-1 position on every retrieval and induction prompt, while cutting the recurrent route changes the answer's log-probability by \val{ra.ret.gdn} and \val{ra.ind.gdn} nats. On two-hop prompts the routes are partly redundant: each alone mostly suffices, and only cutting both makes the model fail on most prompts. Controls are flat. So although recurrent-only paths carry a large share of the needle's \emph{attributed} influence, the network does not \emph{depend} on them when attention is available; they act as a redundant channel that matters when attention is cut (cut both vs.\ cut attention: \val{ra.ret.both} vs \val{ra.ret.attn} on retrieval, \val{ra.two.both} vs \val{ra.two.attn} on two-hop). Attribution and necessity can diverge whenever computation is redundant, and hybrids provide a natural case: their few attention layers do the exact recall, consistent with the observation that recurrent layers alone recall poorly.
+
+\subsection{What the features are}\label{sec:features}
+For 12 case-study graphs (prompts 0, 2, 8, 10, 12, 18, 25, 29--32 and 36) we took the six most influential features per graph, \val{feat.n} distinct features in all, and labelled them by hand from their top-activating contexts in \val{feat.tokens} held-out FineWeb-Edu tokens and from the tokens their decoder vectors promote through the unembedding. \val{feat.labelled} have a clear label (\cref{tab:features}, \cref{app:features}); \val{feat.dense} are dense features in the last layers that fire on more than a quarter of all tokens and have no clear meaning, and the rest are ambiguous. The labelled features form readable circuits. In \emph{``hot $\to$ cold, up $\to$ down, big $\to$''} a layer-3 \emph{size} feature on \texttt{big} feeds a layer-18 feature that promotes \texttt{small}/\texttt{large}; for \texttt{happy} a layer-20 \emph{negative emotion} feature promotes \texttt{stress}, \texttt{anxiety}, \texttt{sadness}. In \emph{``6+7=1''}, early ``+'' and ``='' features lead to layer-21/22 \emph{three/third} features that promote \texttt{3}. In the weekday sequence a layer-23 feature promotes the next weekday in several languages (\texttt{Thursday}, and the same day in Chinese, Indonesian and French). In two-hop prompts, layer-18 features promote \emph{country names} (\texttt{France}, \texttt{Germany}) or \emph{language names} (\texttt{English}, \texttt{Spanish}) depending on what is asked.
+
+\subsection{Faithfulness}
+\begin{table}[t]\centering\small
+\begin{tabular}{lcccc}\toprule
+Spearman (predicted, measured) & early & mid & late & pooled\\\midrule
+Qwen3.5, real model & \val{f.q35.real.early} & \val{f.q35.real.mid} & \val{f.q35.real.late} & \val{f.q35.real.pooled}\\
+Qwen3 (matched), real model & \val{f.q3m.real.early} & \val{f.q3m.real.mid} & \val{f.q3m.real.late} & \val{f.q3m.real.pooled}\\
+Qwen3 (public), real model & \val{f.q3p.real.early} & \val{f.q3p.real.mid} & \val{f.q3p.real.late} & \val{f.q3p.real.pooled}\\\midrule
+Qwen3.5, frozen model & \val{f.q35.frozen.early} & \val{f.q35.frozen.mid} & \val{f.q35.frozen.late} & \val{f.q35.frozen.pooled}\\
+Qwen3 (matched), frozen model & \val{f.q3m.frozen.early} & \val{f.q3m.frozen.mid} & \val{f.q3m.frozen.late} & \val{f.q3m.frozen.pooled}\\
+Qwen3 (public), frozen model & \val{f.q3p.frozen.early} & \val{f.q3p.frozen.mid} & \val{f.q3p.frozen.late} & \val{f.q3p.frozen.pooled}\\\bottomrule
+\end{tabular}
+\caption{Faithfulness of predicted total effects to single-feature ablations (200 per prompt, 42 prompts per model).}\label{tab:faith}
+\end{table}
+In the frozen model, agreement is high but not perfect (\cref{tab:faith}): ablations are full rather than infinitesimal and push other features across their thresholds. This effect depends on the dictionary, not the architecture: with our JumpReLU transcoders the pooled frozen agreement is \val{f.q35.frozen.pooled} for Qwen3.5 and \val{f.q3m.frozen.pooled} for Qwen3, against \val{f.q3p.frozen.pooled} for Qwen3 with the public transcoders. In the real model, agreement falls, most strongly for early layers, whose effects are over-predicted (median ratio \val{f.q35.early_ratio} for Qwen3.5): the model compensates for removed early features~\citep{ameisen2025circuit}. Re-weighting both models to a common early/mid/late mix of ablated features, the hybrid remains ahead (\val{f.q35.real.rw35} vs \val{f.q3m.real.rw35} at Qwen3.5's mix; \val{f.q35.real.rw3m} vs \val{f.q3m.real.rw3m} at Qwen3's), so the hybrid is at least as faithful to trace as the pure-attention model.
+
+\section{Limitations}
+\begin{itemize}
+\item \textbf{One hybrid architecture at one scale.} We study Qwen3.5-0.8B; larger hybrids and other recurrent layers (Mamba-2, KDA) are future work, although the effective-attention construction extends to any linear recurrence with frozen gates.
+\item \textbf{Per-layer transcoders.} Cross-layer transcoders would likely reduce error mass.
+\item \textbf{Prompt sets.} 42 short and 42 long prompts in hand-built families; long contexts reach 370 tokens.
+\item \textbf{Allocation.} The edge-level split is exact; allocating each edge's influence across the three path types is proportional. ``Per layer'' values are normalised by layer count, not measured per layer.
+\item \textbf{Model differences beyond the mixer.} Qwen3-0.6B and Qwen3.5-0.8B also differ in size, depth, tokenizer and training data; matching the transcoder recipe controls only the dictionary. Our Qwen3.5 transcoders reconstruct slightly worse (\cref{tab:transcoders}).
+\item \textbf{What freezing hides.} As for attention patterns, effects of features on $q$, $k$, $\beta$ and $\alpha$ (what is written, read or forgotten) are not part of the graph.
+\item \textbf{Small categories and one seed.} Two-hop and induction have four and three short prompts; transcoders are trained once per model.
+\end{itemize}
+
+\section{Related work}
+\textbf{Attribution graphs and transcoders.} \citet{ameisen2025circuit} and \citet{lindsey2025biology} introduce attribution graphs with cross-layer transcoders; \citet{dunefsky2024transcoders} introduce transcoders for circuit analysis; \texttt{circuit-tracer}~\citep{hanna2025circuittracer} is the open implementation whose format and viewer we reuse. \textbf{Sparse dictionaries:} \citet{bricken2023monosemanticity,cunningham2024sparse,gao2024scaling,bussmann2024batchtopk,rajamanoharan2024jumprelu}. \textbf{Linear attention and the delta rule:} \citet{katharopoulos2020transformers,schlag2021linear,yang2024parallelizing,yang2025gated}. \textbf{Implicit attention in recurrent models.} \citet{ali2025hidden} express Mamba layers as data-dependent attention matrices, and \citet{zimerman2025explaining} extend the view to gated linear RNNs; they target attribution maps over tokens, not feature-level graphs with exactness checks against a linearised model. \textbf{Interpretability of recurrent and hybrid models:} \citet{paulo2024does} transfer transformer interpretability methods to RNNs; \citet{sensharma2024locating} locate factual associations in Mamba. \textbf{Mechanisms:} induction heads~\citep{olsson2022context}, attention sinks~\citep{xiao2024efficient}.
+
+\section{Conclusion}
+Freezing the gates of a Gated DeltaNet layer is the exact analogue of freezing attention patterns, which makes attribution graphs exact for hybrid models. With this, the hybrid's circuits can be read like a transformer's. In the attribution graphs, recurrent layers carry most of the cross-position influence; yet cutting routes in the real network shows that exact retrieval and copying depend on the few attention layers, with the recurrent route acting as a redundant channel. Reading circuits in hybrids therefore needs both attribution and causal tests. Code, transcoders and graphs are released with the paper.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\appendix
+\section{Hyperparameters}\label{app:hparams}
+\begin{table}[h]\centering\small
+\begin{tabular}{ll}\toprule
+Transcoder width & 16{,}384 per layer\\
+Sparsity & BatchTopK, $k=48$; exported as per-feature JumpReLU thresholds\\
+Dead-feature loss & AuxK, $k_{\text{aux}}=512$, coefficient $1/32$, dead after 5M tokens without firing\\
+Data & FineWeb-Edu sample-10BT, 400M tokens, 1024-token contexts; file 013 held out\\
+Optimiser & Adam, lr $2\cdot10^{-4}$, 1000 warm-up steps, linear decay over the last 20\%\\
+Batch & 8{,}192 tokens per step, shuffled within pools of 64 sequences\\
+Graphs & node threshold 0.8, edge threshold 0.98, up to 10 logits covering 95\% probability\\
+Faithfulness & top 200 features by $|$predicted total effect$|$ per prompt, single-feature ablation to 0\\\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Feature labels}\label{app:features}
+\input{features_table.tex}
+
+\section{Prompts}\label{app:prompts}
+\input{appendix_tables.tex}
+
+\end{document}

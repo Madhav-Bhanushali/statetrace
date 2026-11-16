@@ -9,3 +9,16 @@ __pycache__/
 PLAN.md
 scripts/sync.sh
 scripts/remote.sh
+
+# queue configs, run logs and LaTeX build files
+experiments/queue_*.json
+experiments/_queue_selftest.json
+experiments/long_diag.py
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+paper/*.out
+paper/*.toc
+paper/*.synctex.gz
+paper/build.log

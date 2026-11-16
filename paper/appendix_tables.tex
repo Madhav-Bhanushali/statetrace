@@ -1,0 +1,53 @@
+\begin{small}
+\begin{longtable}{rlp{0.62\linewidth}l}
+\toprule
+\# & Category & Prompt & Answer\\\midrule
+\endhead
+0 & factual & The author of Romeo and Juliet is William & Shakespeare\\
+1 & factual & Water is made of hydrogen and & oxygen\\
+2 & factual & The Eiffel Tower is located in the city of & Paris\\
+3 & factual & The currency of Japan is the & yen\\
+4 & antonym & The opposite of big is & small\\
+5 & antonym & The opposite of up is & down\\
+6 & antonym & The opposite of fast is & slow\\
+7 & antonym & The opposite of day is & night\\
+8 & antonym & hot -> cold, up -> down, big -> & small\\
+9 & induction & Alpha Bravo Kilo Delta Mango Alpha Bravo Kilo Delta & Mango\\
+10 & induction & blorp fenk dax ulo blorp fenk dax & ulo\\
+11 & induction & red tree jump cloud red tree jump & cloud\\
+12 & multilingual & English: water. French: & eau\\
+13 & multilingual & English: house. Spanish: & casa\\
+14 & multilingual & English: bread. French: & pain\\
+15 & agreement & The bird flies and the birds & fly\\
+16 & agreement & The price of the apples & is\\
+17 & completion & Roses are red, violets are & blue\\
+18 & completion & Monday, Tuesday, Wednesday, & Thursday\\
+19 & completion & One, two, three, four, & five\\
+20 & completion & January, February, March, & April\\
+21 & arithmetic & 2+2= & 4\\
+22 & arithmetic & 3+4= & 7\\
+23 & arithmetic & 5+3= & 8\\
+24 & arithmetic & 9-3= & 6\\
+25 & arithmetic & 6+7=1 & 3\\
+26 & arithmetic & 1+1= & 2\\
+27 & arithmetic & 1+2=3, 2+3=5, 3+4= & 7\\
+28 & arithmetic & 12+5= & 1\\
+29 & twohop & Fact: the Eiffel Tower is in Paris. Fact: Paris is in France. The Eiffel Tower is in the country of & France\\
+30 & twohop & Fact: the capital of the country where the Colosseum stands is & Rome\\
+31 & twohop & The currency used in the country whose capital is Tokyo is the Japanese & Yen\\
+32 & twohop & Fact: the official language of the country whose capital is Madrid is & Spanish\\
+33 & factual & Fact: the capital of France is & Paris\\
+34 & factual & Fact: the capital of Japan is & Tokyo\\
+35 & antonym & Fact: the opposite of hot is & cold\\
+36 & antonym & hot -> cold, big -> small, happy -> & sad\\
+37 & antonym & The opposite of "hot" is " & cold\\
+38 & antonym & The opposite of "happy" is " & sad\\
+39 & multilingual & English: cat. French: chat. English: dog. French: & chien\\
+40 & multilingual & English: dog. French: chien. English: water. French: & eau\\
+41 & multilingual & English: cat -> French: chat
+English: dog -> French: & chien\\
+\bottomrule
+\end{longtable}
+\end{small}
+
+\paragraph{Long-context prompts.} retrieval: 21 prompts (102--319 tokens), two\_hop: 18 prompts (152--368 tokens), induction: 3 prompts (108--309 tokens). Example needles: ``The secret word for today is Mango.''; ``Fact: Alice lives in Kyoto.''; ``The code is: rilo gand efsu markt.''.

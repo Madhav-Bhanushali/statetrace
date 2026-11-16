@@ -28,9 +28,12 @@ def main() -> None:
     ap.add_argument("--max-feature-nodes", type=int, default=8192,
                     help="keep the most influential N features (0 = keep all; exact, but needs more memory)")
     ap.add_argument("--serve", action="store_true")
+    ap.add_argument("--prefix", action="store_true",
+                    help="prepend a special token like circuit-tracer (default: trace the raw prompt, as in the paper)")
     a = ap.parse_args()
 
     rm = ReplacementModel.from_pretrained(a.model, a.transcoders, local_files_only=False)
+    rm.prepend_special = a.prefix
     graph = attribute(a.prompt, rm, max_n_logits=10, desired_logit_prob=0.95, batch_size=64,
                       max_feature_nodes=a.max_feature_nodes or None)
     if torch.cuda.is_available():

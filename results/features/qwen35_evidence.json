@@ -1,0 +1,5346 @@
+{
+ "prompts": "0,2,8,10,12,18,25,29,30,31,32,36",
+ "n_tokens_scanned": 381000,
+ "features": [
+  {
+   "layer": 23,
+   "feat": 12905,
+   "appears_in": [
+    {
+     "prompt": 25,
+     "category": "arithmetic",
+     "pos": 4,
+     "token_index": 4,
+     "influence": 0.036351680755615234,
+     "activation": 0.8662281036376953,
+     "token": "1",
+     "context": "6+7=⟦1⟧"
+    }
+   ],
+   "promotes": [
+    "亲王",
+    "htt",
+    "гина",
+    "byte",
+    "liers",
+    "�",
+    "etze",
+    "otti",
+    "ingo",
+    "ptos"
+   ],
+   "suppresses": [
+    " three",
+    "3",
+    " third",
+    "three",
+    "三个",
+    "third"
+   ],
+   "density": 0.00305249343832021,
+   "top_contexts": [
+    {
+     "act": 1.558,
+     "text": " Stage 2: Filling out your assessments\n- Stage⟦ ⟧3: Using"
+    },
+    {
+     "act": 1.46,
+     "text": " sub rsa3072 2021-⟦0⟧3-0"
+    },
+    {
+     "act": 1.348,
+     "text": " vibrations to help finely tune and balance our bodies.\nStep⟦ ⟧3: Experience"
+    },
+    {
+     "act": 1.259,
+     "text": " California to Baltimore in north direction and 84 miles (⟦1⟧35."
+    },
+    {
+     "act": 1.195,
+     "text": " computing raise legal and ethical concerns.\n- EK 7⟦.⟧3.1"
+    },
+    {
+     "act": 1.175,
+     "text": " of incubation/broodcare (Ref. 5⟦2⟧307"
+    },
+    {
+     "act": 1.138,
+     "text": "- 2 How far is Baltimore from Maryland?\n-⟦ ⟧3 Is Baltimore"
+    },
+    {
+     "act": 1.106,
+     "text": " Time – Processing time of the machine working on a part.⟦\n⟧3) Auto"
+    },
+    {
+     "act": 1.079,
+     "text": " over the region. On October 1, 16⟦5⟧3, as"
+    },
+    {
+     "act": 1.077,
+     "text": " they may be more appropriately diagnosed as having an anxiety disorder.⟦\n⟧3. Pred"
+    },
+    {
+     "act": 1.069,
+     "text": "isted|\n|Frequencies||350 MHZ⟦||⟧550"
+    },
+    {
+     "act": 1.061,
+     "text": " A 303 Commitment In Pa?\nA⟦ ⟧303"
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "feat": 10251,
+   "appears_in": [
+    {
+     "prompt": 2,
+     "category": "factual",
+     "pos": 9,
+     "token_index": 9,
+     "influence": 0.006641554180532694,
+     "activation": 2.1083314418792725,
+     "token": " of",
+     "context": " Eiffel Tower is located in the city⟦ of⟧"
+    },
+    {
+     "prompt": 10,
+     "category": "induction",
+     "pos": 10,
+     "token_index": 10,
+     "influence": 0.030172251164913177,
+     "activation": 6.552595138549805,
+     "token": " dax",
+     "context": " fenk dax ulo blorp fenk⟦ dax⟧"
+    },
+    {
+     "prompt": 12,
+     "category": "multilingual",
+     "pos": 5,
+     "token_index": 5,
+     "influence": 0.01843544840812683,
+     "activation": 5.151675224304199,
+     "token": ":",
+     "context": "English: water. French⟦:⟧"
+    }
+   ],
+   "promotes": [
+    " competi",
+    " docum",
+    " diges",
+    " projec",
+    " collec",
+    " Conheça",
+    " specifie",
+    " determ",
+    " assemb",
+    " francaise"
+   ],
+   "suppresses": [
+    " ",
+    " (",
+    " ",
+    " \"",
+    "1",
+    "-"
+   ],
+   "density": 0.4934409448818898,
+   "top_contexts": [
+    {
+     "act": 6.779,
+     "text": "uceli⟦),⟧\n- Elephant"
+    },
+    {
+     "act": 6.524,
+     "text": " da da⟦’⟧ for eighth notes"
+    },
+    {
+     "act": 6.432,
+     "text": "ákok [ˈkozaːkok]Italian⟦:⟧ cosacchi"
+    },
+    {
+     "act": 6.169,
+     "text": "ado desde el original⟦ el⟧ 26"
+    },
+    {
+     "act": 6.108,
+     "text": "postela⟦.⟧ In 1"
+    },
+    {
+     "act": 6.089,
+     "text": " Center English: the verb from Old French practiser or medieval⟦ Latin⟧ practizare,"
+    },
+    {
+     "act": 6.017,
+     "text": "otene⟦,⟧ not by an"
+    },
+    {
+     "act": 5.979,
+     "text": "inas⟦,⟧ Plato and Homer"
+    },
+    {
+     "act": 5.88,
+     "text": " and can be used and in... E⟦ines⟧ Körperteils"
+    },
+    {
+     "act": 5.816,
+     "text": "\n- Esperanto (Esperanto)\n⟦-⟧ 日本語 ("
+    },
+    {
+     "act": 5.805,
+     "text": "isko in singular, voiska⟦ in⟧ plural). These"
+    },
+    {
+     "act": 5.796,
+     "text": "hat⟦,⟧ where you could"
+    }
+   ]
+  },
+  {
+   "layer": 0,
+   "feat": 12437,
+   "appears_in": [
+    {
+     "prompt": 25,
+     "category": "arithmetic",
+     "pos": 1,
+     "token_index": 1,
+     "influence": 0.02681916207075119,
+     "activation": 0.4680415093898773,
+     "token": "+",
+     "context": "6⟦+⟧7="
+    }
+   ],
+   "promotes": [
+    " cœur",
+    "cles",
+    ".\"</",
+    "iculo",
+    " Against",
+    "час",
+    " contrary",
+    " tether",
+    "gericht",
+    "ụt"
+   ],
+   "suppresses": [
+    "+",
+    " +",
+    "+(",
+    "+S",
+    "+/",
+    "+\\"
+   ],
+   "density": 0.001062992125984252,
+   "top_contexts": [
+    {
+     "act": 0.549,
+     "text": " the power companies will bill P⟦+⟧Q in order"
+    },
+    {
+     "act": 0.547,
+     "text": " kidney (mediated by vasopressin), Ca2⟦+⟧ homeostasis"
+    },
+    {
+     "act": 0.546,
+     "text": " will raise costs. A recent study by the consulting firm Energy⟦+⟧Environmental Economics and"
+    },
+    {
+     "act": 0.542,
+     "text": "uses through the cytoplasm to trigger release of Ca2⟦+⟧ by binding to"
+    },
+    {
+     "act": 0.533,
+     "text": "acylated to yield arachidonic acid; Ca2⟦+⟧ is actively removed"
+    },
+    {
+     "act": 0.533,
+     "text": "; Centralia in Pennsylvania, cleared out over 20⟦+⟧ years due to"
+    },
+    {
+     "act": 0.523,
+     "text": " X”.\nAlthough each of the 6000⟦+⟧ recognised rare diseases"
+    },
+    {
+     "act": 0.517,
+     "text": "\nU.S. Cotton Trust Protocol Announces $90⟦+⟧ Million Program to"
+    },
+    {
+     "act": 0.515,
+     "text": " does not change that.\nPhilip Kruchten’s 4⟦+⟧1 Architecture View"
+    },
+    {
+     "act": 0.509,
+     "text": " inquiry by email to: firstname.lastname@example.org\n15⟦+⟧ years of experience"
+    },
+    {
+     "act": 0.509,
+     "text": " box, allow you to adjust the map extent. The “⟦+⟧” sign allows"
+    },
+    {
+     "act": 0.506,
+     "text": " this assignment you must submit ONE original post (200⟦+⟧ words) and"
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "feat": 14404,
+   "appears_in": [
+    {
+     "prompt": 12,
+     "category": "multilingual",
+     "pos": 5,
+     "token_index": 5,
+     "influence": 0.008769853971898556,
+     "activation": 3.098808526992798,
+     "token": ":",
+     "context": "English: water. French⟦:⟧"
+    },
+    {
+     "prompt": 32,
+     "category": "twohop",
+     "pos": 12,
+     "token_index": 12,
+     "influence": 0.009748678654432297,
+     "activation": 1.8164654970169067,
+     "token": " is",
+     "context": " language of the country whose capital is Madrid⟦ is⟧"
+    },
+    {
+     "prompt": 36,
+     "category": "antonym",
+     "pos": 9,
+     "token_index": 9,
+     "influence": 0.024213192984461784,
+     "activation": 2.878277063369751,
+     "token": " ->",
+     "context": " -> cold, big -> small, happy⟦ ->⟧"
+    }
+   ],
+   "promotes": [
+    "ly",
+    "ed",
+    "ing",
+    " As",
+    " Nice",
+    " Far",
+    "s",
+    " nice",
+    " Not",
+    "er"
+   ],
+   "suppresses": [
+    ".\").",
+    ".','",
+    "-\",",
+    "/interface",
+    "/')",
+    "/'."
+   ],
+   "density": 0.4493175853018373,
+   "top_contexts": [
+    {
+     "act": 4.894,
+     "text": "); त, ठ, द, ध, न (t⟦,⟧ th, d"
+    },
+    {
+     "act": 4.787,
+     "text": "�kɑsɑkɑd]Finnish⟦:⟧ Kasakat ["
+    },
+    {
+     "act": 4.35,
+     "text": " wear the papaja – a type of fur cap, or⟦ the⟧"
+    },
+    {
+     "act": 4.305,
+     "text": "\nDespite its not-so-popular name in the wine industry⟦,⟧ it’s still"
+    },
+    {
+     "act": 4.22,
+     "text": "EN — A combination of two Japanese words Kai (change)⟦ and⟧ Zen (good"
+    },
+    {
+     "act": 4.179,
+     "text": " and Hiaro from Esens, together with a nun⟦ named⟧ Celdui"
+    },
+    {
+     "act": 4.155,
+     "text": " Cossack saber which translates as “long knife”) and⟦ the⟧ nagaika"
+    },
+    {
+     "act": 4.153,
+     "text": " known about the levels of disease resistance for specific diseases. Dr⟦.⟧ Brenneman's"
+    },
+    {
+     "act": 4.143,
+     "text": " Lord,” whilst his food was haraam, his drink⟦ was⟧ haraam"
+    },
+    {
+     "act": 4.045,
+     "text": "022 Paris Fashion Week, Coperni’s finale⟦ featuring⟧ Bella Hadid"
+    },
+    {
+     "act": 4.036,
+     "text": " that the Prophet used to raise his hands for invocations other⟦ than⟧ Istisqa"
+    },
+    {
+     "act": 4.018,
+     "text": ", OHG. scr, Icel. skr, Sw⟦.⟧ skur,"
+    }
+   ]
+  },
+  {
+   "layer": 22,
+   "feat": 974,
+   "appears_in": [
+    {
+     "prompt": 25,
+     "category": "arithmetic",
+     "pos": 4,
+     "token_index": 4,
+     "influence": 0.021876363083720207,
+     "activation": 0.733386754989624,
+     "token": "1",
+     "context": "6+7=⟦1⟧"
+    }
+   ],
+   "promotes": [
+    "3",
+    "３",
+    "three",
+    "�",
+    " three",
+    "³",
+    " Three",
+    "-three",
+    " Third",
+    "三维"
+   ],
+   "suppresses": [
+    "usher",
+    "ertain",
+    "ôn",
+    " sixteen",
+    " mạo",
+    "atin"
+   ],
+   "density": 0.003110236220472441,
+   "top_contexts": [
+    {
+     "act": 1.111,
+     "text": " Stage 2: Filling out your assessments\n- Stage⟦ ⟧3: Using"
+    },
+    {
+     "act": 1.011,
+     "text": " California to Baltimore in north direction and 84 miles (⟦1⟧35."
+    },
+    {
+     "act": 0.874,
+     "text": " they pass by. The numbers (1, 2,⟦ ⟧3 and "
+    },
+    {
+     "act": 0.863,
+     "text": "2 3 4\nNegative Index -5 -4⟦ -⟧3 -2"
+    },
+    {
+     "act": 0.849,
+     "text": " Time – Processing time of the machine working on a part.⟦\n⟧3) Auto"
+    },
+    {
+     "act": 0.846,
+     "text": " of Arabic numerals start from 0,1,2⟦,⟧3,4"
+    },
+    {
+     "act": 0.836,
+     "text": " can be used for translating the 2D designs into its⟦ ⟧3D counterparts"
+    },
+    {
+     "act": 0.836,
+     "text": " 9 10 11 12 ⟦1⟧3 1"
+    },
+    {
+     "act": 0.835,
+     "text": " vibrations to help finely tune and balance our bodies.\nStep⟦ ⟧3: Experience"
+    },
+    {
+     "act": 0.825,
+     "text": " Generally diameter is between 13 and 14 inches⟦ (⟧33."
+    },
+    {
+     "act": 0.823,
+     "text": " River (668 to 3724 m⟦ ⟧3 /minute"
+    },
+    {
+     "act": 0.815,
+     "text": " do anything more complicated than counting 1, 2,⟦ ⟧3, "
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "feat": 2266,
+   "appears_in": [
+    {
+     "prompt": 10,
+     "category": "induction",
+     "pos": 10,
+     "token_index": 10,
+     "influence": 0.007841017097234726,
+     "activation": 3.274263381958008,
+     "token": " dax",
+     "context": " fenk dax ulo blorp fenk⟦ dax⟧"
+    },
+    {
+     "prompt": 25,
+     "category": "arithmetic",
+     "pos": 4,
+     "token_index": 4,
+     "influence": 0.020976660773158073,
+     "activation": 5.281991004943848,
+     "token": "1",
+     "context": "6+7=⟦1⟧"
+    },
+    {
+     "prompt": 36,
+     "category": "antonym",
+     "pos": 9,
+     "token_index": 9,
+     "influence": 0.01088021695613861,
+     "activation": 1.9479103088378906,
+     "token": " ->",
+     "context": " -> cold, big -> small, happy⟦ ->⟧"
+    }
+   ],
+   "promotes": [
+    "ately",
+    ",/",
+    "-'",
+    "'d",
+    "too",
+    "ioned",
+    " feels",
+    "-{",
+    "\"'",
+    "”("
+   ],
+   "suppresses": [
+    " Commer",
+    " Virtu",
+    " NRL",
+    " BUP",
+    " Keystone",
+    " Commiss"
+   ],
+   "density": 0.4983254593175853,
+   "top_contexts": [
+    {
+     "act": 7.47,
+     "text": ")\nWhere: Normandy, France\nWhy is this⟦ signific⟧nant: A"
+    },
+    {
+     "act": 7.362,
+     "text": "iccha, isha (to wish)||wish|\n⟦|⟧jan (produce"
+    },
+    {
+     "act": 7.33,
+     "text": " --armor --export 7SJASD9SAO⟦7⟧8ASDJ"
+    },
+    {
+     "act": 7.133,
+     "text": " of string starting from index `start_index` to `end⟦_index⟧`. The character"
+    },
+    {
+     "act": 7.125,
+     "text": " make a distinction between roots (especially \"hok\" and⟦ \"⟧krak\")"
+    },
+    {
+     "act": 7.089,
+     "text": " these values increase (resp. decrease), the power also increases⟦ (⟧resp. decreases"
+    },
+    {
+     "act": 7.013,
+     "text": "iously with rain\nto bestow liberally; to dest⟦rib⟧ute or scatter"
+    },
+    {
+     "act": 7.0,
+     "text": "Finnish: Kasakat [ˈkɑs⟦ɑ⟧kɑt"
+    },
+    {
+     "act": 6.91,
+     "text": "used climate change (Scientific Reports, doi.org/f9⟦v⟧wxh)."
+    },
+    {
+     "act": 6.907,
+     "text": " to 5, not including the character at index 5⟦ '⟧rkd'"
+    },
+    {
+     "act": 6.892,
+     "text": " the subject of money came up.take no notice/not take any⟦ notice⟧ (=ignore something"
+    },
+    {
+     "act": 6.869,
+     "text": " on the immune system, and are called extrahepatic⟦ manifest⟧ions. The"
+    }
+   ]
+  },
+  {
+   "layer": 18,
+   "feat": 2170,
+   "appears_in": [
+    {
+     "prompt": 8,
+     "category": "antonym",
+     "pos": 9,
+     "token_index": 9,
+     "influence": 0.019158417358994484,
+     "activation": 0.7144665718078613,
+     "token": " ->",
+     "context": " -> cold, up -> down, big⟦ ->⟧"
+    }
+   ],
+   "promotes": [
+    " small",
+    " Small",
+    "Small",
+    "小的",
+    " large",
+    "小",
+    " big",
+    " short",
+    "large",
+    "small"
+   ],
+   "suppresses": [
+    "uer",
+    "的有效",
+    " Nürn",
+    "之日止",
+    "比去年",
+    "相当的"
+   ],
+   "density": 0.005559055118110236,
+   "top_contexts": [
+    {
+     "act": 0.89,
+     "text": " becoming larger, more profitable, and more powerful. Companies big⟦ and⟧ small needed"
+    },
+    {
+     "act": 0.745,
+     "text": " deserve a good squeeze, because they help us in ways big⟦ and⟧ small.\n"
+    },
+    {
+     "act": 0.66,
+     "text": " this approach of one step at a time. I like big⟦ and⟧ bold dreams and"
+    },
+    {
+     "act": 0.658,
+     "text": ". I’ve used the framework to track many projects, large⟦ and⟧ small.\n"
+    },
+    {
+     "act": 0.525,
+     "text": " of the refrigeration system. It can convert low-temperature⟦ and⟧ low-pressure gas"
+    },
+    {
+     "act": 0.507,
+     "text": ", wide in speed regulation range, large in low-speed torque⟦,⟧ small in fluct"
+    },
+    {
+     "act": 0.487,
+     "text": ", from a large one down to⟦ a⟧ small one."
+    },
+    {
+     "act": 0.481,
+     "text": " combat medics are taught to place the TQ “High⟦ and⟧ Tight,” to"
+    },
+    {
+     "act": 0.467,
+     "text": " the cutting surface roughness is reduced.\n- When machining⟦ at⟧ high speed,"
+    },
+    {
+     "act": 0.461,
+     "text": "umbler.\nSmaller pieces will decompose more quickly⟦ than⟧ larger ones."
+    },
+    {
+     "act": 0.456,
+     "text": " Ukrainian Catholic Church). I root for its sports teams through thick⟦ and⟧ thin, for"
+    },
+    {
+     "act": 0.441,
+     "text": " piece, modular, refined to a skeleton, made with short⟦ and⟧ long handles,"
+    }
+   ]
+  },
+  {
+   "layer": 22,
+   "feat": 8878,
+   "appears_in": [
+    {
+     "prompt": 8,
+     "category": "antonym",
+     "pos": 9,
+     "token_index": 9,
+     "influence": 0.017412079498171806,
+     "activation": 0.5407925844192505,
+     "token": " ->",
+     "context": " -> cold, up -> down, big⟦ ->⟧"
+    }
+   ],
+   "promotes": [
+    "nern",
+    "ate",
+    "ssen",
+    "ful",
+    "�",
+    "ages",
+    "纶",
+    "学家",
+    "ону",
+    "aters"
+   ],
+   "suppresses": [
+    " Small",
+    " small",
+    "Small",
+    "了小",
+    "小",
+    "的小"
+   ],
+   "density": 0.003251968503937008,
+   "top_contexts": [
+    {
+     "act": 0.905,
+     "text": " as a seed inside of you. Even if it is just⟦ a⟧ tiny, unn"
+    },
+    {
+     "act": 0.794,
+     "text": "? Light pollution in our cities means we rarely see more than⟦ a⟧ small fraction of"
+    },
+    {
+     "act": 0.756,
+     "text": " of the Levant (which, in itself, is only⟦ a⟧ tiny part of"
+    },
+    {
+     "act": 0.728,
+     "text": " region of 500 nanokelvin - just⟦ a⟧ few millionths"
+    },
+    {
+     "act": 0.675,
+     "text": ".\nWater is the main concern. If there’s only⟦ a⟧ little bit of"
+    },
+    {
+     "act": 0.663,
+     "text": ", from a large one down to⟦ a⟧ small one."
+    },
+    {
+     "act": 0.659,
+     "text": " sources meanwhile contain a mind-boggling amount of data on⟦ a⟧ smaller number of"
+    },
+    {
+     "act": 0.631,
+     "text": " Pareto charts suggest most effects (or results), come from⟦ relatively⟧ few causes;"
+    },
+    {
+     "act": 0.613,
+     "text": " a system with limited information and time-delayed feedback loops,⟦ even⟧ the most rational"
+    },
+    {
+     "act": 0.576,
+     "text": "ate change in output. In our non-linear port example,⟦ a⟧ small increase in"
+    },
+    {
+     "act": 0.574,
+     "text": " was installed in such a way that it didn't occupy even⟦ an⟧ inch of West"
+    },
+    {
+     "act": 0.563,
+     "text": " applications. The team’s devices are so sensitive that they can⟦ detect⟧ the footsteps of"
+    }
+   ]
+  },
+  {
+   "layer": 1,
+   "feat": 1208,
+   "appears_in": [
+    {
+     "prompt": 25,
+     "category": "arithmetic",
+     "pos": 3,
+     "token_index": 3,
+     "influence": 0.017273491248488426,
+     "activation": 0.711932361125946,
+     "token": "=",
+     "context": "6+7⟦=⟧1"
+    }
+   ],
+   "promotes": [
+    " نظرة",
+    "共产",
+    "enerate",
+    "ρη",
+    " info",
+    "feit",
+    "-fire",
+    "信息及",
+    " Creation",
+    "法等"
+   ],
+   "suppresses": [
+    " specifically",
+    " especific",
+    " formally",
+    "specific",
+    " explicitly",
+    " Specifically"
+   ],
+   "density": 0.0014986876640419949,
+   "top_contexts": [
+    {
+     "act": 0.33,
+     "text": " and the fact that (Vmax×Imax)/2⟦=⟧Vrms×"
+    },
+    {
+     "act": 0.28,
+     "text": ") shortest distance between Maryland and Baltimore is 27 km⟦=⟧ 17"
+    },
+    {
+     "act": 0.259,
+     "text": " diversity index (Ref. 82804\n⟦=⟧ 0."
+    },
+    {
+     "act": 0.229,
+     "text": "\nCurrently the standard is 1 Gigabyte (GB)⟦ =⟧ 10"
+    },
+    {
+     "act": 0.167,
+     "text": " 1 s1⟦ =⟧ 'Hello,"
+    },
+    {
+     "act": 0.106,
+     "text": " the dowels obtained by a similar rotation of -θ.⟦ Therefore⟧ the wide angle"
+    },
+    {
+     "act": 0.099,
+     "text": " never be mixed. …\n- Bleach and rubbing alcohol⟦ =⟧ Toxic chloro"
+    },
+    {
+     "act": 0.096,
+     "text": ". Since Vrms=1/√2 and Irms⟦=⟧2/√"
+    },
+    {
+     "act": 0.093,
+     "text": " is 1,313 miles, This is equivalent⟦ to⟧ 2 "
+    },
+    {
+     "act": 0.091,
+     "text": " Weight.\nApproximately 3,500 calories⟦ equals⟧ one pound of"
+    },
+    {
+     "act": 0.091,
+     "text": " end of the string. Negative indexes start from -1,⟦ so⟧ the index position"
+    },
+    {
+     "act": 0.082,
+     "text": " can safely carry 20% of its body weight.⟦ So⟧, if your"
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "feat": 15034,
+   "appears_in": [
+    {
+     "prompt": 0,
+     "category": "factual",
+     "pos": 7,
+     "token_index": 7,
+     "influence": 0.016607392579317093,
+     "activation": 2.5203542709350586,
+     "token": " William",
+     "context": "The author of Romeo and Juliet is⟦ William⟧"
+    },
+    {
+     "prompt": 31,
+     "category": "twohop",
+     "pos": 12,
+     "token_index": 12,
+     "influence": 0.011716150678694248,
+     "activation": 2.927572727203369,
+     "token": " Japanese",
+     "context": " the country whose capital is Tokyo is the⟦ Japanese⟧"
+    }
+   ],
+   "promotes": [
+    "gebaut",
+    " prefeit",
+    " filha",
+    " lavorativi",
+    "läss",
+    " farinha",
+    " estreia",
+    " irmã",
+    " atriz",
+    " prefeitura"
+   ],
+   "suppresses": [
+    " CR",
+    " IC",
+    " CA",
+    " EC",
+    " CV",
+    " ED"
+   ],
+   "density": 0.41700524934383204,
+   "top_contexts": [
+    {
+     "act": 7.411,
+     "text": ")\n- Magyar (Hungarian)\n- मानक⟦ हि⟧न्दी ("
+    },
+    {
+     "act": 7.375,
+     "text": " zenith during the mid-14th century BC under Sup⟦pil⟧uliuma"
+    },
+    {
+     "act": 7.352,
+     "text": "amil)\n- Türkçe (Turkish)\n-⟦ తె⟧లుగు ("
+    },
+    {
+     "act": 7.241,
+     "text": " Africa, with the exception of the territories of Ceuta and⟦ Mel⟧illa. Morocco"
+    },
+    {
+     "act": 7.235,
+     "text": " to greater glory than ever before starting under the leadership of Sup⟦pil⟧uliumas"
+    },
+    {
+     "act": 7.205,
+     "text": " shown the devastating Hunga Tonga–Hunga Ha�⟦�⟧apai eruption in"
+    },
+    {
+     "act": 7.167,
+     "text": " examples of harmful biological pest control initiatives include the release of cane⟦ to⟧ads in Australia"
+    },
+    {
+     "act": 7.12,
+     "text": "ism, in which writers such as the Spanish José de Es⟦pron⟧ceda dedicated"
+    },
+    {
+     "act": 7.105,
+     "text": "loarthritis (SpA) or ankylosing s⟦pond⟧ylitis."
+    },
+    {
+     "act": 7.075,
+     "text": "ahedron, the dual of the rhombic d⟦ode⟧cahedron"
+    },
+    {
+     "act": 7.053,
+     "text": "rinone, a selective inhibitor of type 3 phosph⟦odi⟧esterases that"
+    },
+    {
+     "act": 7.046,
+     "text": "-the-counter solutions for dealing with common household pests such as cock⟦ro⟧aches.\n"
+    }
+   ]
+  },
+  {
+   "layer": 21,
+   "feat": 3987,
+   "appears_in": [
+    {
+     "prompt": 25,
+     "category": "arithmetic",
+     "pos": 4,
+     "token_index": 4,
+     "influence": 0.015471130609512329,
+     "activation": 0.4855245351791382,
+     "token": "1",
+     "context": "6+7=⟦1⟧"
+    }
+   ],
+   "promotes": [
+    " Third",
+    " third",
+    "third",
+    "Third",
+    "第三个",
+    "第三",
+    "3",
+    "三条",
+    "第三次",
+    "第三步"
+   ],
+   "suppresses": [
+    "为企业",
+    "γγελ",
+    ".instances",
+    " privé",
+    "-class",
+    "ehl"
+   ],
+   "density": 0.0019763779527559055,
+   "top_contexts": [
+    {
+     "act": 0.703,
+     "text": " weighing 40-50 pounds (18-⟦2⟧2 kg)."
+    },
+    {
+     "act": 0.626,
+     "text": " of all water on our planet is fresh water, and only⟦ ⟧30%"
+    },
+    {
+     "act": 0.571,
+     "text": ") for a shower compared with 150 litres (⟦3⟧3 imp gal"
+    },
+    {
+     "act": 0.509,
+     "text": " temperature is 15.6 °C (60⟦.⟧1 °F"
+    },
+    {
+     "act": 0.504,
+     "text": " super molecule your body needs. Salmon is particularly made in omega⟦-⟧3 fatty acids"
+    },
+    {
+     "act": 0.485,
+     "text": " base of the brazen altar (Lev. 4⟦:⟧7, "
+    },
+    {
+     "act": 0.441,
+     "text": " products, such as, skim milk, fish high in omega⟦-⟧3 fatty acids"
+    },
+    {
+     "act": 0.441,
+     "text": "water that we can use), and we only have access to⟦ ⟧1% of"
+    },
+    {
+     "act": 0.425,
+     "text": " 86. https://doi.org/10.⟦2⟧307"
+    },
+    {
+     "act": 0.421,
+     "text": " 1 – 4. https://doi.org/1⟦0⟧.33"
+    },
+    {
+     "act": 0.42,
+     "text": " will wipe away every tear from their eyes” (Rev.⟦ ⟧7:1"
+    },
+    {
+     "act": 0.42,
+     "text": " really talking to him, then set out with an army of⟦ ⟧22,"
+    }
+   ]
+  },
+  {
+   "layer": 0,
+   "feat": 2944,
+   "appears_in": [
+    {
+     "prompt": 0,
+     "category": "factual",
+     "pos": 1,
+     "token_index": 1,
+     "influence": 0.014544498175382614,
+     "activation": 0.4971892237663269,
+     "token": " author",
+     "context": "The⟦ author⟧ of Romeo"
+    }
+   ],
+   "promotes": [
+    "\\u",
+    " (`",
+    " d",
+    " `",
+    "《",
+    " Roc",
+    "­",
+    " al",
+    " \\(",
+    ".inc"
+   ],
+   "suppresses": [
+    "ingly",
+    "edly",
+    "hoto",
+    "Protect",
+    "保护层",
+    "jú"
+   ],
+   "density": 0.0014593175853018373,
+   "top_contexts": [
+    {
+     "act": 0.561,
+     "text": "ine at the Department of Biosciences and Nutrition and corresponding⟦ author⟧ of the paper"
+    },
+    {
+     "act": 0.56,
+     "text": " Behavioral Sciences and corresponding⟦ author⟧ of the paper"
+    },
+    {
+     "act": 0.545,
+     "text": ".\nAccording to Aydodan Ozcan, the senior⟦ author⟧ of the study"
+    },
+    {
+     "act": 0.544,
+     "text": "akers were Dr. André F. Nebe (director,⟦ author⟧, researcher),"
+    },
+    {
+     "act": 0.543,
+     "text": " emeritus of health and exercise science at Colorado State University and⟦ author⟧ of The Paleo"
+    },
+    {
+     "act": 0.542,
+     "text": "This post was written by Tia Ross, a best-selling⟦ author⟧ and national speaker"
+    },
+    {
+     "act": 0.538,
+     "text": " in the animals’ reproductive cycles,” said the study’s lead⟦ author⟧ Jamie Lo,"
+    },
+    {
+     "act": 0.536,
+     "text": "1 of the United States dollar. The United States has been⟦ author⟧izing military assistance"
+    },
+    {
+     "act": 0.53,
+     "text": " threat and its degree of danger,\" explains the study's lead⟦ author⟧, Philippe Sch"
+    },
+    {
+     "act": 0.521,
+     "text": " last name and year of publication. For bibliography, however,⟦ author⟧’s name,"
+    },
+    {
+     "act": 0.515,
+     "text": " config (step #2 above), we tell git who is⟦ author⟧ing commits made"
+    },
+    {
+     "act": 0.503,
+     "text": " page to register.\nHow do I notify Council of my⟦ author⟧isation for a"
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "feat": 12016,
+   "appears_in": [
+    {
+     "prompt": 0,
+     "category": "factual",
+     "pos": 7,
+     "token_index": 7,
+     "influence": 0.013261259533464909,
+     "activation": 2.1507256031036377,
+     "token": " William",
+     "context": "The author of Romeo and Juliet is⟦ William⟧"
+    },
+    {
+     "prompt": 18,
+     "category": "completion",
+     "pos": 5,
+     "token_index": 5,
+     "influence": 0.014478816650807858,
+     "activation": 2.3519246578216553,
+     "token": ",",
+     "context": "Monday, Tuesday, Wednesday⟦,⟧"
+    },
+    {
+     "prompt": 30,
+     "category": "twohop",
+     "pos": 13,
+     "token_index": 13,
+     "influence": 0.008408884517848492,
+     "activation": 2.3668038845062256,
+     "token": " is",
+     "context": " the country where the Colosseum stands⟦ is⟧"
+    }
+   ],
+   "promotes": [
+    "\".\"",
+    ")\").",
+    " Tiles",
+    " Cars",
+    "/Edit",
+    " Weeks",
+    ".\").",
+    " Lines",
+    " Runs",
+    " Peaks"
+   ],
+   "suppresses": [
+    " impugn",
+    " caut",
+    " undermin",
+    " disgusted",
+    " incompet",
+    " arrog"
+   ],
+   "density": 0.4074540682414698,
+   "top_contexts": [
+    {
+     "act": 4.729,
+     "text": " Ulaanbaatar’s Air Pollution\nBy Undari⟦ya⟧ Rinchin"
+    },
+    {
+     "act": 4.556,
+     "text": " belonging.\n2. Where are you From? by Yam⟦ile⟧ Saied Mé"
+    },
+    {
+     "act": 4.448,
+     "text": "rit from Ateneo de Manila University, Philippines and Dr⟦.⟧ Mary Newport dari"
+    },
+    {
+     "act": 4.297,
+     "text": "’s a huge difference!\nThis post was written by T⟦ia⟧ Ross, a"
+    },
+    {
+     "act": 4.205,
+     "text": " is our resilient children.\n- I love Baltimore! Dar⟦lene⟧ Copeland,"
+    },
+    {
+     "act": 4.127,
+     "text": " the top of this page was designed by rap artist Marcell⟦ous⟧ Lovelace"
+    },
+    {
+     "act": 4.106,
+     "text": "0, 11:06 authored by G Serg⟦i⟧, Chris Good"
+    },
+    {
+     "act": 4.093,
+     "text": ".\n“The kids are going to be happy,” said Lay⟦ne⟧, a student"
+    },
+    {
+     "act": 4.04,
+     "text": " University of Copenhagen, ‘Action Of Nerves Is Based On⟦ Sound⟧ Pulses,"
+    },
+    {
+     "act": 3.994,
+     "text": " Health.\n1. Different Like Me by Xochit⟦l⟧ Dixon\nSometimes"
+    },
+    {
+     "act": 3.978,
+     "text": " banding or to connect with a GI specialist.\nDr⟦.⟧ Vincent was smart"
+    },
+    {
+     "act": 3.971,
+     "text": " longtime Fight for $15 member who goes by the name⟦ Mama⟧ Cookie gave an"
+    }
+   ]
+  },
+  {
+   "layer": 14,
+   "feat": 2501,
+   "appears_in": [
+    {
+     "prompt": 18,
+     "category": "completion",
+     "pos": 4,
+     "token_index": 4,
+     "influence": 0.01446850411593914,
+     "activation": 0.40297144651412964,
+     "token": " Wednesday",
+     "context": "Monday, Tuesday,⟦ Wednesday⟧,"
+    }
+   ],
+   "promotes": [
+    "-quarters",
+    "rd",
+    "дание",
+    "abay",
+    "шь",
+    "дется",
+    "дан",
+    "itat",
+    "avity",
+    "awner"
+   ],
+   "suppresses": [
+    "nde",
+    "ths",
+    "ches",
+    "ro",
+    "nden",
+    "ages"
+   ],
+   "density": 0.013178477690288714,
+   "top_contexts": [
+    {
+     "act": 0.472,
+     "text": "9. https://doi.org/10.11⟦3⟧6/bjs"
+    },
+    {
+     "act": 0.451,
+     "text": " doi: 10.1024/0⟦3⟧00-"
+    },
+    {
+     "act": 0.447,
+     "text": ", April 13, 2018\n⟦Wednesday⟧, April "
+    },
+    {
+     "act": 0.438,
+     "text": "0, PZ1, PZ2, PZ⟦3⟧\n- Phillips"
+    },
+    {
+     "act": 0.437,
+     "text": "86. https://doi.org/10.2⟦3⟧07/"
+    },
+    {
+     "act": 0.428,
+     "text": "9 10 11 12 1⟦3⟧ 14"
+    },
+    {
+     "act": 0.413,
+     "text": " first character\ns1 # second character\ns1 #⟦ third⟧ character\ns"
+    },
+    {
+     "act": 0.412,
+     "text": " see the information as more credible. “When we can present⟦ third⟧-party data that"
+    },
+    {
+     "act": 0.404,
+     "text": " all PPE which is not assigned to Category I or Category⟦ III⟧. It protects"
+    },
+    {
+     "act": 0.402,
+     "text": " https://dx.doi.org/10.21⟦3⟧9/ssrn"
+    },
+    {
+     "act": 0.398,
+     "text": " left, full circle to the right. This can be repeated⟦ three⟧ or more times"
+    },
+    {
+     "act": 0.395,
+     "text": " material. It began to sell the foam, partnering with a⟦ third⟧ party to distribute"
+    }
+   ]
+  },
+  {
+   "layer": 21,
+   "feat": 6267,
+   "appears_in": [
+    {
+     "prompt": 8,
+     "category": "antonym",
+     "pos": 9,
+     "token_index": 9,
+     "influence": 0.014452354051172733,
+     "activation": 0.5467146635055542,
+     "token": " ->",
+     "context": " -> cold, up -> down, big⟦ ->⟧"
+    }
+   ],
+   "promotes": [
+    "aray",
+    "arul",
+    "霊",
+    "ابع",
+    "arate",
+    "ould",
+    "uen",
+    "REET",
+    "рук",
+    "oras"
+   ],
+   "suppresses": [
+    " less",
+    "less",
+    " tiny",
+    " small",
+    " menos",
+    " Small"
+   ],
+   "density": 0.0030341207349081365,
+   "top_contexts": [
+    {
+     "act": 0.881,
+     "text": "addleback Medical Center’s low-dose CT scanners expose patients⟦ to⟧ much less radiation"
+    },
+    {
+     "act": 0.86,
+     "text": " things that help you become more sensitive to insulin so that you⟦ need⟧ less medications to"
+    },
+    {
+     "act": 0.77,
+     "text": " in parallel (more⟦ or⟧ less at the"
+    },
+    {
+     "act": 0.655,
+     "text": " them about how we can improve insulin resistance so that the requirement⟦ is⟧ exactly what they"
+    },
+    {
+     "act": 0.637,
+     "text": ".\nIn another study, individuals taking garlic not only got⟦ sick⟧ less usually,"
+    },
+    {
+     "act": 0.636,
+     "text": " ownership costs\nSince electricity is cheaper than gas, EV owners⟦ spend⟧ less on re"
+    },
+    {
+     "act": 0.634,
+     "text": " Union requires average carbon dioxide emissions for all new passenger cars to⟦ be⟧ 13"
+    },
+    {
+     "act": 0.621,
+     "text": " aquariums, while hang-on-back filters are a good option⟦ for⟧ smaller aquariums"
+    },
+    {
+     "act": 0.611,
+     "text": "’ve helped or hindered growth such as: Too much or⟦ too⟧ little water or"
+    },
+    {
+     "act": 0.61,
+     "text": " foods is a more efficient use of our resources, as it⟦ requires⟧ less energy from"
+    },
+    {
+     "act": 0.574,
+     "text": " a market approach: those emitting more may buy credits from those⟦ using⟧ less.\n"
+    },
+    {
+     "act": 0.563,
+     "text": "Low voltage refers to electrical power supplies that⟦ produce⟧ relatively low power"
+    }
+   ]
+  },
+  {
+   "layer": 21,
+   "feat": 1823,
+   "appears_in": [
+    {
+     "prompt": 0,
+     "category": "factual",
+     "pos": 7,
+     "token_index": 7,
+     "influence": 0.01418380532413721,
+     "activation": 1.2016253471374512,
+     "token": " William",
+     "context": "The author of Romeo and Juliet is⟦ William⟧"
+    }
+   ],
+   "promotes": [
+    "att",
+    "play",
+    "manship",
+    "cert",
+    "c",
+    "cal",
+    "itat",
+    " clinically",
+    "ca",
+    "call"
+   ],
+   "suppresses": [
+    "óx",
+    "оз",
+    "她自己",
+    "事实和",
+    "DEX",
+    "xes"
+   ],
+   "density": 0.00013910761154855642,
+   "top_contexts": [
+    {
+     "act": 1.241,
+     "text": ",\nAn onion will do well for such a shift.⟦ William⟧ Shakespeare.\n"
+    },
+    {
+     "act": 1.218,
+     "text": " shower of your gifts,\nAnd sweetly felt it.⟦ William⟧ Shakespeare, Tim"
+    },
+    {
+     "act": 1.189,
+     "text": " state has proudly claimed to be home of eight American Presidents:⟦ William⟧ Henry Harrison,"
+    },
+    {
+     "act": 0.913,
+     "text": "\nby David J. Eck\nPublisher: Hobart and⟦ William⟧ Smith Colleges "
+    },
+    {
+     "act": 0.781,
+     "text": "Starting with Queen Adelaide, the consort of King George’s successor⟦ William⟧ IV, the"
+    },
+    {
+     "act": 0.659,
+     "text": "1100, for use as a royal fortress by⟦ William⟧ I – son"
+    },
+    {
+     "act": 0.638,
+     "text": " the Book of Revelation”:\n The Stromata, Wilson,⟦ William⟧, Clement of"
+    },
+    {
+     "act": 0.476,
+     "text": " have had careers as long, varied, and complex as W⟦.⟧ B. Ye"
+    },
+    {
+     "act": 0.247,
+     "text": " as a whole for the destruction, but rather just Russian President⟦ Vlad⟧amir Putin"
+    },
+    {
+     "act": 0.243,
+     "text": ", Bohdan Khmelnytsky, and the Polish king⟦ Vlad⟧islav IV"
+    },
+    {
+     "act": 0.222,
+     "text": " first Tsar of Russia, the claims of the Polish King⟦ Vlad⟧islav IV"
+    },
+    {
+     "act": 0.214,
+     "text": " Secretary of the Socialist Unity Party and GDR State Council chairman⟦ Walter⟧ Ulbricht"
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "feat": 561,
+   "appears_in": [
+    {
+     "prompt": 0,
+     "category": "factual",
+     "pos": 7,
+     "token_index": 7,
+     "influence": 0.013998487032949924,
+     "activation": 1.1905194520950317,
+     "token": " William",
+     "context": "The author of Romeo and Juliet is⟦ William⟧"
+    }
+   ],
+   "promotes": [
+    "ohn",
+    "os",
+    "other",
+    "if",
+    "int",
+    "ic",
+    "istr",
+    "anger",
+    "sel",
+    "ios"
+   ],
+   "suppresses": [
+    "lections",
+    "etheless",
+    "ÊM",
+    "י",
+    " tablesp",
+    " grounds"
+   ],
+   "density": 6.824146981627296e-05,
+   "top_contexts": [
+    {
+     "act": 1.359,
+     "text": " state has proudly claimed to be home of eight American Presidents:⟦ William⟧ Henry Harrison,"
+    },
+    {
+     "act": 1.237,
+     "text": ",\nAn onion will do well for such a shift.⟦ William⟧ Shakespeare.\n"
+    },
+    {
+     "act": 1.151,
+     "text": " shower of your gifts,\nAnd sweetly felt it.⟦ William⟧ Shakespeare, Tim"
+    },
+    {
+     "act": 1.049,
+     "text": "Starting with Queen Adelaide, the consort of King George’s successor⟦ William⟧ IV, the"
+    },
+    {
+     "act": 0.969,
+     "text": "\nby David J. Eck\nPublisher: Hobart and⟦ William⟧ Smith Colleges "
+    },
+    {
+     "act": 0.864,
+     "text": " the Book of Revelation”:\n The Stromata, Wilson,⟦ William⟧, Clement of"
+    },
+    {
+     "act": 0.76,
+     "text": " for use as a royal fortress by William I – son of⟦ William⟧ the Conquer"
+    },
+    {
+     "act": 0.399,
+     "text": " Postwar Landscape, winner of the 2017⟦ Lewis⟧ Mumford Prize"
+    },
+    {
+     "act": 0.284,
+     "text": " to their community.\nThe French engineer and military cartographer⟦ Guillaume⟧ LeVasseur"
+    },
+    {
+     "act": 0.205,
+     "text": " the majority in Opelika, resigned and was replaced by Justice⟦ Wiley⟧ B. Rut"
+    },
+    {
+     "act": 0.165,
+     "text": " children's writing tablet in 1929, their⟦ Mickey⟧ Mouse mascot has"
+    },
+    {
+     "act": 0.148,
+     "text": " of drawings, first drawn on paper. The enormous success of⟦ Mickey⟧ Mouse is seen"
+    }
+   ]
+  },
+  {
+   "layer": 2,
+   "feat": 11374,
+   "appears_in": [
+    {
+     "prompt": 0,
+     "category": "factual",
+     "pos": 5,
+     "token_index": 5,
+     "influence": 0.013945359736680984,
+     "activation": 0.3125273883342743,
+     "token": " Juliet",
+     "context": "The author of Romeo and⟦ Juliet⟧ is William"
+    }
+   ],
+   "promotes": [
+    "x",
+    " \n",
+    "id",
+    "own",
+    "\n",
+    "2",
+    "if",
+    " x",
+    ".",
+    "各自的"
+   ],
+   "suppresses": [
+    " |[",
+    " targ",
+    "性或",
+    "操作性",
+    "ahn",
+    "ưa"
+   ],
+   "density": 0.0006036745406824146,
+   "top_contexts": [
+    {
+     "act": 0.566,
+     "text": "\nAn onion will do well for such a shift. William⟦ Shakespeare⟧.\nThe"
+    },
+    {
+     "act": 0.56,
+     "text": " of your gifts,\nAnd sweetly felt it. William⟦ Shakespeare⟧, Timon"
+    },
+    {
+     "act": 0.211,
+     "text": " III\nOne of the most famous people in Leicester is Richard⟦ III⟧, King of"
+    },
+    {
+     "act": 0.209,
+     "text": " first miracles that happened was when a woman from the nearby ham⟦let⟧ Andréou used"
+    },
+    {
+     "act": 0.201,
+     "text": " the dark, and walked along a river running past their ham⟦let⟧, aiming to"
+    },
+    {
+     "act": 0.173,
+     "text": " was “Writer in Residence” and wrote her first award-winning⟦ play⟧.\n#"
+    },
+    {
+     "act": 0.165,
+     "text": " says Nick Carraway, the narrator of The Great G⟦atsby⟧. In a"
+    },
+    {
+     "act": 0.161,
+     "text": " the consequences of their impulsive actions.\nThe Great G⟦atsby⟧ GEOGRAPHY"
+    },
+    {
+     "act": 0.16,
+     "text": " immoral or bad. In the novel, “The Great G⟦atsby⟧” by F"
+    },
+    {
+     "act": 0.157,
+     "text": " were based on people who were rich and successful such as Abraham⟦ Lincoln⟧, Eleanor Roosevelt"
+    },
+    {
+     "act": 0.154,
+     "text": " class structure, crime, and many more, The Great G⟦atsby⟧ has a taste"
+    },
+    {
+     "act": 0.15,
+     "text": " is foolish.\nF. Scott Fitzgerald’s The Great G⟦atsby⟧ describes the life"
+    }
+   ]
+  },
+  {
+   "layer": 2,
+   "feat": 13410,
+   "appears_in": [
+    {
+     "prompt": 12,
+     "category": "multilingual",
+     "pos": 2,
+     "token_index": 2,
+     "influence": 0.013611096888780594,
+     "activation": 0.4481044411659241,
+     "token": " water",
+     "context": "English:⟦ water⟧. French"
+    }
+   ],
+   "promotes": [
+    "ization",
+    "活水",
+    "ály",
+    "干湿",
+    "轻",
+    "ilk",
+    "茫茫",
+    "ále",
+    "ysis",
+    "enkil"
+   ],
+   "suppresses": [
+    " nothing",
+    " central",
+    "ustellen",
+    " centrale",
+    " المركزية",
+    "nothing"
+   ],
+   "density": 0.0024488188976377954,
+   "top_contexts": [
+    {
+     "act": 0.553,
+     "text": "Embedded in the manufacturing of these products is electricity generated through unsustainable⟦ water⟧ consumption in China"
+    },
+    {
+     "act": 0.536,
+     "text": " We connected how soil moisture and precipitation directly relates to the global⟦ water⟧ cycle and the"
+    },
+    {
+     "act": 0.529,
+     "text": " and values to human populations, including reduction in fisheries productivity,⟦ water⟧ quality, sediment"
+    },
+    {
+     "act": 0.519,
+     "text": " American Bureau of Shipping, the American Petroleum Institute, the American⟦ Water⟧ways Operators,"
+    },
+    {
+     "act": 0.513,
+     "text": "American supply chains face a dire threat from China’s⟦ water⟧ shortages\nThere"
+    },
+    {
+     "act": 0.511,
+     "text": " quality have been discussed for concentrations of heavy metals, ions,⟦ water⟧-soluble"
+    },
+    {
+     "act": 0.508,
+     "text": " design is the blue principle, which can also be called the⟦ water⟧ principle. This"
+    },
+    {
+     "act": 0.506,
+     "text": "olving a variety of types of nanocellulose within⟦ water⟧ suspension. The"
+    },
+    {
+     "act": 0.504,
+     "text": " energy or electric power systems. The blue principle is about the⟦ water⟧ cycle which should"
+    },
+    {
+     "act": 0.501,
+     "text": " in a nation governed by a single party.\nChina’s⟦ water⟧ shortages are also"
+    },
+    {
+     "act": 0.5,
+     "text": "”. The obvious benefit, such as providing cleaner air and improving⟦ water⟧ supply, of"
+    },
+    {
+     "act": 0.499,
+     "text": " and other extreme weather events.\nThese research projects evaluate alternative⟦ water⟧ delivery systems such"
+    }
+   ]
+  },
+  {
+   "layer": 2,
+   "feat": 9129,
+   "appears_in": [
+    {
+     "prompt": 31,
+     "category": "twohop",
+     "pos": 12,
+     "token_index": 12,
+     "influence": 0.013445243239402771,
+     "activation": 0.39214545488357544,
+     "token": " Japanese",
+     "context": " the country whose capital is Tokyo is the⟦ Japanese⟧"
+    }
+   ],
+   "promotes": [
+    "几十个",
+    "alna",
+    "胺",
+    " eternity",
+    "几条",
+    "anging",
+    "几十",
+    "zens",
+    " monitoring",
+    "edig"
+   ],
+   "suppresses": [
+    "日为",
+    "raf",
+    "将以",
+    "轴的",
+    " sake",
+    " F"
+   ],
+   "density": 0.00029921259842519685,
+   "top_contexts": [
+    {
+     "act": 0.366,
+     "text": " Esperanto (Esperanto)\n- 日本語 (⟦Japanese⟧)\n-"
+    },
+    {
+     "act": 0.356,
+     "text": " F.D.R announces that America is going to war with the⟦ Japanese⟧ and the entire"
+    },
+    {
+     "act": 0.354,
+     "text": " order to find the root cause.\nGEMBA –⟦ Japanese⟧ term that means"
+    },
+    {
+     "act": 0.353,
+     "text": "868 enacted Constitutional principles, not only with regard to⟦ Japanese⟧ Americans, but"
+    },
+    {
+     "act": 0.347,
+     "text": " Factory. Principle of waste elimination through workplace organization. Derived from⟦ Japanese⟧, the five"
+    },
+    {
+     "act": 0.344,
+     "text": "When I think about what it means to be an American of⟦ Japanese⟧ ancestry and also"
+    },
+    {
+     "act": 0.341,
+     "text": " and Zen (good). Usually defined as “continuous improvement.”⟦ Japanese⟧ for ‘change"
+    },
+    {
+     "act": 0.336,
+     "text": " to the same objectives.\nPOKA YOKE — A⟦ Japanese⟧ word for mistake"
+    },
+    {
+     "act": 0.329,
+     "text": "AKU-CHAKU LINE — Meaning load-load in⟦ Japanese⟧, this describes"
+    },
+    {
+     "act": 0.319,
+     "text": " vaccines against the flaviviruses that cause yellow fever and⟦ Japanese⟧ encephal"
+    },
+    {
+     "act": 0.316,
+     "text": " effect changes brought about by Lean Manufacturing.\nKANBAN —⟦Japanese⟧ word for ‘"
+    },
+    {
+     "act": 0.303,
+     "text": " child, I sensed the range of my future possibilities as a⟦ Japanese⟧ American when I"
+    }
+   ]
+  },
+  {
+   "layer": 21,
+   "feat": 8057,
+   "appears_in": [
+    {
+     "prompt": 18,
+     "category": "completion",
+     "pos": 5,
+     "token_index": 5,
+     "influence": 0.013373454101383686,
+     "activation": 0.6394621133804321,
+     "token": ",",
+     "context": "Monday, Tuesday, Wednesday⟦,⟧"
+    }
+   ],
+   "promotes": [
+    "四",
+    "4",
+    " four",
+    "four",
+    "的四",
+    " Four",
+    "四个",
+    " Fourth",
+    "这四个",
+    "这四"
+   ],
+   "suppresses": [
+    "彦",
+    "三门峡",
+    "替尼",
+    "āk",
+    "RoleId",
+    "母子"
+   ],
+   "density": 0.005154855643044619,
+   "top_contexts": [
+    {
+     "act": 0.838,
+     "text": " to Texas is 1,514 miles or ⟦2⟧ 43"
+    },
+    {
+     "act": 0.799,
+     "text": " >>> s4 = \"\" # empty string using double quotes >>>⟦ s⟧4 '' >>>"
+    },
+    {
+     "act": 0.783,
+     "text": "1 2 3 4\nNegative Index -5⟦ -⟧4 -3"
+    },
+    {
+     "act": 0.761,
+     "text": " sense.\nIs 1GB equal to 10⟦2⟧4 MB or"
+    },
+    {
+     "act": 0.761,
+     "text": " menses, excessive menstrual bleeding, vomiting throughout pregnancy)\n⟦(⟧4) one"
+    },
+    {
+     "act": 0.748,
+     "text": "32 \", 5/32\", 5/⟦6⟧4 \", "
+    },
+    {
+     "act": 0.745,
+     "text": " you can count ‘1 and 2 and 3 and⟦ ⟧4 and’."
+    },
+    {
+     "act": 0.738,
+     "text": " the Library of Congress, https://www.loc.gov/item/⟦2⟧400"
+    },
+    {
+     "act": 0.71,
+     "text": ".\nDetermine mathematic tasks\nOur team is available ⟦2⟧4/7"
+    },
+    {
+     "act": 0.709,
+     "text": " un-aided (automatically) without manual intervention.⟦\n⟧4) Overall"
+    },
+    {
+     "act": 0.694,
+     "text": " gigabyte (GB) is made up of 10⟦2⟧4 megabytes"
+    },
+    {
+     "act": 0.694,
+     "text": "4/7 Customer Support\nOur support agents are available ⟦2⟧4 hours a"
+    }
+   ]
+  },
+  {
+   "layer": 14,
+   "feat": 7085,
+   "appears_in": [
+    {
+     "prompt": 31,
+     "category": "twohop",
+     "pos": 12,
+     "token_index": 12,
+     "influence": 0.01333504170179367,
+     "activation": 0.4135315418243408,
+     "token": " Japanese",
+     "context": " the country whose capital is Tokyo is the⟦ Japanese⟧"
+    }
+   ],
+   "promotes": [
+    "ements",
+    "大小为",
+    "izzlies",
+    "eworthy",
+    " Bulldogs",
+    " السن",
+    "大小的",
+    "ically",
+    "勝ち",
+    "EMENT"
+   ],
+   "suppresses": [
+    "者和",
+    "ortion",
+    "者在",
+    "rosa",
+    "ς",
+    "шь"
+   ],
+   "density": 0.00012598425196850394,
+   "top_contexts": [
+    {
+     "act": 0.531,
+     "text": "All will be considered for publication by our expert panel.\n⟦Japan⟧’s oldest novel"
+    },
+    {
+     "act": 0.511,
+     "text": " of a failure of nerve and guiding ideology not capacity.\n⟦Japan⟧ is now begging"
+    },
+    {
+     "act": 0.482,
+     "text": " child, I sensed the range of my future possibilities as a⟦ Japanese⟧ American when I"
+    },
+    {
+     "act": 0.465,
+     "text": "868 enacted Constitutional principles, not only with regard to⟦ Japanese⟧ Americans, but"
+    },
+    {
+     "act": 0.457,
+     "text": "lers juggled clay and paper balls, and in China and⟦ Japan⟧, jugglers"
+    },
+    {
+     "act": 0.455,
+     "text": " for Best Animated Film (since 1989),⟦ Japan⟧ Academy Prize for"
+    },
+    {
+     "act": 0.443,
+     "text": " to the same objectives.\nPOKA YOKE — A⟦ Japanese⟧ word for mistake"
+    },
+    {
+     "act": 0.44,
+     "text": " and Zen (good). Usually defined as “continuous improvement.”⟦ Japanese⟧ for ‘change"
+    },
+    {
+     "act": 0.434,
+     "text": " F.D.R announces that America is going to war with the⟦ Japanese⟧ and the entire"
+    },
+    {
+     "act": 0.422,
+     "text": " vaccines against the flaviviruses that cause yellow fever and⟦ Japanese⟧ encephal"
+    },
+    {
+     "act": 0.419,
+     "text": " Factory. Principle of waste elimination through workplace organization. Derived from⟦ Japanese⟧, the five"
+    },
+    {
+     "act": 0.419,
+     "text": " order to find the root cause.\nGEMBA –⟦ Japanese⟧ term that means"
+    }
+   ]
+  },
+  {
+   "layer": 19,
+   "feat": 5883,
+   "appears_in": [
+    {
+     "prompt": 8,
+     "category": "antonym",
+     "pos": 9,
+     "token_index": 9,
+     "influence": 0.012764529325067997,
+     "activation": 0.6534662246704102,
+     "token": " ->",
+     "context": " -> cold, up -> down, big⟦ ->⟧"
+    }
+   ],
+   "promotes": [
+    "ست",
+    " escl",
+    "池",
+    " béné",
+    "éos",
+    "ИС",
+    " successful",
+    " žel",
+    "无意",
+    "ورش"
+   ],
+   "suppresses": [
+    " low",
+    " high",
+    " large",
+    "large",
+    " big",
+    " long"
+   ],
+   "density": 0.004393700787401575,
+   "top_contexts": [
+    {
+     "act": 0.841,
+     "text": " becoming larger, more profitable, and more powerful. Companies big⟦ and⟧ small needed"
+    },
+    {
+     "act": 0.643,
+     "text": " deserve a good squeeze, because they help us in ways big⟦ and⟧ small.\n"
+    },
+    {
+     "act": 0.642,
+     "text": "’s completely normal. If you’re concerned a child is falling⟦ too⟧ far behind their"
+    },
+    {
+     "act": 0.64,
+     "text": " teeth. Using a hard-bristled toothbrush or brushing⟦ too⟧ hard can er"
+    },
+    {
+     "act": 0.61,
+     "text": " from 0.5 = low to 2.0⟦ =⟧ high].\n"
+    },
+    {
+     "act": 0.584,
+     "text": "ities can be frustrating for some people. Going to the bathroom⟦ too⟧ many times a"
+    },
+    {
+     "act": 0.517,
+     "text": " cracks, pores and burnt-on sand if the pouring temperature is⟦ too⟧ high. The"
+    },
+    {
+     "act": 0.507,
+     "text": " drown. Even the best swimmers, can tire, drift⟦ too⟧ far out,"
+    },
+    {
+     "act": 0.506,
+     "text": " your movement patterns to determine if your pelvic floor is turned on⟦ too⟧ much"
+    },
+    {
+     "act": 0.506,
+     "text": " only for a short period of time. Arch fires can occur⟦ extremely⟧ quickly as well"
+    },
+    {
+     "act": 0.506,
+     "text": " angle. With that said, if the cutting tool angle is⟦ too⟧ small, ch"
+    },
+    {
+     "act": 0.501,
+     "text": " organic debris found among them; adults feed by opening their mouths⟦ very⟧ wide and"
+    }
+   ]
+  },
+  {
+   "layer": 21,
+   "feat": 4631,
+   "appears_in": [
+    {
+     "prompt": 8,
+     "category": "antonym",
+     "pos": 9,
+     "token_index": 9,
+     "influence": 0.012577584944665432,
+     "activation": 0.8470427989959717,
+     "token": " ->",
+     "context": " -> cold, up -> down, big⟦ ->⟧"
+    }
+   ],
+   "promotes": [
+    "нитель",
+    "iqueta",
+    "טיפול",
+    "atamente",
+    "rimi",
+    "书记",
+    "рики",
+    "ogs",
+    "artamento",
+    "sheets"
+   ],
+   "suppresses": [
+    " larger",
+    "大的",
+    " largest",
+    " Larger",
+    "large",
+    "大"
+   ],
+   "density": 0.004761154855643044,
+   "top_contexts": [
+    {
+     "act": 0.975,
+     "text": " aquariums, while hang-on-back filters are a good option⟦ for⟧ smaller aquariums"
+    },
+    {
+     "act": 0.944,
+     "text": ". I’ve used the framework to track many projects, large⟦ and⟧ small.\n"
+    },
+    {
+     "act": 0.873,
+     "text": ", from a large one down to⟦ a⟧ small one."
+    },
+    {
+     "act": 0.827,
+     "text": " matter more quickly. Second, chop up your compostable material⟦ into⟧ small pieces before"
+    },
+    {
+     "act": 0.811,
+     "text": "istors in size, and impractical to make individual chips⟦ much⟧ bigger, chip"
+    },
+    {
+     "act": 0.801,
+     "text": " can do.\nOne is to chop up your organic waste⟦ into⟧ small pieces before"
+    },
+    {
+     "act": 0.767,
+     "text": "RAPID CYCLE CHANGE – This technique breaks a large project⟦ into⟧ small elements and"
+    },
+    {
+     "act": 0.739,
+     "text": "Small crabs will shed four or five times a month,⟦ while⟧ older crabs"
+    },
+    {
+     "act": 0.737,
+     "text": "One way to speed up the process is to chop the ingredients⟦ into⟧ small pieces,"
+    },
+    {
+     "act": 0.728,
+     "text": "Snare drums vary in size. Beginning drummers often start⟦ with⟧ a practice pad"
+    },
+    {
+     "act": 0.726,
+     "text": ". I like big and bold dreams and then I break them⟦ into⟧ smaller actionable actions"
+    },
+    {
+     "act": 0.711,
+     "text": "ards home range can vary greatly in size. It can be⟦ as⟧ small as "
+    }
+   ]
+  },
+  {
+   "layer": 0,
+   "feat": 11713,
+   "appears_in": [
+    {
+     "prompt": 36,
+     "category": "antonym",
+     "pos": 1,
+     "token_index": 1,
+     "influence": 0.012529821135103703,
+     "activation": 0.3186022639274597,
+     "token": " ->",
+     "context": "hot⟦ ->⟧ cold,"
+    }
+   ],
+   "promotes": [
+    "但至少",
+    "土地抵押",
+    "应有",
+    " Ecke",
+    "有你",
+    " Listed",
+    "isers",
+    " cias",
+    " Above",
+    " CLB"
+   ],
+   "suppresses": [
+    "dess",
+    " →",
+    " ->",
+    "enti",
+    "ens",
+    "似的"
+   ],
+   "density": 0.0009422572178477691,
+   "top_contexts": [
+    {
+     "act": 0.379,
+     "text": " Joists, How To – Changing A Dead Computer Power Supply⟦ →⟧, • How"
+    },
+    {
+     "act": 0.377,
+     "text": " that they would go on strike) late last night.4⟦ →⟧ until further notice"
+    },
+    {
+     "act": 0.373,
+     "text": " miss the entrance – the sign is hidden behind a tree.⟦ →⟧ See Verb table"
+    },
+    {
+     "act": 0.371,
+     "text": " written or printed statement that gives information or a warning to people⟦ →⟧ sign The notice"
+    },
+    {
+     "act": 0.369,
+     "text": ".2 → be noticed/get (somebody) noticed3⟦ →⟧ somebody can’t"
+    },
+    {
+     "act": 0.185,
+     "text": " physical and social character of a community.\nFrancesca Russ⟦ello⟧ Ammon is"
+    },
+    {
+     "act": 0.18,
+     "text": "Lecture by Francesca Russ⟦ello⟧ Ammon,"
+    },
+    {
+     "act": 0.179,
+     "text": " Run parks, Park Lane and Park Circle, Lake Monteb⟦ello⟧ and Memorial Stadium"
+    },
+    {
+     "act": 0.143,
+     "text": "uc⟦eli⟧),\n-"
+    },
+    {
+     "act": 0.131,
+     "text": " button where you need to click.\nDownload our PDF files⟦ �⟧�\n("
+    },
+    {
+     "act": 0.129,
+     "text": "post⟦ela⟧. In "
+    },
+    {
+     "act": 0.104,
+     "text": "uggling greats have used the props, including Enrico Rast⟦elli⟧.\nThough"
+    }
+   ]
+  },
+  {
+   "layer": 22,
+   "feat": 15819,
+   "appears_in": [
+    {
+     "prompt": 29,
+     "category": "twohop",
+     "pos": 25,
+     "token_index": 25,
+     "influence": 0.012421157211065292,
+     "activation": 0.6541458368301392,
+     "token": " of",
+     "context": " The Eiffel Tower is in the country⟦ of⟧"
+    }
+   ],
+   "promotes": [
+    " \\(",
+    "ся",
+    "qq",
+    "alph",
+    "care",
+    "ful",
+    "顶",
+    "al",
+    "ate",
+    "lh"
+   ],
+   "suppresses": [
+    "Australia",
+    " India",
+    " Italy",
+    " Australia",
+    "India",
+    " Canada"
+   ],
+   "density": 0.015433070866141733,
+   "top_contexts": [
+    {
+     "act": 0.935,
+     "text": " 17th century, the political situation in Europe and⟦ in⟧ particular in the"
+    },
+    {
+     "act": 0.921,
+     "text": " and Germany\nWhy: Hitler believed that the alliance between America⟦,⟧ Britain and France"
+    },
+    {
+     "act": 0.914,
+     "text": ", the BBC is the oldest national broadcaster and largest media company⟦ in⟧ the world."
+    },
+    {
+     "act": 0.909,
+     "text": " the first time.\nBy the turn of the Industrial Revolution⟦ in⟧ the late "
+    },
+    {
+     "act": 0.851,
+     "text": "00,000 to Moldova, and scattered thousands⟦ throughout⟧ the other border"
+    },
+    {
+     "act": 0.844,
+     "text": ", Leicester is still home to one of the largest textile companies⟦ in⟧ England, although"
+    },
+    {
+     "act": 0.844,
+     "text": " in the exploration of new worlds, much of the hemp cultivated⟦ in⟧ Western Europe was"
+    },
+    {
+     "act": 0.843,
+     "text": "5th century, unimaginable in the society of that time⟦ in⟧ other nations."
+    },
+    {
+     "act": 0.842,
+     "text": "000 years ago, which marks the onset of agriculture⟦ in⟧ human history."
+    },
+    {
+     "act": 0.84,
+     "text": " Horseback Riding\nResearchers at Duchy College, in Cornwall⟦,⟧ England, studied"
+    },
+    {
+     "act": 0.839,
+     "text": ", Greece, Cyprus and Russia); and floods and storms (⟦in⟧ China, Bangladesh"
+    },
+    {
+     "act": 0.839,
+     "text": "Why is this significant: A larger scale battle in the country⟦ of⟧ Africa, and"
+    }
+   ]
+  },
+  {
+   "layer": 3,
+   "feat": 2874,
+   "appears_in": [
+    {
+     "prompt": 8,
+     "category": "antonym",
+     "pos": 8,
+     "token_index": 8,
+     "influence": 0.012118487618863583,
+     "activation": 0.2930503487586975,
+     "token": " big",
+     "context": "hot -> cold, up -> down,⟦ big⟧ ->"
+    }
+   ],
+   "promotes": [
+    "-size",
+    " size",
+    "大的",
+    "规模的",
+    "规模",
+    "-scale",
+    " sizes",
+    "-sized",
+    "大小",
+    "小的"
+   ],
+   "suppresses": [
+    " Jef",
+    "iche",
+    "рази",
+    " Languages",
+    " kef",
+    "ich"
+   ],
+   "density": 0.008044619422572178,
+   "top_contexts": [
+    {
+     "act": 0.414,
+     "text": " This entails circling the site in a clockwise direction. Sm⟦aller⟧ sites, such"
+    },
+    {
+     "act": 0.409,
+     "text": " God, and the song of the Lamb, saying: \"⟦Great⟧ and marvelous are"
+    },
+    {
+     "act": 0.407,
+     "text": " before the throne: “I looked, and behold, a⟦ great⟧ multitude which no"
+    },
+    {
+     "act": 0.391,
+     "text": " would also affect us as without any doubt.\nEnorm⟦ous⟧ amount of plastic"
+    },
+    {
+     "act": 0.389,
+     "text": "ylorhamphus falcularius)\nGr⟦ande⟧ has been coming"
+    },
+    {
+     "act": 0.377,
+     "text": " and the further north you go the larger they get. Sm⟦aller⟧ cats weigh between"
+    },
+    {
+     "act": 0.374,
+     "text": "ours having showered on him before, there now fell out⟦ great⟧ occasion to action"
+    },
+    {
+     "act": 0.355,
+     "text": " deep, and its mouth is small while its inner space is⟦ big⟧. The faucet"
+    },
+    {
+     "act": 0.349,
+     "text": " Washington at 16.8 percent while Baltimore actually sh⟦rank⟧ by 3"
+    },
+    {
+     "act": 0.341,
+     "text": " the compost heap or compost tumbler.\nSm⟦aller⟧ pieces will decom"
+    },
+    {
+     "act": 0.334,
+     "text": " to manufacturing processes. Parts may be “grouped” by⟦ size⟧, weight,"
+    },
+    {
+     "act": 0.328,
+     "text": " neighborhood deserve a good squeeze, because they help us in ways⟦ big⟧ and small."
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "feat": 6042,
+   "appears_in": [
+    {
+     "prompt": 30,
+     "category": "twohop",
+     "pos": 13,
+     "token_index": 13,
+     "influence": 0.011896909214556217,
+     "activation": 2.367774486541748,
+     "token": " is",
+     "context": " the country where the Colosseum stands⟦ is⟧"
+    },
+    {
+     "prompt": 32,
+     "category": "twohop",
+     "pos": 12,
+     "token_index": 12,
+     "influence": 0.009084372781217098,
+     "activation": 2.0863566398620605,
+     "token": " is",
+     "context": " language of the country whose capital is Madrid⟦ is⟧"
+    }
+   ],
+   "promotes": [
+    "克拉玛",
+    "吉安",
+    " Gujar",
+    " Salvatore",
+    " Джон",
+    " Gianni",
+    " Cabr",
+    " Tunis",
+    " Campbell",
+    "谭"
+   ],
+   "suppresses": [
+    " Encryption",
+    " Optimization",
+    " Monitoring",
+    " Ordering",
+    " Notifications",
+    " Printing"
+   ],
+   "density": 0.34640682414698165,
+   "top_contexts": [
+    {
+     "act": 5.48,
+     "text": "rit from Ateneo de Manila University, Philippines and Dr⟦.⟧ Mary Newport dari"
+    },
+    {
+     "act": 5.295,
+     "text": " the best ways to combat [Zika virus],\" said Dr⟦.⟧ Amesh Ad"
+    },
+    {
+     "act": 5.219,
+     "text": " study published in 2014, conducted by Dr⟦.⟧ Lynne Sn"
+    },
+    {
+     "act": 5.19,
+     "text": ", now we kind of have a bottleneck effect,\" says chemical⟦ biologist⟧ Kang-Kuen"
+    },
+    {
+     "act": 5.157,
+     "text": ", the infighting has continued by other means. As diplomacy⟦ scholar⟧ R. Joseph"
+    },
+    {
+     "act": 4.984,
+     "text": ", we are the only lab that can do this,\" says⟦ physicist⟧ Ming-Guang"
+    },
+    {
+     "act": 4.939,
+     "text": " the Judean dynasty,” said Ortal Chalaf and Dr⟦.⟧ Joe Uziel"
+    },
+    {
+     "act": 4.86,
+     "text": "’ programs that are being considered for release. Led by Dr⟦.⟧ Tim Brenneman"
+    },
+    {
+     "act": 4.851,
+     "text": " on the beach.\nThe international team, led by Prof⟦.⟧ Simon Driver of"
+    },
+    {
+     "act": 4.806,
+     "text": " returned home from a few months of working on a power plant⟦ near⟧ Gurgaon"
+    },
+    {
+     "act": 4.799,
+     "text": "ass Biology Workshop agreed to a Seagrass Charter drafted by⟦ Professor⟧ Mike Fortes"
+    },
+    {
+     "act": 4.747,
+     "text": " with collaborators like Dr. Peggy Ozias-Akins and Dr⟦.⟧ Josh Clev"
+    }
+   ]
+  },
+  {
+   "layer": 18,
+   "feat": 8470,
+   "appears_in": [
+    {
+     "prompt": 32,
+     "category": "twohop",
+     "pos": 12,
+     "token_index": 12,
+     "influence": 0.011739464476704597,
+     "activation": 0.747560977935791,
+     "token": " is",
+     "context": " language of the country whose capital is Madrid⟦ is⟧"
+    }
+   ],
+   "promotes": [
+    " English",
+    "English",
+    "英语",
+    " Mandarin",
+    "中文",
+    "英語",
+    " Spanish",
+    "汉语",
+    " english",
+    " Portuguese"
+   ],
+   "suppresses": [
+    "istra",
+    "rän",
+    "三生",
+    "amins",
+    "isters",
+    "isë"
+   ],
+   "density": 0.0076771653543307086,
+   "top_contexts": [
+    {
+     "act": 0.773,
+     "text": " and access.\nThe exhibition, available online in both Greek⟦ and⟧ English, offers"
+    },
+    {
+     "act": 0.688,
+     "text": " posts and stories, and videos of him speaking in both English⟦ and⟧ Ukrainian for his"
+    },
+    {
+     "act": 0.674,
+     "text": "namese)\n- Čeština (Czech)\n⟦-⟧ Polski (Pol"
+    },
+    {
+     "act": 0.652,
+     "text": ")\n- Gaeilge (Irish)\n⟦-⟧ Українська"
+    },
+    {
+     "act": 0.641,
+     "text": "\n- 简体中文 (Chinese - Simplified)\n-⟦ ⟧繁體中文 ("
+    },
+    {
+     "act": 0.607,
+     "text": " language in terms of writing a paper. One can use English⟦ or⟧ other language depending"
+    },
+    {
+     "act": 0.583,
+     "text": "Armenian)\n- Norsk (Norwegian)\n⟦-⟧ English (English"
+    },
+    {
+     "act": 0.568,
+     "text": " different protected classifications.\nPhrase Origin Middle English: from Out⟦dated⟧ French claime"
+    },
+    {
+     "act": 0.55,
+     "text": ". From the Popul Vuh (Popol Wuj⟦ in⟧ modern spelling),"
+    },
+    {
+     "act": 0.537,
+     "text": ". To be elected as a judge (“sudiá”⟦ in⟧ Russian) of"
+    },
+    {
+     "act": 0.522,
+     "text": " applications.\nPhrase Origin late Center English: the verb from⟦ Old⟧ French practiser"
+    },
+    {
+     "act": 0.508,
+     "text": " German or English, and those who did understand something⟦ in⟧ another language,"
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "feat": 11847,
+   "appears_in": [
+    {
+     "prompt": 29,
+     "category": "twohop",
+     "pos": 25,
+     "token_index": 25,
+     "influence": 0.01145229022949934,
+     "activation": 0.943378210067749,
+     "token": " of",
+     "context": " The Eiffel Tower is in the country⟦ of⟧"
+    }
+   ],
+   "promotes": [
+    "...\",",
+    "...\"",
+    " ...\"",
+    "!\")",
+    " Obamacare",
+    "...)",
+    "]').",
+    " Americans",
+    " (...)",
+    "!\");"
+   ],
+   "suppresses": [
+    "(Fl",
+    "Spi",
+    "Sz",
+    "Blo",
+    "еса",
+    "OSC"
+   ],
+   "density": 0.454992125984252,
+   "top_contexts": [
+    {
+     "act": 2.284,
+     "text": " 5 # repeat \"www \" 5 times\n'⟦www⟧ www www www"
+    },
+    {
+     "act": 2.217,
+     "text": " (say, talk)||quote|\n|madhya||⟦middle⟧, mediocre,"
+    },
+    {
+     "act": 2.062,
+     "text": " Canadian ice hockey team offered a movie the first time inside the⟦ united⟧ states . states"
+    },
+    {
+     "act": 2.049,
+     "text": "“A lot of our friends and family, their friends and family⟦,⟧ because they have"
+    },
+    {
+     "act": 2.03,
+     "text": " notice.• The details of the trip are on that notice over⟦ there⟧.• Now that"
+    },
+    {
+     "act": 2.013,
+     "text": "to wish)||wish|\n|jan (produce offspring,⟦ born⟧)||generate"
+    },
+    {
+     "act": 1.991,
+     "text": " soldiers resided in Canada introduced the sport inside the u .⟦ s⟧ . states ."
+    },
+    {
+     "act": 1.99,
+     "text": " these were hard-working, hard⟦-working⟧ people, with"
+    },
+    {
+     "act": 1.982,
+     "text": ", for example at festivals.\n„Kids are id***⟦s⟧“\nFre"
+    },
+    {
+     "act": 1.961,
+     "text": " actual strategy to keep away from these tragedies. sh*t like⟦ this⟧ can’t be"
+    },
+    {
+     "act": 1.92,
+     "text": "’s in affluent countries like the U⟦.S⟧. and Saudi"
+    },
+    {
+     "act": 1.908,
+     "text": "\" >>> >>> quote[len(quote)-1] 'd⟦'⟧ >>> ```You"
+    }
+   ]
+  },
+  {
+   "layer": 2,
+   "feat": 5076,
+   "appears_in": [
+    {
+     "prompt": 31,
+     "category": "twohop",
+     "pos": 12,
+     "token_index": 12,
+     "influence": 0.011335416696965694,
+     "activation": 0.46675199270248413,
+     "token": " Japanese",
+     "context": " the country whose capital is Tokyo is the⟦ Japanese⟧"
+    }
+   ],
+   "promotes": [
+    "uant",
+    "律师事务所律师",
+    "uly",
+    " appropriately",
+    "aurus",
+    "ulously",
+    "丰满",
+    "oureux",
+    "apper",
+    " vault"
+   ],
+   "suppresses": [
+    "|x",
+    "|i",
+    "כות",
+    "őbb",
+    "民心",
+    " {..."
+   ],
+   "density": 0.00030971128608923884,
+   "top_contexts": [
+    {
+     "act": 0.484,
+     "text": " F.D.R announces that America is going to war with the⟦ Japanese⟧ and the entire"
+    },
+    {
+     "act": 0.481,
+     "text": " order to find the root cause.\nGEMBA –⟦ Japanese⟧ term that means"
+    },
+    {
+     "act": 0.471,
+     "text": " vaccines against the flaviviruses that cause yellow fever and⟦ Japanese⟧ encephal"
+    },
+    {
+     "act": 0.462,
+     "text": "When I think about what it means to be an American of⟦ Japanese⟧ ancestry and also"
+    },
+    {
+     "act": 0.46,
+     "text": " Factory. Principle of waste elimination through workplace organization. Derived from⟦ Japanese⟧, the five"
+    },
+    {
+     "act": 0.46,
+     "text": " to the same objectives.\nPOKA YOKE — A⟦ Japanese⟧ word for mistake"
+    },
+    {
+     "act": 0.457,
+     "text": "868 enacted Constitutional principles, not only with regard to⟦ Japanese⟧ Americans, but"
+    },
+    {
+     "act": 0.456,
+     "text": " child, I sensed the range of my future possibilities as a⟦ Japanese⟧ American when I"
+    },
+    {
+     "act": 0.446,
+     "text": " PECASUS; and the Australia, Canada, France and⟦ Japan⟧ Consortium) and"
+    },
+    {
+     "act": 0.445,
+     "text": "AKU-CHAKU LINE — Meaning load-load in⟦ Japanese⟧, this describes"
+    },
+    {
+     "act": 0.439,
+     "text": " pull system.\nKAIZEN — A combination of two⟦ Japanese⟧ words Kai ("
+    },
+    {
+     "act": 0.432,
+     "text": "lers juggled clay and paper balls, and in China and⟦ Japan⟧, jugglers"
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "feat": 13875,
+   "appears_in": [
+    {
+     "prompt": 18,
+     "category": "completion",
+     "pos": 5,
+     "token_index": 5,
+     "influence": 0.011148236691951752,
+     "activation": 0.7363431453704834,
+     "token": ",",
+     "context": "Monday, Tuesday, Wednesday⟦,⟧"
+    }
+   ],
+   "promotes": [
+    "Thursday",
+    "周六",
+    " Rabu",
+    "Wednesday",
+    "周四",
+    " sunday",
+    " Jumat",
+    " vendredi",
+    "Sunday",
+    " Wednesday"
+   ],
+   "suppresses": [
+    " Impf",
+    "ifter",
+    "ipl",
+    " Tipp",
+    " Peg",
+    "нем"
+   ],
+   "density": 0.00029921259842519685,
+   "top_contexts": [
+    {
+     "act": 0.841,
+     "text": "Wednesday, April 11, 2018⟦\n⟧We"
+    },
+    {
+     "act": 0.677,
+     "text": " may object to this point, saying that what we do Monday⟦ through⟧ Friday has very"
+    },
+    {
+     "act": 0.509,
+     "text": " dying via crucifixion on a Friday.\nOn Saturday⟦ or⟧ Sunday (depending"
+    },
+    {
+     "act": 0.343,
+     "text": "Rare disease day falls on the⟦ last⟧ day of February"
+    },
+    {
+     "act": 0.331,
+     "text": " who played their part in the conflict. At 3pm⟦ on⟧ Friday, wherever"
+    },
+    {
+     "act": 0.329,
+     "text": "Wednesday, April 18, 2018⟦\n⟧We were out"
+    },
+    {
+     "act": 0.325,
+     "text": " the board.• I'll put up a notice about the meeting⟦ on⟧ the bulletin board"
+    },
+    {
+     "act": 0.313,
+     "text": " open and blasting pollen, announcing the official change of season.⟦\n⟧I certainly enjoyed"
+    },
+    {
+     "act": 0.274,
+     "text": " there will be a two-minute silence at 11am⟦ on⟧ Friday 8"
+    },
+    {
+     "act": 0.255,
+     "text": " origins of mathematical symbols, and … Continue reading\nDelivery date⟦:⟧ Friday, March"
+    },
+    {
+     "act": 0.231,
+     "text": " other wise the weather is moderate.\nSubmitted by MaryC⟦ on⟧ December 2"
+    },
+    {
+     "act": 0.199,
+     "text": "Monday, April 23, 2018⟦\n⟧The charge of"
+    }
+   ]
+  },
+  {
+   "layer": 2,
+   "feat": 5493,
+   "appears_in": [
+    {
+     "prompt": 12,
+     "category": "multilingual",
+     "pos": 2,
+     "token_index": 2,
+     "influence": 0.011110964231193066,
+     "activation": 0.31291380524635315,
+     "token": " water",
+     "context": "English:⟦ water⟧. French"
+    }
+   ],
+   "promotes": [
+    "公道",
+    "zel",
+    "мене",
+    "仅需",
+    "-headed",
+    "俗称",
+    "氏の",
+    ">&",
+    "是水",
+    "只有"
+   ],
+   "suppresses": [
+    "...)",
+    " anything",
+    "戳",
+    "[])",
+    "rome",
+    "figures"
+   ],
+   "density": 0.002099737532808399,
+   "top_contexts": [
+    {
+     "act": 0.529,
+     "text": " is the chemical reaction of baking powder?\nWhen combined with⟦ water⟧, the sodium"
+    },
+    {
+     "act": 0.517,
+     "text": " sweep away the sugars. After eating, rinse your mouth with⟦ water⟧ to ensure no"
+    },
+    {
+     "act": 0.502,
+     "text": " endothermic reaction.\nWhy does baking powder react with⟦ water⟧ and baking soda"
+    },
+    {
+     "act": 0.502,
+     "text": "\nThe baking powder reacts with⟦ water⟧ to produce bubbles"
+    },
+    {
+     "act": 0.49,
+     "text": " Bock. `When you put them together you get mostly⟦ water⟧ and sodium acet"
+    },
+    {
+     "act": 0.484,
+     "text": " vinegar to produce carbon dioxide gas, sodium acetate, and⟦ water⟧. …"
+    },
+    {
+     "act": 0.469,
+     "text": " such as apples, bananas, oranges, pears, and⟦ water⟧melon; leg"
+    },
+    {
+     "act": 0.469,
+     "text": " and reverse constipation. Make it a daily habit to drink⟦ water⟧ first thing in"
+    },
+    {
+     "act": 0.461,
+     "text": " in the right time frame.\nIs mixing baking powder and⟦ water⟧ a chemical change"
+    },
+    {
+     "act": 0.457,
+     "text": " It is also very essential to consume salts and a lot of⟦ water⟧ while undergoing the"
+    },
+    {
+     "act": 0.45,
+     "text": " been inactive for a long time.\n- Keep hydrated.⟦ Water⟧ is the best"
+    },
+    {
+     "act": 0.437,
+     "text": " if your compost pile is getting too dry, you can add⟦ water⟧ to it to"
+    }
+   ]
+  },
+  {
+   "layer": 14,
+   "feat": 5343,
+   "appears_in": [
+    {
+     "prompt": 12,
+     "category": "multilingual",
+     "pos": 2,
+     "token_index": 2,
+     "influence": 0.011103115975856781,
+     "activation": 0.6203412413597107,
+     "token": " water",
+     "context": "English:⟦ water⟧. French"
+    }
+   ],
+   "promotes": [
+    "melon",
+    "izations",
+    "た",
+    "falls",
+    "isateur",
+    "houses",
+    "head",
+    "istiques",
+    " menace",
+    "istique"
+   ],
+   "suppresses": [
+    "uable",
+    "راحة",
+    "оров",
+    "中就",
+    "utte",
+    "天佑"
+   ],
+   "density": 0.001963254593175853,
+   "top_contexts": [
+    {
+     "act": 0.611,
+     "text": " was when a woman from the nearby hamlet Andréou used⟦ water⟧ from the well"
+    },
+    {
+     "act": 0.609,
+     "text": " I’ve always been socially distanced from my employers.\n⟦Water⟧Aid’s"
+    },
+    {
+     "act": 0.607,
+     "text": " the most recent⟦ water⟧ testing has shown"
+    },
+    {
+     "act": 0.605,
+     "text": " Birds chirping, drivers being kind.⟦ Water⟧falls sounding through"
+    },
+    {
+     "act": 0.603,
+     "text": " a squawk box akin to the ones found in today’s⟦ water⟧fowl."
+    },
+    {
+     "act": 0.601,
+     "text": " ready element and fix the wire the connector at the of.,⟦ water⟧ heater that heats"
+    },
+    {
+     "act": 0.598,
+     "text": " time.\nLouis wanted a cart to transport his father’s⟦ water⟧ between Marou"
+    },
+    {
+     "act": 0.597,
+     "text": ". How to replace a⟦ water⟧ heater heating element"
+    },
+    {
+     "act": 0.595,
+     "text": " or biscuit wrappers (with crumbs inside), old newspapers,⟦ water⟧ bottles and so"
+    },
+    {
+     "act": 0.594,
+     "text": " tip and replaced the burned wire connector. Like most parts,⟦ water⟧ heater elements have"
+    },
+    {
+     "act": 0.594,
+     "text": "- Baltimore School for the Arts TWIGS classes.\n⟦Water⟧ Taxi from F"
+    },
+    {
+     "act": 0.593,
+     "text": " the other hand, have a burner at the base of the⟦ water⟧ heater. I"
+    }
+   ]
+  },
+  {
+   "layer": 22,
+   "feat": 620,
+   "appears_in": [
+    {
+     "prompt": 18,
+     "category": "completion",
+     "pos": 5,
+     "token_index": 5,
+     "influence": 0.010955103673040867,
+     "activation": 0.5955079793930054,
+     "token": ",",
+     "context": "Monday, Tuesday, Wednesday⟦,⟧"
+    }
+   ],
+   "promotes": [
+    " Friday",
+    " Week",
+    " WEEK",
+    " Monday",
+    "Monday",
+    " Thursday",
+    "Thursday",
+    "Week",
+    "Friday",
+    " weekday"
+   ],
+   "suppresses": [
+    "装",
+    "裝",
+    "ovation",
+    "pipes",
+    "装的",
+    "ritt"
+   ],
+   "density": 0.0006561679790026247,
+   "top_contexts": [
+    {
+     "act": 0.76,
+     "text": " may object to this point, saying that what we do Monday⟦ through⟧ Friday has very"
+    },
+    {
+     "act": 0.636,
+     "text": "Wednesday, April 11, 2018⟦\n⟧We"
+    },
+    {
+     "act": 0.546,
+     "text": " dying via crucifixion on a Friday.\nOn Saturday⟦ or⟧ Sunday (depending"
+    },
+    {
+     "act": 0.502,
+     "text": "Rare disease day falls on the⟦ last⟧ day of February"
+    },
+    {
+     "act": 0.461,
+     "text": " who played their part in the conflict. At 3pm⟦ on⟧ Friday, wherever"
+    },
+    {
+     "act": 0.387,
+     "text": " there will be a two-minute silence at 11am⟦ on⟧ Friday 8"
+    },
+    {
+     "act": 0.293,
+     "text": " itself, the observances properly start on the Friday before Easter⟦ (⟧Good Friday)."
+    },
+    {
+     "act": 0.289,
+     "text": " the board.• I'll put up a notice about the meeting⟦ on⟧ the bulletin board"
+    },
+    {
+     "act": 0.288,
+     "text": "\nNote 1 - Feast day of Saint Fris is⟦ on⟧ the 1"
+    },
+    {
+     "act": 0.246,
+     "text": " check them for signs of past life. About midmorning⟦ on⟧ one achingly"
+    },
+    {
+     "act": 0.244,
+     "text": " origins of mathematical symbols, and … Continue reading\nDelivery date⟦:⟧ Friday, March"
+    },
+    {
+     "act": 0.244,
+     "text": " agents are available 24 hours a day 7 days⟦ a⟧ week and committed"
+    }
+   ]
+  },
+  {
+   "layer": 2,
+   "feat": 9902,
+   "appears_in": [
+    {
+     "prompt": 31,
+     "category": "twohop",
+     "pos": 1,
+     "token_index": 1,
+     "influence": 0.010911627672612667,
+     "activation": 0.6821104288101196,
+     "token": " currency",
+     "context": "The⟦ currency⟧ used in"
+    }
+   ],
+   "promotes": [
+    "up",
+    " Secondary",
+    " secondaire",
+    " formul",
+    "ician",
+    " acquired",
+    " diverses",
+    "-up",
+    " acquire",
+    " Ober"
+   ],
+   "suppresses": [
+    "enga",
+    " sza",
+    "PROP",
+    "alise",
+    "逼人",
+    " реги"
+   ],
+   "density": 0.0006824146981627297,
+   "top_contexts": [
+    {
+     "act": 0.647,
+     "text": " has risen worldwide, driven by conflict, rising food prices,⟦ currency⟧ depreciation and environmental"
+    },
+    {
+     "act": 0.276,
+     "text": " has helpsed Indonesia implement a system that calculates the physical and⟦ monetary⟧ values of natural"
+    },
+    {
+     "act": 0.213,
+     "text": " picture than meets the eye.\nIf a particular economist views⟦ money⟧ solely in terms"
+    },
+    {
+     "act": 0.21,
+     "text": " today’s economic climate, our children should be taught how using⟦ money⟧ without discernment"
+    },
+    {
+     "act": 0.202,
+     "text": " approximately 0.0081 of the United States⟦ dollar⟧. The United"
+    },
+    {
+     "act": 0.184,
+     "text": " customers” or “valued suppliers.”\nINVENTORY –⟦ Money⟧ and materials invested"
+    },
+    {
+     "act": 0.183,
+     "text": " same designs on the obverse and reverse, the Canadian silver⟦ dollar⟧ receives a little"
+    },
+    {
+     "act": 0.178,
+     "text": " to something)I began to take notice when the subject of⟦ money⟧ came up.take"
+    },
+    {
+     "act": 0.173,
+     "text": " this case, the set contains coins ranging from a Canadian silver⟦ dollar⟧, containing one"
+    },
+    {
+     "act": 0.168,
+     "text": " to shine against the frosted background.\nFind Canadian Silver⟦ Dollar⟧ Sets and Other"
+    },
+    {
+     "act": 0.158,
+     "text": " and fro.\nWhat Is Significant About the Designs of the⟦ Coin⟧?\nThe"
+    },
+    {
+     "act": 0.155,
+     "text": "30% more purchasing power than at the beginning. In⟦flation⟧ was minimal,"
+    }
+   ]
+  },
+  {
+   "layer": 19,
+   "feat": 3470,
+   "appears_in": [
+    {
+     "prompt": 18,
+     "category": "completion",
+     "pos": 5,
+     "token_index": 5,
+     "influence": 0.010751854628324509,
+     "activation": 0.3287067115306854,
+     "token": ",",
+     "context": "Monday, Tuesday, Wednesday⟦,⟧"
+    }
+   ],
+   "promotes": [
+    "等你",
+    "ocos",
+    "aderos",
+    " reprint",
+    "尽く",
+    "ellis",
+    "alerie",
+    "usada",
+    "大义",
+    "SCORE"
+   ],
+   "suppresses": [
+    " day",
+    " morning",
+    " Day",
+    " days",
+    "day",
+    " afternoon"
+   ],
+   "density": 0.004921259842519685,
+   "top_contexts": [
+    {
+     "act": 0.901,
+     "text": " between the two German States and shut it down completely on the⟦ following⟧ morning i.e"
+    },
+    {
+     "act": 0.896,
+     "text": " dad booked a flight for one o’clock Thursday, the⟦ next⟧ day. He"
+    },
+    {
+     "act": 0.871,
+     "text": " Animation is not just for kids to enjoy after school or on⟦ Saturday⟧ … Share #"
+    },
+    {
+     "act": 0.871,
+     "text": " to release is burned away during the night. First thing the⟦ next⟧ morning, light"
+    },
+    {
+     "act": 0.856,
+     "text": " dad booked a flight for one o’clock Thursday, the⟦ next⟧ day. He"
+    },
+    {
+     "act": 0.84,
+     "text": " for the next two days. It wasn’t until the⟦ third⟧ day Jesus told"
+    },
+    {
+     "act": 0.798,
+     "text": "This informative post will be posted on⟦ Saturday⟧ along with my"
+    },
+    {
+     "act": 0.791,
+     "text": " the planned points of concentration – already in the morning of the⟦ next⟧ day they were"
+    },
+    {
+     "act": 0.761,
+     "text": "- Are you more likely to exercise in the morning, afternoon⟦ or⟧ night?\n"
+    },
+    {
+     "act": 0.756,
+     "text": " who range from retirees to young families.\n- On a⟦ typical⟧ day in Baltimore"
+    },
+    {
+     "act": 0.752,
+     "text": "Some may object to this point, saying that what we do⟦ Monday⟧ through Friday has"
+    },
+    {
+     "act": 0.744,
+     "text": " fan, in a cool room, or after the peak heat⟦ of⟧ the day."
+    }
+   ]
+  },
+  {
+   "layer": 14,
+   "feat": 13153,
+   "appears_in": [
+    {
+     "prompt": 36,
+     "category": "antonym",
+     "pos": 8,
+     "token_index": 8,
+     "influence": 0.010397868230938911,
+     "activation": 0.5191165208816528,
+     "token": " happy",
+     "context": "hot -> cold, big -> small,⟦ happy⟧ ->"
+    }
+   ],
+   "promotes": [
+    "agner",
+    " wrong",
+    "ify",
+    "FULL",
+    "ariah",
+    "开朗",
+    "right",
+    "stellt",
+    "land",
+    " powered"
+   ],
+   "suppresses": [
+    "kit",
+    "maid",
+    "رو",
+    "ум",
+    "ои",
+    "入了"
+   ],
+   "density": 0.00034908136482939635,
+   "top_contexts": [
+    {
+     "act": 0.594,
+     "text": " …\n- Table drop etiquette. …\n- Find a⟦ happy⟧ medium. …"
+    },
+    {
+     "act": 0.575,
+     "text": " They suggest that how people assess themselves is most important to successful⟦ happy⟧ lives. Another"
+    },
+    {
+     "act": 0.573,
+     "text": " because of peer pressure, he/she cannot expect to live a⟦ happy⟧ life. Due"
+    },
+    {
+     "act": 0.572,
+     "text": "per self esteem – so anyone should be able to live a⟦ happy⟧ life. They"
+    },
+    {
+     "act": 0.571,
+     "text": " were self-actualized. The people most likely to achieve⟦ happy⟧ lives and this"
+    },
+    {
+     "act": 0.55,
+     "text": " work wait to hold the door; homeless men wish me a⟦ happy⟧ Valentine’s Day"
+    },
+    {
+     "act": 0.549,
+     "text": " feeling good.\n• Self-loving people allow themselves to be⟦ happy⟧ and to share"
+    },
+    {
+     "act": 0.542,
+     "text": ", and when they get it, they show you they are⟦ happy⟧. When you"
+    },
+    {
+     "act": 0.536,
+     "text": "\nGeorge and his wife are not the only ones who are⟦ happy⟧ Rusty survived"
+    },
+    {
+     "act": 0.526,
+     "text": " singing. Those are tell-tale signs that your bird is⟦ happy⟧ or ag"
+    },
+    {
+     "act": 0.513,
+     "text": " simply⟦ happy⟧ to fight at"
+    },
+    {
+     "act": 0.51,
+     "text": " remain hydrated, and therefore the rich flavors will assist you feel⟦ happy⟧. This is"
+    }
+   ]
+  },
+  {
+   "layer": 20,
+   "feat": 13189,
+   "appears_in": [
+    {
+     "prompt": 36,
+     "category": "antonym",
+     "pos": 9,
+     "token_index": 9,
+     "influence": 0.010337037034332752,
+     "activation": 0.4851483404636383,
+     "token": " ->",
+     "context": " -> cold, big -> small, happy⟦ ->⟧"
+    }
+   ],
+   "promotes": [
+    " stress",
+    "焦虑",
+    " anxiety",
+    "stress",
+    " sadness",
+    " Anxiety",
+    " Stress",
+    "忧伤",
+    "忧",
+    "开心"
+   ],
+   "suppresses": [
+    " plaats",
+    " alternate",
+    "orsk",
+    "alf",
+    " практику",
+    "ーツ"
+   ],
+   "density": 0.022199475065616796,
+   "top_contexts": [
+    {
+     "act": 0.597,
+     "text": " 5 strong emotions - anger, sadness, worry, fear⟦ and⟧ jealousy. Players"
+    },
+    {
+     "act": 0.559,
+     "text": " excitement? How about a negative emotional response, such as fear⟦,⟧ anxiety, or"
+    },
+    {
+     "act": 0.535,
+     "text": " medication prescriptions to take the medication when life situations cause them anxiety⟦ or⟧ stress.\n"
+    },
+    {
+     "act": 0.519,
+     "text": " it makes people get poor in the meantime. Some people might⟦ feel⟧ left out from"
+    },
+    {
+     "act": 0.481,
+     "text": ".\nThey included examples of how excessive stress, nervousness⟦,⟧ and despair manifested"
+    },
+    {
+     "act": 0.476,
+     "text": "ulents can bring beauty to your home in place of frustration⟦ and⟧ disappointments."
+    },
+    {
+     "act": 0.473,
+     "text": " feel pain. They feel pain just as we do and they⟦ feel⟧ vulnerable just like"
+    },
+    {
+     "act": 0.472,
+     "text": " suffering of fish?\nFish don’t⟦ feel⟧ pain, they"
+    },
+    {
+     "act": 0.47,
+     "text": " draft can cause them not to feel well. If they get⟦ too⟧ cold, it"
+    },
+    {
+     "act": 0.47,
+     "text": " who has math anxiety wouldn’t not dislike math but would simply⟦ feel⟧ fear of failure"
+    },
+    {
+     "act": 0.468,
+     "text": " be utilized to make sure that any little one who’s experiencing⟦ excessive⟧ drill-distress"
+    },
+    {
+     "act": 0.466,
+     "text": " unpredictable environment. Humour and laughter is the victory over fear⟦ and⟧ insecurity. That"
+    }
+   ]
+  },
+  {
+   "layer": 18,
+   "feat": 137,
+   "appears_in": [
+    {
+     "prompt": 29,
+     "category": "twohop",
+     "pos": 25,
+     "token_index": 25,
+     "influence": 0.010287408716976643,
+     "activation": 0.5279500484466553,
+     "token": " of",
+     "context": " The Eiffel Tower is in the country⟦ of⟧"
+    }
+   ],
+   "promotes": [
+    "Germany",
+    " Spain",
+    " Germany",
+    " France",
+    " Europe",
+    " Italy",
+    " Asia",
+    " ประเทศ",
+    "Spain",
+    " Britain"
+   ],
+   "suppresses": [
+    "erin",
+    "/bootstrap",
+    "次党代会",
+    "uar",
+    "表面的",
+    "äum"
+   ],
+   "density": 0.035330708661417326,
+   "top_contexts": [
+    {
+     "act": 1.001,
+     "text": " Horseback Riding\nResearchers at Duchy College, in Cornwall⟦,⟧ England, studied"
+    },
+    {
+     "act": 0.891,
+     "text": ". It was the first place my mom lived after immigrating⟦ to⟧ the U.S"
+    },
+    {
+     "act": 0.887,
+     "text": "93), and at the ISBW 2 in Perth⟦,⟧ Western Australia ("
+    },
+    {
+     "act": 0.862,
+     "text": " who invited her to a worker summit that was happening in Atlanta⟦,⟧ Georgia. The"
+    },
+    {
+     "act": 0.855,
+     "text": " is a one-of-a-kind ranch in the city of Tucson⟦,⟧ offering children with"
+    },
+    {
+     "act": 0.85,
+     "text": " Pediatrics, Soroka University Medical Center, Beer-Sheva⟦,⟧ Israel\n-"
+    },
+    {
+     "act": 0.847,
+     "text": " accurate diagnosis of GI conditions. The only facility of its kind⟦ in⟧ South Florida,"
+    },
+    {
+     "act": 0.845,
+     "text": "\nLeicester has the biggest covered outdoor market, not just⟦ in⟧ Western Europe,"
+    },
+    {
+     "act": 0.843,
+     "text": "la University, Raipur-492010⟦,⟧ Chhattis"
+    },
+    {
+     "act": 0.843,
+     "text": " in the union does not have to be in one. Here⟦ in⟧ the Southeast where"
+    },
+    {
+     "act": 0.842,
+     "text": "Pocahontas and her family moved to Brentford⟦,⟧ outside of London"
+    },
+    {
+     "act": 0.825,
+     "text": "-size bronze statue at St. George’s Church, Gravesend⟦,⟧ Kent, England"
+    }
+   ]
+  },
+  {
+   "layer": 18,
+   "feat": 3590,
+   "appears_in": [
+    {
+     "prompt": 32,
+     "category": "twohop",
+     "pos": 12,
+     "token_index": 12,
+     "influence": 0.009958302602171898,
+     "activation": 0.7326984405517578,
+     "token": " is",
+     "context": " language of the country whose capital is Madrid⟦ is⟧"
+    }
+   ],
+   "promotes": [
+    " Mandarin",
+    " English",
+    " Russo",
+    "英语",
+    " Canton",
+    " Spanish",
+    "English",
+    " ingl",
+    " Urdu",
+    " Italian"
+   ],
+   "suppresses": [
+    " testimon",
+    " where",
+    " welcome",
+    " života",
+    " #",
+    "estr"
+   ],
+   "density": 0.0011338582677165355,
+   "top_contexts": [
+    {
+     "act": 0.793,
+     "text": "namese)\n- Čeština (Czech)\n⟦-⟧ Polski (Pol"
+    },
+    {
+     "act": 0.781,
+     "text": "\n- मानक हिन्दी (Hindi)\n⟦-⟧ Indonesia (Ind"
+    },
+    {
+     "act": 0.646,
+     "text": ")\n- 繁體中文 (Chinese - Traditional)\n⟦-⟧ Español (Spanish"
+    },
+    {
+     "act": 0.608,
+     "text": "Armenian)\n- Norsk (Norwegian)\n⟦-⟧ English (English"
+    },
+    {
+     "act": 0.566,
+     "text": " and access.\nThe exhibition, available online in both Greek⟦ and⟧ English, offers"
+    },
+    {
+     "act": 0.522,
+     "text": " posts and stories, and videos of him speaking in both English⟦ and⟧ Ukrainian for his"
+    },
+    {
+     "act": 0.508,
+     "text": " language in terms of writing a paper. One can use English⟦ or⟧ other language depending"
+    },
+    {
+     "act": 0.45,
+     "text": " Kasakat [ˈkɑsɑkɑt⟦]⟧French: cosa"
+    },
+    {
+     "act": 0.45,
+     "text": "áci [ˈkɔzaːtsi⟦]⟧Ukrain"
+    },
+    {
+     "act": 0.404,
+     "text": "i [kazaˈkʲi]\n⟦-⟧ http://www"
+    },
+    {
+     "act": 0.394,
+     "text": "English belongs to the Indo-European language family, of⟦ which⟧ Sanskrit is"
+    },
+    {
+     "act": 0.321,
+     "text": "Teaching mathematics to children with English⟦ as⟧ an additional language"
+    }
+   ]
+  },
+  {
+   "layer": 2,
+   "feat": 3332,
+   "appears_in": [
+    {
+     "prompt": 32,
+     "category": "twohop",
+     "pos": 4,
+     "token_index": 4,
+     "influence": 0.009825726971030235,
+     "activation": 0.5598893761634827,
+     "token": " language",
+     "context": "Fact: the official⟦ language⟧ of the"
+    }
+   ],
+   "promotes": [
+    "жности",
+    "词",
+    "dra",
+    " word",
+    "erie",
+    "-word",
+    "两片",
+    "urig",
+    "жность",
+    "一片"
+   ],
+   "suppresses": [
+    "'id",
+    " Fundo",
+    "ónicos",
+    "redi",
+    " прошло",
+    "亨"
+   ],
+   "density": 0.0005118110236220473,
+   "top_contexts": [
+    {
+     "act": 0.659,
+     "text": " mountain passes.\nThe core Hittite territory used seven⟦ languages⟧. In "
+    },
+    {
+     "act": 0.617,
+     "text": "ions. In order to speak to people who speak a different⟦ language⟧, it is"
+    },
+    {
+     "act": 0.606,
+     "text": " German or English, and those who did understand something in another⟦ language⟧, in no"
+    },
+    {
+     "act": 0.605,
+     "text": " to Kazakhstan, a country in Central Asia). In the native⟦ language⟧ of Kazakhstan,"
+    },
+    {
+     "act": 0.599,
+     "text": "; and it was the mother of all the Indian and European⟦ languages⟧"
+    },
+    {
+     "act": 0.596,
+     "text": "English belongs to the Indo-European⟦ language⟧ family, of"
+    },
+    {
+     "act": 0.584,
+     "text": "’s everyday world includes people who look different, speak a different⟦ language⟧, or accomplish"
+    },
+    {
+     "act": 0.58,
+     "text": ".\nThe basic set of consonants common to most Indian⟦ languages⟧ have been categorized"
+    },
+    {
+     "act": 0.578,
+     "text": " 'implicatures,' borrowed from the pragmatics of human⟦ languages⟧. It pos"
+    },
+    {
+     "act": 0.578,
+     "text": " shower »\nFind a translation for the shower definition in other⟦ languages⟧:\nSelect"
+    },
+    {
+     "act": 0.577,
+     "text": " their mathematics and how for our children with English as an additional⟦ language⟧ (EAL"
+    },
+    {
+     "act": 0.575,
+     "text": "Teaching mathematics to children with English as an additional⟦ language⟧ (EAL"
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "feat": 12554,
+   "appears_in": [
+    {
+     "prompt": 29,
+     "category": "twohop",
+     "pos": 25,
+     "token_index": 25,
+     "influence": 0.007070304825901985,
+     "activation": 0.668627142906189,
+     "token": " of",
+     "context": " The Eiffel Tower is in the country⟦ of⟧"
+    },
+    {
+     "prompt": 30,
+     "category": "twohop",
+     "pos": 13,
+     "token_index": 13,
+     "influence": 0.0069144307635724545,
+     "activation": 0.9312914609909058,
+     "token": " is",
+     "context": " the country where the Colosseum stands⟦ is⟧"
+    },
+    {
+     "prompt": 32,
+     "category": "twohop",
+     "pos": 12,
+     "token_index": 12,
+     "influence": 0.009791760705411434,
+     "activation": 0.9197274446487427,
+     "token": " is",
+     "context": " language of the country whose capital is Madrid⟦ is⟧"
+    }
+   ],
+   "promotes": [
+    " Brazilian",
+    " Colombian",
+    " Brasília",
+    "日本",
+    " Prague",
+    "西班牙",
+    "上海",
+    "北海道",
+    " Icelandic",
+    " Moroccan"
+   ],
+   "suppresses": [
+    "投资者的",
+    "的家长",
+    "教员",
+    "投資者",
+    "的教师",
+    "教师的"
+   ],
+   "density": 0.35410498687664044,
+   "top_contexts": [
+    {
+     "act": 1.848,
+     "text": "Set⟦ in⟧ the middle of"
+    },
+    {
+     "act": 1.83,
+     "text": "sthwaite was born in Mexico, but he now lives⟦ in⟧ San Diego where"
+    },
+    {
+     "act": 1.801,
+     "text": "\nToday, land reclamation has seen places like Hong Kong⟦ and⟧ Dubai build over"
+    },
+    {
+     "act": 1.791,
+     "text": " of urban green space with mental health and general health among adults⟦ in⟧ Australia. J"
+    },
+    {
+     "act": 1.731,
+     "text": " - a short film telling the story of a marginalised community⟦ in⟧ India trapped in"
+    },
+    {
+     "act": 1.729,
+     "text": "riz Luna, a professor of Psychiatry and Psychology at the University⟦ of⟧ Pittsburgh in Pennsylvania"
+    },
+    {
+     "act": 1.714,
+     "text": ". Tabitha, a 44-year-old woman⟦ from⟧ a slum"
+    },
+    {
+     "act": 1.683,
+     "text": "ating the land around the venue.\nRecent years, residents⟦ in⟧ modern cities complain"
+    },
+    {
+     "act": 1.68,
+     "text": " improvised drawings represent the collective memories and oral histories from that part⟦ of⟧ the Mexico-U"
+    },
+    {
+     "act": 1.657,
+     "text": " Great Flood of 1927 an area the size⟦ of⟧ Scotland was flooded"
+    },
+    {
+     "act": 1.653,
+     "text": " have been seeded circa 1750 in what was⟦ then⟧ the Spanish colony"
+    },
+    {
+     "act": 1.648,
+     "text": ". If you win, you get to travel and enjoy life⟦ in⟧ style. Just"
+    }
+   ]
+  },
+  {
+   "layer": 18,
+   "feat": 14817,
+   "appears_in": [
+    {
+     "prompt": 31,
+     "category": "twohop",
+     "pos": 12,
+     "token_index": 12,
+     "influence": 0.009538369253277779,
+     "activation": 0.5061607360839844,
+     "token": " Japanese",
+     "context": " the country whose capital is Tokyo is the⟦ Japanese⟧"
+    }
+   ],
+   "promotes": [
+    " Dollar",
+    " US",
+    "美元的",
+    "美元",
+    " currency",
+    "USD",
+    " GBP",
+    " USD",
+    "$\"",
+    " Currency"
+   ],
+   "suppresses": [
+    "-fit",
+    " hale",
+    " meshes",
+    "icable",
+    "透明",
+    "regar"
+   ],
+   "density": 0.006774278215223097,
+   "top_contexts": [
+    {
+     "act": 0.694,
+     "text": " for final results. Home tests range in price from as little⟦ as⟧ $20"
+    },
+    {
+     "act": 0.657,
+     "text": " turkey. You can purchase a small game license for as little⟦ as⟧ $17"
+    },
+    {
+     "act": 0.645,
+     "text": " Baltimore, meanwhile, has a median household income⟦ of⟧ just $4"
+    },
+    {
+     "act": 0.634,
+     "text": " speaking, Washington’s citizens are, with a median household income⟦ of⟧ $72"
+    },
+    {
+     "act": 0.593,
+     "text": "According to PDF.co, he used it to get a payment⟦ of⟧ 36"
+    },
+    {
+     "act": 0.591,
+     "text": " brick house in Hakaibara last year at a cost⟦ of⟧ roughly two thousand"
+    },
+    {
+     "act": 0.567,
+     "text": "10,000 tons of diesel fuel at jut⟦ ⟧50"
+    },
+    {
+     "act": 0.563,
+     "text": " Asia. Yale Climate Connections reported that weather disasters will cost the⟦ world⟧ $29"
+    },
+    {
+     "act": 0.562,
+     "text": " the central interim waste management facility in Würenlingen is estimated⟦ at⟧ CHF 2"
+    },
+    {
+     "act": 0.561,
+     "text": " – The cheap kind you find at the local dollar store for⟦ around⟧ $5 will"
+    },
+    {
+     "act": 0.557,
+     "text": "FOE said. The Swiss waste management fund, which stood⟦ at⟧ CHF 4"
+    },
+    {
+     "act": 0.552,
+     "text": " animated shots continues to thrive as of the animation market was worth⟦ US⟧ 68"
+    }
+   ]
+  },
+  {
+   "layer": 0,
+   "feat": 4983,
+   "appears_in": [
+    {
+     "prompt": 36,
+     "category": "antonym",
+     "pos": 2,
+     "token_index": 2,
+     "influence": 0.009259296581149101,
+     "activation": 0.49890515208244324,
+     "token": " cold",
+     "context": "hot ->⟦ cold⟧, big"
+    }
+   ],
+   "promotes": [
+    "相对比较",
+    "ounded",
+    "使用时间",
+    "fell",
+    "式设计",
+    "اده",
+    "ASSES",
+    "standen",
+    "ístup",
+    "OUNDS"
+   ],
+   "suppresses": [
+    " out",
+    "...",
+    "出",
+    "/",
+    " ",
+    " "
+   ],
+   "density": 0.0015065616797900261,
+   "top_contexts": [
+    {
+     "act": 0.545,
+     "text": "-quality human studies have explored the results of garlic on the common⟦ cold⟧ or flu"
+    },
+    {
+     "act": 0.543,
+     "text": "What is the impact of overfishing?\nFish are⟦ cold⟧-blooded creatures"
+    },
+    {
+     "act": 0.541,
+     "text": " last thing you would like to do when you have a nasty⟦ cold⟧ or the stomach"
+    },
+    {
+     "act": 0.538,
+     "text": "- Stay cool.\n- Take tepid baths or using⟦ cold⟧ compresses to"
+    },
+    {
+     "act": 0.537,
+     "text": "-10 minute warm-up to prevent injuries caused by stretching⟦ cold⟧ muscles. You"
+    },
+    {
+     "act": 0.537,
+     "text": " garlic extract supplements will enhance immune perform and reduce the severity of⟦ cold⟧s and therefore"
+    },
+    {
+     "act": 0.536,
+     "text": ", may prefer the earthiness of a mud floor to the⟦ cold⟧ness of a"
+    },
+    {
+     "act": 0.535,
+     "text": " baptized in the year 718, he namely got⟦ cold⟧ feet the last"
+    },
+    {
+     "act": 0.535,
+     "text": " Omaha, Nebraska sneezes, Paris, France catches a⟦ cold⟧.\nThe"
+    },
+    {
+     "act": 0.534,
+     "text": " springtime chill clung to the city, stirring into a⟦ cold⟧ breeze later in"
+    },
+    {
+     "act": 0.532,
+     "text": " to take care of it and protect it from UV rays,⟦ cold⟧, heat or"
+    },
+    {
+     "act": 0.531,
+     "text": " warm their bodies. When they are sick, they are generally⟦ cold⟧ and need to"
+    }
+   ]
+  },
+  {
+   "layer": 14,
+   "feat": 2801,
+   "appears_in": [
+    {
+     "prompt": 12,
+     "category": "multilingual",
+     "pos": 4,
+     "token_index": 4,
+     "influence": 0.009188295342028141,
+     "activation": 0.46688616275787354,
+     "token": " French",
+     "context": "English: water.⟦ French⟧:"
+    }
+   ],
+   "promotes": [
+    "akes",
+    "elles",
+    "生的",
+    "liefer",
+    "es",
+    "ake",
+    "elle",
+    "elling",
+    "yne",
+    "nach"
+   ],
+   "suppresses": [
+    "дат",
+    "不强",
+    " мной",
+    "opat",
+    "ducted",
+    "록"
+   ],
+   "density": 0.0005380577427821522,
+   "top_contexts": [
+    {
+     "act": 0.553,
+     "text": " each occupied by the Allied powers, including Americans, Soviets,⟦ French⟧ and the British"
+    },
+    {
+     "act": 0.54,
+     "text": " Cossacks and prisoners belonging to their community.\nThe⟦ French⟧ engineer and military"
+    },
+    {
+     "act": 0.539,
+     "text": "akat [ˈkɑsɑkɑt]⟦French⟧: cosaques"
+    },
+    {
+     "act": 0.537,
+     "text": " the beginning of the 19th century. Like the⟦ French⟧, the Pr"
+    },
+    {
+     "act": 0.531,
+     "text": " the early medieval history of Scandinavia, the British Isles,⟦ France⟧, Estonia,"
+    },
+    {
+     "act": 0.528,
+     "text": " to the basilica, and last but not least, the⟦ French⟧ Revolution, all"
+    },
+    {
+     "act": 0.524,
+     "text": " the Battle of Marathon in 490 BC.\n⟦French⟧man Michel Br"
+    },
+    {
+     "act": 0.523,
+     "text": " is mainly rice, but wheat is also present, from which⟦ French⟧ bread is baked"
+    },
+    {
+     "act": 0.522,
+     "text": " At the end of the 19th century, the⟦ French⟧ government became concerned"
+    },
+    {
+     "act": 0.519,
+     "text": " always been popular in China, it has also enjoyed popularity in⟦ France⟧ and England –"
+    },
+    {
+     "act": 0.511,
+     "text": " emigrate and are now residents of other countries, such as⟦ France⟧, Germany,"
+    },
+    {
+     "act": 0.51,
+     "text": "is, kept in Peyrusse-Grande during the⟦ French⟧ Wars of Religion"
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "feat": 15844,
+   "appears_in": [
+    {
+     "prompt": 10,
+     "category": "induction",
+     "pos": 10,
+     "token_index": 10,
+     "influence": 0.007439870852977037,
+     "activation": 0.7213655114173889,
+     "token": " dax",
+     "context": " fenk dax ulo blorp fenk⟦ dax⟧"
+    }
+   ],
+   "promotes": [
+    "enci",
+    "eni",
+    "enic",
+    "加利",
+    "ocar",
+    "ENCI",
+    "芹",
+    "enos",
+    "cen",
+    "ufen"
+   ],
+   "suppresses": [
+    "ette",
+    " GG",
+    "etta",
+    "工贸有限公司",
+    " Trock",
+    "GG"
+   ],
+   "density": 0.0036246719160104987,
+   "top_contexts": [
+    {
+     "act": 0.616,
+     "text": " said.\n“Dineobellator tells us,”⟦ Jas⟧inski added,"
+    },
+    {
+     "act": 0.597,
+     "text": " was caused by fighting with another Dineobellator,”⟦ Jas⟧inski said."
+    },
+    {
+     "act": 0.574,
+     "text": " removal — made it part of the building’s real property.⟦ Hag⟧ashi was prevented"
+    },
+    {
+     "act": 0.554,
+     "text": " thick and creamy flavor. Much clinical research shows that these carr⟦age⟧enans are"
+    },
+    {
+     "act": 0.549,
+     "text": " of imperial Hatti with campaigns into western Anatolia. Tud⟦h⟧aliya crushed"
+    },
+    {
+     "act": 0.53,
+     "text": " benefits will now be extended to the international aviation community,” said⟦ Kub⟧ayi-Ng"
+    },
+    {
+     "act": 0.509,
+     "text": " research. The first patients would be admitted to the Biological Response⟦ Mod⟧ifiers Program ("
+    },
+    {
+     "act": 0.504,
+     "text": " their doctors decide whether to treat fatigue with CBT, mod⟦af⟧inil,"
+    },
+    {
+     "act": 0.503,
+     "text": " found a sarcophagus underneath. When he opened the sarc⟦oph⟧agus, body"
+    },
+    {
+     "act": 0.503,
+     "text": " Molybdenum Telluride MoTe2 Powder⟦:M⟧olybden"
+    },
+    {
+     "act": 0.5,
+     "text": "caratum),\n- Black Francolin (Francolinus⟦ franc⟧olinus)."
+    },
+    {
+     "act": 0.475,
+     "text": "iser & PVC||Plenum, Riser & PVC||⟦Pl⟧enum & R"
+    }
+   ]
+  },
+  {
+   "layer": 21,
+   "feat": 9948,
+   "appears_in": [
+    {
+     "prompt": 29,
+     "category": "twohop",
+     "pos": 25,
+     "token_index": 25,
+     "influence": 0.00724564865231514,
+     "activation": 0.5188377499580383,
+     "token": " of",
+     "context": " The Eiffel Tower is in the country⟦ of⟧"
+    }
+   ],
+   "promotes": [
+    "保温",
+    "org",
+    "ulina",
+    "versa",
+    "umen",
+    "M",
+    "escu",
+    "amic",
+    " fact",
+    "ма"
+   ],
+   "suppresses": [
+    " frances",
+    " französischen",
+    " french",
+    " French",
+    " francese",
+    "French"
+   ],
+   "density": 0.006464566929133858,
+   "top_contexts": [
+    {
+     "act": 0.859,
+     "text": " hazardous to live there; and Oradour-sur-Glane⟦,⟧ France, a"
+    },
+    {
+     "act": 0.82,
+     "text": "-Vieille and in Vic-Fezensac, all⟦ in⟧ the département G"
+    },
+    {
+     "act": 0.788,
+     "text": " the Ligue Internationale de Hockey sur Glace was produced in Paris⟦,⟧ nonetheless its name"
+    },
+    {
+     "act": 0.748,
+     "text": " of winter from Russia. The Russian troops reached the French capital⟦,⟧ together with the"
+    },
+    {
+     "act": 0.686,
+     "text": " de Saint-Fris. On the other, western, side⟦ of⟧ the village is"
+    },
+    {
+     "act": 0.675,
+     "text": "\nBassoues is about 70 kilometres north⟦ of⟧ Lourdes."
+    },
+    {
+     "act": 0.644,
+     "text": " belonging to their community.\nThe French engineer and military cart⟦ographer⟧ Guillaume LeV"
+    },
+    {
+     "act": 0.634,
+     "text": " land. (Operation Overlord)\nWhere: Normandy⟦,⟧ France\nWhy"
+    },
+    {
+     "act": 0.621,
+     "text": " food needs. When Omaha, Nebraska sneezes, Paris⟦,⟧ France catches a"
+    },
+    {
+     "act": 0.614,
+     "text": " greatly reduced. In 2017, the population⟦ of⟧ Nuku H"
+    },
+    {
+     "act": 0.613,
+     "text": " of November that year, kept in the monastery of Saint Michel⟦ in⟧ Pessan"
+    },
+    {
+     "act": 0.604,
+     "text": "at (1681-1764)⟦ of⟧ which only some"
+    }
+   ]
+  },
+  {
+   "layer": 21,
+   "feat": 807,
+   "appears_in": [
+    {
+     "prompt": 2,
+     "category": "factual",
+     "pos": 9,
+     "token_index": 9,
+     "influence": 0.007107634097337723,
+     "activation": 0.8115917444229126,
+     "token": " of",
+     "context": " Eiffel Tower is located in the city⟦ of⟧"
+    }
+   ],
+   "promotes": [
+    "对公司",
+    "ventura",
+    "igente",
+    "�",
+    " ols",
+    " coils",
+    "akse",
+    "тере",
+    "orca",
+    "inga"
+   ],
+   "suppresses": [
+    " French",
+    "French",
+    " french",
+    " frances",
+    " francés",
+    " französischen"
+   ],
+   "density": 0.0006666666666666666,
+   "top_contexts": [
+    {
+     "act": 0.936,
+     "text": "\nBassoues is about 70 kilometres north⟦ of⟧ Lourdes."
+    },
+    {
+     "act": 0.852,
+     "text": " Tours, who propagated Saint Martin as patron of the bishopric⟦ of⟧ Utrecht (Mul"
+    },
+    {
+     "act": 0.762,
+     "text": " of November that year, kept in the monastery of Saint Michel⟦ in⟧ Pessan"
+    },
+    {
+     "act": 0.689,
+     "text": "mayyad army. The Franks fled and regrouped⟦ near⟧ Bassoues"
+    },
+    {
+     "act": 0.671,
+     "text": "; MRAC, Tervuren; and ORSTOM⟦,⟧ Paris. Vol"
+    },
+    {
+     "act": 0.641,
+     "text": " the run-up of the great Battle of Tours that the battles⟦ at⟧ Lupiac and"
+    },
+    {
+     "act": 0.64,
+     "text": "-Vieille and in Vic-Fezensac, all⟦ in⟧ the département G"
+    },
+    {
+     "act": 0.629,
+     "text": "at (1681-1764)⟦ of⟧ which only some"
+    },
+    {
+     "act": 0.618,
+     "text": " hazardous to live there; and Oradour-sur-Glane⟦,⟧ France, a"
+    },
+    {
+     "act": 0.602,
+     "text": " Daniele de Sanctis at ESRF synchrotron⟦ in⟧ Grenoble and Marta"
+    },
+    {
+     "act": 0.601,
+     "text": "acen ‘Arab‘ army into Francia. Near the modern villages⟦ of⟧ Lupiac and"
+    },
+    {
+     "act": 0.586,
+     "text": " movements. It came to clashes between both armies at the village⟦ of⟧ Lupiac first"
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "feat": 7978,
+   "appears_in": [
+    {
+     "prompt": 10,
+     "category": "induction",
+     "pos": 10,
+     "token_index": 10,
+     "influence": 0.0070622768253088,
+     "activation": 1.7765088081359863,
+     "token": " dax",
+     "context": " fenk dax ulo blorp fenk⟦ dax⟧"
+    }
+   ],
+   "promotes": [
+    " Anime",
+    "�",
+    "Anime",
+    " Ballet",
+    " Horror",
+    " Musik",
+    " Olímp",
+    " Basketball",
+    "电视台",
+    " Animated"
+   ],
+   "suppresses": [
+    "iates",
+    "xes",
+    "nitten",
+    "eixe",
+    "fts",
+    "gers"
+   ],
+   "density": 0.37551443569553805,
+   "top_contexts": [
+    {
+     "act": 4.573,
+     "text": "Esperanto)\n- 日本語 (Japanese)\n⟦-⟧ Português (Port"
+    },
+    {
+     "act": 4.495,
+     "text": " the nasal sound of its Varga.\nThus the words⟦:⟧ अंग ("
+    },
+    {
+     "act": 4.335,
+     "text": " (Italian)\n- தமிழ் (Tamil)\n⟦-⟧ Türkçe ("
+    },
+    {
+     "act": 4.215,
+     "text": ".) The 5 Varga (groups) are: क⟦,⟧ ख, ग"
+    },
+    {
+     "act": 4.169,
+     "text": "- प्रतिलिपि अधिकार:\n-⟦ ⟧202"
+    },
+    {
+     "act": 3.987,
+     "text": " επικαλείται τα στοιχεία Βυζαντιν⟦ών⟧, Ιραν"
+    },
+    {
+     "act": 3.914,
+     "text": "ɐˈkɪ]\n- Belarusian⟦:⟧ казак"
+    },
+    {
+     "act": 3.785,
+     "text": " ייִדיש (Yiddish)\n⟦-⟧ հայեր"
+    },
+    {
+     "act": 3.751,
+     "text": "ɪ]Spanish: cosaco [koˈs⟦ako⟧]Eston"
+    },
+    {
+     "act": 3.712,
+     "text": "chi [koˈzakki]Old East Slavic⟦:⟧ коза́"
+    },
+    {
+     "act": 3.537,
+     "text": "-⟦ ⟧79mg"
+    },
+    {
+     "act": 3.512,
+     "text": "‧tice1 /ˈnəʊt⟦�⟧�s $"
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "feat": 8034,
+   "appears_in": [
+    {
+     "prompt": 30,
+     "category": "twohop",
+     "pos": 13,
+     "token_index": 13,
+     "influence": 0.006980749778449535,
+     "activation": 2.4583077430725098,
+     "token": " is",
+     "context": " the country where the Colosseum stands⟦ is⟧"
+    }
+   ],
+   "promotes": [
+    " Virtu",
+    " Commer",
+    " BUP",
+    " Telkom",
+    " NRL",
+    " Rass",
+    " Constru",
+    " Haci",
+    " NSF",
+    " Mén"
+   ],
+   "suppresses": [
+    "ately",
+    ",/",
+    "-'",
+    "”(",
+    "\"...",
+    "ioned"
+   ],
+   "density": 0.44545669291338585,
+   "top_contexts": [
+    {
+     "act": 6.164,
+     "text": " conducted by Dr. Lynne Sneddon and colleagues at⟦ the⟧ Roslin Institute"
+    },
+    {
+     "act": 6.131,
+     "text": " is Associate Professor of City & Regional Planning and Historic Preservation at⟦ the⟧ University of Pennsylvania"
+    },
+    {
+     "act": 6.057,
+     "text": " from the Joan Ganz Cooney Center at Sesame Workshop and⟦ the⟧ Games and Learning"
+    },
+    {
+     "act": 6.013,
+     "text": "ertility & Sterility Science.\nThe study, conducted at⟦ the⟧ Oregon National Pr"
+    },
+    {
+     "act": 6.007,
+     "text": " Professor Mikheil Shengelia and with the active support of⟦ the⟧ that time Georgian"
+    },
+    {
+     "act": 6.005,
+     "text": "men, director of the Renewable and Appropriate Energy Lab at⟦ the⟧ University of California"
+    },
+    {
+     "act": 6.002,
+     "text": "ATHENS – The digital exhibition Proving History, presented by⟦ the⟧ Hellenic"
+    },
+    {
+     "act": 5.967,
+     "text": " hit,” says Stephen Brusatte, a paleontologist at⟦ the⟧ University of Edinburgh"
+    },
+    {
+     "act": 5.96,
+     "text": " Breast Cancer and Breast Self-Examination among Female Students at⟦ the⟧ University of Shar"
+    },
+    {
+     "act": 5.951,
+     "text": " says Luis Chiappe, director of the Dinosaur Institute at⟦ the⟧ Natural History Museum"
+    },
+    {
+     "act": 5.94,
+     "text": "1092), as well as with the support of⟦ the⟧ March of D"
+    },
+    {
+     "act": 5.937,
+     "text": " plant pathologists for that evaluation.\nOne research program at⟦ the⟧ University of Georgia"
+    }
+   ]
+  },
+  {
+   "layer": 3,
+   "feat": 6402,
+   "appears_in": [
+    {
+     "prompt": 2,
+     "category": "factual",
+     "pos": 1,
+     "token_index": 1,
+     "influence": 0.006947763729840517,
+     "activation": 0.13578374683856964,
+     "token": " Eiff",
+     "context": "The⟦ Eiff⟧el Tower"
+    }
+   ],
+   "promotes": [
+    "pret",
+    " des",
+    " ",
+    " p",
+    " pre",
+    " pap",
+    "erv",
+    " Flo",
+    "ё",
+    " Cour"
+   ],
+   "suppresses": [
+    "icers",
+    "icanos",
+    " Tulsa",
+    "edale",
+    "模式中",
+    " Tillerson"
+   ],
+   "density": 0.005816272965879265,
+   "top_contexts": [
+    {
+     "act": 0.369,
+     "text": " each occupied by the Allied powers, including Americans, Soviets,⟦ French⟧ and the British"
+    },
+    {
+     "act": 0.354,
+     "text": " much longer sequences seems to have been Charles-Émile Reyn⟦aud⟧, who between"
+    },
+    {
+     "act": 0.345,
+     "text": " Peyrusse-Vieille and in Vic-Fezens⟦ac⟧, all in"
+    },
+    {
+     "act": 0.345,
+     "text": ". At the confluence of the rivers Clain and V⟦ienne⟧, the Fr"
+    },
+    {
+     "act": 0.342,
+     "text": ", though, Gust⟦ave⟧ Philippart re"
+    },
+    {
+     "act": 0.338,
+     "text": " the beginning of the 19th century. Like the⟦ French⟧, the Pr"
+    },
+    {
+     "act": 0.331,
+     "text": "437. In J. Daget, J.-⟦P⟧. Gosse"
+    },
+    {
+     "act": 0.32,
+     "text": ", the churches of the villages Saint-Go and Préner⟦on⟧ were dedicated to"
+    },
+    {
+     "act": 0.317,
+     "text": " the early medieval history of Scandinavia, the British Isles,⟦ France⟧, Estonia,"
+    },
+    {
+     "act": 0.309,
+     "text": " Cossacks and prisoners belonging to their community.\nThe⟦ French⟧ engineer and military"
+    },
+    {
+     "act": 0.308,
+     "text": " Land Wursten. Find her story in our post Joan of⟦ Arc⟧ an inspiration for"
+    },
+    {
+     "act": 0.303,
+     "text": "janu||knee (f⟦rench⟧ genou)|"
+    }
+   ]
+  },
+  {
+   "layer": 0,
+   "feat": 16288,
+   "appears_in": [
+    {
+     "prompt": 30,
+     "category": "twohop",
+     "pos": 1,
+     "token_index": 1,
+     "influence": 0.00657461816444993,
+     "activation": 0.1848033219575882,
+     "token": ":",
+     "context": "Fact⟦:⟧ the capital"
+    }
+   ],
+   "promotes": [
+    " idea",
+    "三个方面",
+    "四个方面",
+    "以下步骤",
+    " Pues",
+    "ampf",
+    "ide",
+    "四点",
+    " Borr",
+    "心力"
+   ],
+   "suppresses": [
+    "tures",
+    "和组织",
+    "ering",
+    "漬け",
+    "atures",
+    "engkapan"
+   ],
+   "density": 0.0038398950131233595,
+   "top_contexts": [
+    {
+     "act": 0.285,
+     "text": ".\nWhere⟦:⟧ A city in"
+    },
+    {
+     "act": 0.285,
+     "text": " our machine via⟦:⟧\n$ git"
+    },
+    {
+     "act": 0.283,
+     "text": " | Threats | WWF. [online] Available at⟦:⟧ https://www"
+    },
+    {
+     "act": 0.276,
+     "text": ". [online] Comfortablyunaware.com. Available at⟦:⟧ http://comfort"
+    },
+    {
+     "act": 0.271,
+     "text": " proposal to \"lend lease or dispose of arms\"\nWhere⟦:⟧ Document was signed"
+    },
+    {
+     "act": 0.268,
+     "text": " cities along with the capital of Poland, Warsaw.\nWhere⟦:⟧ In cities all"
+    },
+    {
+     "act": 0.266,
+     "text": "8). You’ll reduce pollution. [online] Available at⟦:⟧ https://ve"
+    },
+    {
+     "act": 0.265,
+     "text": "018). Food security. [online] Available at⟦:⟧ https://www"
+    },
+    {
+     "act": 0.264,
+     "text": " people other than their parents for a number of reasons including where⟦:⟧\nan informal"
+    },
+    {
+     "act": 0.262,
+     "text": " Allied forces invade the mainland and borders of Italy.\nWhere⟦:⟧ Salerno and Tar"
+    },
+    {
+     "act": 0.258,
+     "text": " to mean \"possible but not certain\" (for instance in⟦:⟧ \"It's"
+    },
+    {
+     "act": 0.255,
+     "text": "amein, Egypt resulting in an Allied victory.\nWhere⟦:⟧ El Alame"
+    }
+   ]
+  },
+  {
+   "layer": 18,
+   "feat": 6932,
+   "appears_in": [
+    {
+     "prompt": 2,
+     "category": "factual",
+     "pos": 9,
+     "token_index": 9,
+     "influence": 0.006539042107760906,
+     "activation": 0.6485289335250854,
+     "token": " of",
+     "context": " Eiffel Tower is located in the city⟦ of⟧"
+    }
+   ],
+   "promotes": [
+    "Washington",
+    " Washington",
+    "London",
+    " London",
+    " กรุง",
+    "大城市",
+    " Londres",
+    " paris",
+    "กรุง",
+    "中心城市"
+   ],
+   "suppresses": [
+    " path",
+    " channel",
+    " Croatian",
+    " Irish",
+    " Czech",
+    " Ukrainian"
+   ],
+   "density": 0.01569028871391076,
+   "top_contexts": [
+    {
+     "act": 0.995,
+     "text": " inhabitants of Najmatar, a popular neighbourhood in the suburbs⟦ of⟧ Tunis where several"
+    },
+    {
+     "act": 0.965,
+     "text": ", a 44-year-old woman from a slum⟦ outside⟧ Nairobi, told"
+    },
+    {
+     "act": 0.934,
+     "text": ": With God, All Things Are Possible\n- Capital City⟦:⟧ Columbus (named"
+    },
+    {
+     "act": 0.918,
+     "text": " paleontologist Steven Jasinski of the State Museum of Pennsylvania⟦ in⟧ Harrisburg,"
+    },
+    {
+     "act": 0.913,
+     "text": ". It is located just south of the tundra in cities⟦ like⟧ Anchorage Alaska"
+    },
+    {
+     "act": 0.902,
+     "text": "96, India opened its Representative Office to the Palestine Authority⟦ in⟧ Gaza, which"
+    },
+    {
+     "act": 0.897,
+     "text": " field in the coming years. At the China National GeneBank⟦ in⟧ Shenzhen, scientists"
+    },
+    {
+     "act": 0.881,
+     "text": " located about 40 miles (64 km) northeast⟦ of⟧ Washington DC."
+    },
+    {
+     "act": 0.863,
+     "text": "., about 40 miles (65 km) northeast⟦ of⟧ Washington, D"
+    },
+    {
+     "act": 0.857,
+     "text": "t, a bird curator at the Field Museum⟦ in⟧ Chicago.\n"
+    },
+    {
+     "act": 0.828,
+     "text": " authority. In addition there are Cossack organizations in Moscow⟦ and⟧ St. Petersburg"
+    },
+    {
+     "act": 0.814,
+     "text": "9). The republic included 10 provinces with the capital⟦ in⟧ the city of"
+    }
+   ]
+  },
+  {
+   "layer": 21,
+   "feat": 3220,
+   "appears_in": [
+    {
+     "prompt": 29,
+     "category": "twohop",
+     "pos": 25,
+     "token_index": 25,
+     "influence": 0.0064893183298408985,
+     "activation": 0.29457443952560425,
+     "token": " of",
+     "context": " The Eiffel Tower is in the country⟦ of⟧"
+    }
+   ],
+   "promotes": [
+    "缩",
+    " ols",
+    " orderly",
+    "向上",
+    "桐",
+    "彩",
+    "�",
+    "örd",
+    "ove",
+    "庙"
+   ],
+   "suppresses": [
+    " French",
+    " french",
+    " frances",
+    " француз",
+    "French",
+    "フランス"
+   ],
+   "density": 0.0023727034120734907,
+   "top_contexts": [
+    {
+     "act": 0.893,
+     "text": "-Vieille and in Vic-Fezensac, all⟦ in⟧ the département G"
+    },
+    {
+     "act": 0.812,
+     "text": " hazardous to live there; and Oradour-sur-Glane⟦,⟧ France, a"
+    },
+    {
+     "act": 0.683,
+     "text": "ers is an area at the foot of the northern side of⟦ the⟧ Pyrenees"
+    },
+    {
+     "act": 0.646,
+     "text": " land. (Operation Overlord)\nWhere: Normandy⟦,⟧ France\nWhy"
+    },
+    {
+     "act": 0.563,
+     "text": " the Ligue Internationale de Hockey sur Glace was produced in Paris⟦,⟧ nonetheless its name"
+    },
+    {
+     "act": 0.551,
+     "text": " is from the siege of the great city of Toulouse, part⟦ of⟧"
+    },
+    {
+     "act": 0.549,
+     "text": ", Decree No. 835 of⟦ the⟧ President of the"
+    },
+    {
+     "act": 0.545,
+     "text": " le Gers, un pélerinage pour les agriculteurs⟦ en⟧ difficulté (2"
+    },
+    {
+     "act": 0.54,
+     "text": " greatly reduced. In 2017, the population⟦ of⟧ Nuku H"
+    },
+    {
+     "act": 0.532,
+     "text": " pushed most Sahrawis to seek refuge in Algeria, near⟦ the⟧ town of T"
+    },
+    {
+     "act": 0.523,
+     "text": ". Thus, the Saracens, trying to penetrate deeper⟦ into⟧ the territory of"
+    },
+    {
+     "act": 0.518,
+     "text": "ians to elect their representatives to both the French National Assembly and⟦ the⟧ French Senate."
+    }
+   ]
+  },
+  {
+   "layer": 16,
+   "feat": 8760,
+   "appears_in": [
+    {
+     "prompt": 2,
+     "category": "factual",
+     "pos": 1,
+     "token_index": 1,
+     "influence": 0.00645043607801199,
+     "activation": 0.48037010431289673,
+     "token": " Eiff",
+     "context": "The⟦ Eiff⟧el Tower"
+    }
+   ],
+   "promotes": [
+    "会",
+    "astica",
+    "esor",
+    " horor",
+    "agger",
+    " ukr",
+    " intelek",
+    "ihn",
+    " gusto",
+    " verde"
+   ],
+   "suppresses": [
+    " corps",
+    " couvert",
+    " niveau",
+    " pour",
+    " Gaul",
+    " dép"
+   ],
+   "density": 0.0013569553805774278,
+   "top_contexts": [
+    {
+     "act": 0.62,
+     "text": " little lake. The bridge therefore is named pont du Chrét⟦ien⟧ ‘"
+    },
+    {
+     "act": 0.605,
+     "text": " Peyrusse-Vieille and in Vic-Fezens⟦ac⟧, all in"
+    },
+    {
+     "act": 0.573,
+     "text": "Unfortunately, the Crusades, many medieval wars, the Hug⟦uen⟧ots who set"
+    },
+    {
+     "act": 0.569,
+     "text": "81\n- Iaroslav Lebedynsky,⟦ Histoire⟧ des Cosaques"
+    },
+    {
+     "act": 0.547,
+     "text": ", Dec⟦ree⟧ No. "
+    },
+    {
+     "act": 0.536,
+     "text": ". Once, the churches of the villages Saint-Go and⟦ Pré⟧neron were"
+    },
+    {
+     "act": 0.534,
+     "text": "437. In J. Daget, J.-⟦P⟧. Gosse"
+    },
+    {
+     "act": 0.502,
+     "text": " first to create much longer sequences seems to have been Charles-⟦É⟧mile Reynaud"
+    },
+    {
+     "act": 0.496,
+     "text": "FAQ About Fashion\nCouture and⟦ haute⟧ couture are not"
+    },
+    {
+     "act": 0.495,
+     "text": "�kɑsɑkɑt]French: cosa⟦ques⟧ [kozak"
+    },
+    {
+     "act": 0.492,
+     "text": ", Frisian horses were renown as thé charge⟦ur⟧ ‘war horse"
+    },
+    {
+     "act": 0.481,
+     "text": "icod within France's National Center for Scientific Research (CN⟦RS⟧) and a"
+    }
+   ]
+  },
+  {
+   "layer": 15,
+   "feat": 4896,
+   "appears_in": [
+    {
+     "prompt": 2,
+     "category": "factual",
+     "pos": 1,
+     "token_index": 1,
+     "influence": 0.0064386120066046715,
+     "activation": 0.4814271628856659,
+     "token": " Eiff",
+     "context": "The⟦ Eiff⟧el Tower"
+    }
+   ],
+   "promotes": [
+    "汕",
+    " Lég",
+    "éro",
+    "cmp",
+    "encode",
+    "榜",
+    "égi",
+    "味的",
+    "Rich",
+    "entie"
+   ],
+   "suppresses": [
+    "ás",
+    "kontrol",
+    "á",
+    " kona",
+    "kont",
+    "率为"
+   ],
+   "density": 0.002131233595800525,
+   "top_contexts": [
+    {
+     "act": 0.595,
+     "text": "Unfortunately, the Crusades, many medieval wars, the Hug⟦uen⟧ots who set"
+    },
+    {
+     "act": 0.587,
+     "text": "81\n- Iaroslav Lebedynsky,⟦ Histoire⟧ des Cosaques"
+    },
+    {
+     "act": 0.577,
+     "text": "-Bacarisse, Lupiac, Peyrusse-Vie⟦ille⟧ and in Vic"
+    },
+    {
+     "act": 0.544,
+     "text": " has made it too hazardous to live there; and Orad⟦our⟧-sur-Glane"
+    },
+    {
+     "act": 0.536,
+     "text": "FAQ About Fashion\nCouture and⟦ haute⟧ couture are not"
+    },
+    {
+     "act": 0.525,
+     "text": " interest and to continue your interest by educating yourself.\nPet⟦ite⟧ people can actually"
+    },
+    {
+     "act": 0.523,
+     "text": " to create much longer sequences seems to have been Charles-É⟦mile⟧ Reynaud,"
+    },
+    {
+     "act": 0.513,
+     "text": "22)\nRaturat, M. & Me⟦urin⟧, J.,"
+    },
+    {
+     "act": 0.511,
+     "text": " are able to assess the situation, they will contact Urgences⟦ Santé⟧ for transportation to"
+    },
+    {
+     "act": 0.499,
+     "text": " little lake. The bridge therefore is named pont du Chrét⟦ien⟧ ‘"
+    },
+    {
+     "act": 0.493,
+     "text": " each occupied by the Allied powers, including Americans, Soviets,⟦ French⟧ and the British"
+    },
+    {
+     "act": 0.49,
+     "text": " the bird flu. Once, the churches of the villages Saint⟦-⟧Go and Pré"
+    }
+   ]
+  },
+  {
+   "layer": 0,
+   "feat": 9095,
+   "appears_in": [
+    {
+     "prompt": 10,
+     "category": "induction",
+     "pos": 3,
+     "token_index": 3,
+     "influence": 0.006428444292396307,
+     "activation": 0.32391369342803955,
+     "token": "k",
+     "context": "blorp fen⟦k⟧ dax ulo"
+    }
+   ],
+   "promotes": [
+    "ially",
+    "ciate",
+    " acc",
+    " estable",
+    "—I",
+    " apprec",
+    "落ちて",
+    " 들어",
+    "зой",
+    "ference"
+   ],
+   "suppresses": [
+    "k",
+    " k",
+    "$k",
+    "{k",
+    "*k",
+    "=k"
+   ],
+   "density": 0.0014671916010498688,
+   "top_contexts": [
+    {
+     "act": 0.332,
+     "text": "\n(c) Musk deer\n(d) Giant squirrel/She⟦k⟧ru\nFind"
+    },
+    {
+     "act": 0.314,
+     "text": "ian: козаки́ [kozɐˈ⟦k⟧ɪ]"
+    },
+    {
+     "act": 0.31,
+     "text": " to an Eastern Shore Jewish trial lawyer playing Texas honky-ton⟦k⟧ music at an"
+    },
+    {
+     "act": 0.308,
+     "text": " names to nameless things (150).\nNew⟦k⟧irk, Thomas"
+    },
+    {
+     "act": 0.306,
+     "text": " also known as sengkwang, yam bean, sing⟦k⟧amas, Mexican"
+    },
+    {
+     "act": 0.306,
+     "text": "ʲi]Slovak: kozáci [ˈ⟦k⟧ɔza"
+    },
+    {
+     "act": 0.304,
+     "text": " for class 9:- Hello friends welcome to our website G⟦k⟧trick.in"
+    },
+    {
+     "act": 0.303,
+     "text": "’s time to read carefully, New⟦k⟧irk presents his"
+    },
+    {
+     "act": 0.302,
+     "text": "ɑd]Finnish: Kasakat [ˈ⟦k⟧ɑsɑ"
+    },
+    {
+     "act": 0.301,
+     "text": " bashly⟦k⟧ – a kind"
+    },
+    {
+     "act": 0.286,
+     "text": ", genocide|\n|⟦k⟧ath (say"
+    },
+    {
+     "act": 0.284,
+     "text": " wall\n- Incomplete bone formation of the carpus (⟦k⟧nee) or"
+    }
+   ]
+  },
+  {
+   "layer": 14,
+   "feat": 9594,
+   "appears_in": [
+    {
+     "prompt": 10,
+     "category": "induction",
+     "pos": 5,
+     "token_index": 5,
+     "influence": 0.006288576405495405,
+     "activation": 0.3760281205177307,
+     "token": " ulo",
+     "context": "blorp fenk dax⟦ ulo⟧ blorp"
+    }
+   ],
+   "promotes": [
+    "inous",
+    "ierrez",
+    "aderno",
+    "rious",
+    "ulent",
+    "вало",
+    "inary",
+    "ь",
+    "ปร่าง",
+    "imarães"
+   ],
+   "suppresses": [
+    " useful",
+    " Useful",
+    "сут",
+    " though",
+    "though",
+    "upon"
+   ],
+   "density": 0.05506299212598425,
+   "top_contexts": [
+    {
+     "act": 0.685,
+     "text": "am is jiva /Amrit(immortal) mu⟦hur⟧ta which is"
+    },
+    {
+     "act": 0.665,
+     "text": " Manas National Park:\n- Great Hornbill (B⟦uc⟧eros bicorn"
+    },
+    {
+     "act": 0.648,
+     "text": " medical care and appropriate vaccinations, the complete extinction of the N⟦uk⟧ukhiv"
+    },
+    {
+     "act": 0.639,
+     "text": " argue that these monuments are evidence of the contact of the N⟦uk⟧ukhiv"
+    },
+    {
+     "act": 0.628,
+     "text": " globe, they worshiped numerous pagan deities. Now N⟦uk⟧uhivans"
+    },
+    {
+     "act": 0.626,
+     "text": " is the largest waterfall in Polynesia.\nModern N⟦uk⟧uhivans"
+    },
+    {
+     "act": 0.624,
+     "text": " applications.\nWord Origin late Center English: from Latin un⟦gu⟧entum,"
+    },
+    {
+     "act": 0.62,
+     "text": ". Scientists also discovered that the main occupation of the ancient N⟦uk⟧uhivans"
+    },
+    {
+     "act": 0.618,
+     "text": " around New Zealand.\nTaonga puoro courtesy of Richard⟦ Nun⟧ns\nUsing"
+    },
+    {
+     "act": 0.611,
+     "text": ".\nThe largest sculpture was named after the island – N⟦uku⟧ Hiva."
+    },
+    {
+     "act": 0.607,
+     "text": " possible that these statues are the ancient deities of the N⟦uk⟧uhivans"
+    },
+    {
+     "act": 0.606,
+     "text": ", but historians have not found confirmation of this.\nN⟦uku⟧ Hiva has"
+    }
+   ]
+  },
+  {
+   "layer": 0,
+   "feat": 2984,
+   "appears_in": [
+    {
+     "prompt": 30,
+     "category": "twohop",
+     "pos": 3,
+     "token_index": 3,
+     "influence": 0.006128749810159206,
+     "activation": 0.5354817509651184,
+     "token": " capital",
+     "context": "Fact: the⟦ capital⟧ of the"
+    }
+   ],
+   "promotes": [
+    "еды",
+    "母子",
+    "勉",
+    " bacter",
+    "惹",
+    "’:",
+    "regar",
+    " remise",
+    " Böyle",
+    "'):"
+   ],
+   "suppresses": [
+    " capital",
+    " Capital",
+    "capital",
+    "out",
+    " LW",
+    "Capital"
+   ],
+   "density": 0.00047506561679790024,
+   "top_contexts": [
+    {
+     "act": 0.572,
+     "text": ", tomando en cuenta no solo el PIB, sino también el⟦ capital⟧ humano y el"
+    },
+    {
+     "act": 0.554,
+     "text": "19). The republic included 10 provinces with the⟦ capital⟧ in the city"
+    },
+    {
+     "act": 0.553,
+     "text": " city of Novocherkassk was unanimously proclaimed as the⟦ capital⟧ of all C"
+    },
+    {
+     "act": 0.552,
+     "text": " attacks by Russian forces. Cities such as Kyiv, the⟦ capital⟧, and major"
+    },
+    {
+     "act": 0.552,
+     "text": ", including Americans, Soviets, French and the British. The⟦ capital⟧ of Germany,"
+    },
+    {
+     "act": 0.552,
+     "text": " he led us through the sprawling campus. When we entered the⟦ capital⟧’s rotunda"
+    },
+    {
+     "act": 0.552,
+     "text": " Cossacks. The republic included ten provinces, with the⟦ capital⟧ in the city"
+    },
+    {
+     "act": 0.549,
+     "text": "5 subway stations, the three major train stations, and the⟦ capital⟧ airport, later"
+    },
+    {
+     "act": 0.548,
+     "text": " captured all their lost land, invaded Mitanni and sacked their⟦ capital⟧. It was"
+    },
+    {
+     "act": 0.548,
+     "text": " can vary widely.\nIn Wisconsin, for example – whose⟦ capital⟧ city is thought"
+    },
+    {
+     "act": 0.547,
+     "text": " state in the West Bank and Gaza with East Jerusalem as its⟦ capital⟧.\n-"
+    },
+    {
+     "act": 0.546,
+     "text": " of the Marquesas Islands. The church is located near the⟦ capital⟧ of the island"
+    }
+   ]
+  }
+ ]
+}

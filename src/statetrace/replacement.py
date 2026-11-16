@@ -339,6 +339,9 @@ class ReplacementModel:
         if len(transcoders) != self.n_layers:
             raise ValueError(f"{len(transcoders)} transcoders for a {self.n_layers}-layer model")
         self.zero_positions = slice(0, 1)
+        # prepend a special token like circuit-tracer; set False to trace the raw prompt (position 0 is then the
+        # first content token, whose MLP write is folded into the bias like any position-0 write)
+        self.prepend_special = True
         # clean run with HF's pure-torch GDN (FLA's Triton kernel is only ~1e-3 accurate): the cached activations
         # are then reproduced exactly by the frozen forward
         self.exact_clean_run = True
@@ -392,7 +395,7 @@ class ReplacementModel:
         if tokens.ndim != 1:
             raise ValueError(f"Tensor must be 1-D, got shape {tokens.shape}")
         tokens = tokens.to(self.device)
-        if int(tokens[0]) in self.tokenizer.all_special_ids:
+        if int(tokens[0]) in self.tokenizer.all_special_ids or not getattr(self, "prepend_special", True):
             return tokens
         # circuit-tracer + TransformerLens use <|im_end|> for Qwen (TL sets bos/pad to the eos token); HF's own
         # Qwen tokenizers have bos=None and pad=<|endoftext|>, so try eos before pad to get the same token.

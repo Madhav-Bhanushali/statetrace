@@ -1,0 +1,63 @@
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:  61%|██████▏   | 196/320 [00:00<00:00, 1953.29it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 2143.47it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[0] retrieval gap=1 T=112 clean=-0.81 Δgdn=+0.02 Δattn=-10.15 Δboth=-14.39 ctrl Δboth=+0.01
+[1] retrieval gap=3 T=189 clean=-1.12 Δgdn=+0.25 Δattn=-11.67 Δboth=-14.67 ctrl Δboth=+0.10
+[2] retrieval gap=6 T=314 clean=-1.25 Δgdn=+0.21 Δattn=-12.37 Δboth=-14.24 ctrl Δboth=+0.10
+[3] retrieval gap=1 T=108 clean=-0.46 Δgdn=-0.19 Δattn=-8.33 Δboth=-13.51 ctrl Δboth=-0.01
+[4] retrieval gap=3 T=184 clean=-0.63 Δgdn=+0.07 Δattn=-13.75 Δboth=-14.97 ctrl Δboth=+0.02
+[5] retrieval gap=6 T=309 clean=-0.57 Δgdn=+0.06 Δattn=-12.43 Δboth=-13.88 ctrl Δboth=+0.02
+[6] retrieval gap=1 T=104 clean=-0.41 Δgdn=-0.12 Δattn=-11.77 Δboth=-15.04 ctrl Δboth=+0.11
+[7] retrieval gap=3 T=187 clean=-0.61 Δgdn=+0.00 Δattn=-13.88 Δboth=-15.36 ctrl Δboth=+0.15
+[8] retrieval gap=6 T=314 clean=-0.59 Δgdn=-0.04 Δattn=-12.99 Δboth=-14.79 ctrl Δboth=+0.07
+[9] retrieval gap=1 T=102 clean=-0.88 Δgdn=-0.33 Δattn=-8.13 Δboth=-12.11 ctrl Δboth=-0.06
+[10] retrieval gap=3 T=187 clean=-0.89 Δgdn=-0.08 Δattn=-9.20 Δboth=-11.75 ctrl Δboth=+0.09
+[11] retrieval gap=6 T=313 clean=-0.90 Δgdn=+0.01 Δattn=-8.65 Δboth=-10.60 ctrl Δboth=+0.11
+[12] retrieval gap=1 T=110 clean=-0.69 Δgdn=-0.44 Δattn=-9.01 Δboth=-12.96 ctrl Δboth=-0.04
+[13] retrieval gap=3 T=192 clean=-0.60 Δgdn=-0.29 Δattn=-9.90 Δboth=-12.17 ctrl Δboth=+0.01
+[14] retrieval gap=6 T=319 clean=-0.45 Δgdn=-0.24 Δattn=-13.13 Δboth=-13.92 ctrl Δboth=-0.03
+[15] retrieval gap=1 T=111 clean=-0.87 Δgdn=-0.38 Δattn=-8.34 Δboth=-12.80 ctrl Δboth=-0.17
+[16] retrieval gap=3 T=196 clean=-0.87 Δgdn=+0.02 Δattn=-9.32 Δboth=-11.28 ctrl Δboth=+0.02
+[17] retrieval gap=6 T=314 clean=-0.62 Δgdn=+0.07 Δattn=-11.07 Δboth=-12.38 ctrl Δboth=+0.06
+[18] retrieval gap=1 T=108 clean=-0.88 Δgdn=-0.51 Δattn=-7.35 Δboth=-12.90 ctrl Δboth=-0.16
+[19] retrieval gap=3 T=194 clean=-0.90 Δgdn=-0.40 Δattn=-10.10 Δboth=-13.95 ctrl Δboth=-0.01
+[20] retrieval gap=6 T=311 clean=-0.90 Δgdn=-0.32 Δattn=-15.80 Δboth=-17.20 ctrl Δboth=+0.00
+[21] retrieval gap=1 T=111 clean=-0.34 Δgdn=-0.32 Δattn=-8.93 Δboth=-13.05 ctrl Δboth=-0.06
+[22] retrieval gap=3 T=193 clean=-0.45 Δgdn=-0.21 Δattn=-10.85 Δboth=-12.91 ctrl Δboth=-0.01
+[23] retrieval gap=6 T=312 clean=-0.55 Δgdn=-0.07 Δattn=-15.83 Δboth=-16.42 ctrl Δboth=+0.03
+[24] two_hop   gap=1 T=162 clean=-0.36 Δgdn=-0.19 Δattn=-0.63 Δboth=-4.24 ctrl Δboth=-0.04
+[25] two_hop   gap=3 T=238 clean=-0.41 Δgdn=-0.31 Δattn=-0.84 Δboth=-4.30 ctrl Δboth=-0.04
+[26] two_hop   gap=6 T=363 clean=-0.31 Δgdn=-0.31 Δattn=-0.74 Δboth=-4.62 ctrl Δboth=-0.00
+[27] two_hop   gap=1 T=152 clean=-0.49 Δgdn=-0.05 Δattn=-2.11 Δboth=-3.92 ctrl Δboth=+0.07
+[28] two_hop   gap=3 T=235 clean=-0.50 Δgdn=-0.20 Δattn=-2.12 Δboth=-3.73 ctrl Δboth=+0.02
+[29] two_hop   gap=6 T=362 clean=-0.39 Δgdn=-0.30 Δattn=-1.63 Δboth=-3.39 ctrl Δboth=-0.00
+[30] two_hop   gap=1 T=157 clean=-0.41 Δgdn=-0.35 Δattn=-0.28 Δboth=-0.39 ctrl Δboth=+0.08
+[31] two_hop   gap=3 T=242 clean=-0.39 Δgdn=-0.60 Δattn=-0.37 Δboth=-0.38 ctrl Δboth=+0.03
+[32] two_hop   gap=6 T=368 clean=-0.39 Δgdn=-0.41 Δattn=-0.21 Δboth=-0.35 ctrl Δboth=+0.01
+[33] two_hop   gap=1 T=157 clean=-0.72 Δgdn=-0.46 Δattn=-1.24 Δboth=-4.52 ctrl Δboth=-0.00
+[34] two_hop   gap=3 T=239 clean=-0.80 Δgdn=-0.40 Δattn=-1.60 Δboth=-4.37 ctrl Δboth=-0.03
+[35] two_hop   gap=6 T=366 clean=-0.75 Δgdn=-0.29 Δattn=-1.23 Δboth=-3.95 ctrl Δboth=+0.00
+[36] two_hop   gap=1 T=162 clean=-1.22 Δgdn=-0.87 Δattn=-1.18 Δboth=-3.70 ctrl Δboth=+0.02
+[37] two_hop   gap=3 T=247 clean=-1.01 Δgdn=-0.95 Δattn=-1.15 Δboth=-3.98 ctrl Δboth=-0.02
+[38] two_hop   gap=6 T=365 clean=-0.92 Δgdn=-0.82 Δattn=-0.92 Δboth=-3.64 ctrl Δboth=-0.07
+[39] two_hop   gap=1 T=157 clean=-0.85 Δgdn=-0.33 Δattn=-0.96 Δboth=-3.51 ctrl Δboth=-0.01
+[40] two_hop   gap=3 T=243 clean=-0.87 Δgdn=-0.48 Δattn=-1.07 Δboth=-3.66 ctrl Δboth=-0.01
+[41] two_hop   gap=6 T=360 clean=-0.99 Δgdn=-0.53 Δattn=-1.06 Δboth=-3.45 ctrl Δboth=+0.02
+[42] induction gap=1 T=100 clean=-0.00 Δgdn=+0.00 Δattn=-9.46 Δboth=-9.64 ctrl Δboth=-0.00
+[43] induction gap=3 T=185 clean=-0.00 Δgdn=+0.00 Δattn=-8.88 Δboth=-9.89 ctrl Δboth=-0.00
+[44] induction gap=6 T=311 clean=-0.00 Δgdn=+0.00 Δattn=-10.50 Δboth=-10.16 ctrl Δboth=-0.00
+[45] induction gap=1 T=104 clean=-0.00 Δgdn=-0.01 Δattn=-8.23 Δboth=-10.19 ctrl Δboth=-0.00
+[46] induction gap=3 T=186 clean=-0.01 Δgdn=-0.01 Δattn=-9.61 Δboth=-10.57 ctrl Δboth=-0.00
+[47] induction gap=6 T=313 clean=-0.01 Δgdn=-0.00 Δattn=-10.94 Δboth=-11.13 ctrl Δboth=-0.00
+[48] induction gap=1 T=105 clean=-0.00 Δgdn=-0.01 Δattn=-9.43 Δboth=-11.26 ctrl Δboth=-0.00
+[49] induction gap=3 T=190 clean=-0.00 Δgdn=-0.01 Δattn=-9.66 Δboth=-10.66 ctrl Δboth=-0.00
+[50] induction gap=6 T=308 clean=-0.00 Δgdn=-0.00 Δattn=-9.49 Δboth=-10.54 ctrl Δboth=-0.00
+[51] induction gap=1 T=100 clean=-0.01 Δgdn=-0.27 Δattn=-11.76 Δboth=-10.76 ctrl Δboth=+0.00
+[52] induction gap=3 T=186 clean=-0.01 Δgdn=-0.04 Δattn=-10.24 Δboth=-11.05 ctrl Δboth=-0.00
+[53] induction gap=6 T=303 clean=-0.01 Δgdn=-0.01 Δattn=-10.95 Δboth=-13.04 ctrl Δboth=-0.00
+[54] induction gap=1 T=108 clean=-0.05 Δgdn=+0.01 Δattn=-11.71 Δboth=-12.85 ctrl Δboth=-0.01
+[55] induction gap=3 T=190 clean=-0.04 Δgdn=+0.01 Δattn=-13.94 Δboth=-14.70 ctrl Δboth=-0.00
+[56] induction gap=6 T=309 clean=-0.03 Δgdn=-0.00 Δattn=-11.37 Δboth=-13.12 ctrl Δboth=-0.00
+induction/gap_all      n=15 Δlogp gdn=-0.02 attn=-10.41 both=-11.30 ctrl_both=-0.00 top1 clean/gdn/attn/both=1.00/1.00/0.00/0.00 gdn-hurts-more=0.00
+retrieval/gap_all      n=24 Δlogp gdn=-0.13 attn=-10.96 both=-13.63 ctrl_both=+0.02 top1 clean/gdn/attn/both=1.00/1.00/0.00/0.00 gdn-hurts-more=0.00
+two_hop/gap_all        n=18 Δlogp gdn=-0.44 attn=-1.07 both=-3.34 ctrl_both=+0.00 top1 clean/gdn/attn/both=1.00/1.00/0.78/0.17 gdn-hurts-more=0.17
+_all/gap_all           n=57 Δlogp gdn=-0.20 attn=-7.69 both=-9.77 ctrl_both=+0.01 top1 clean/gdn/attn/both=1.00/1.00/0.25/0.05 gdn-hurts-more=0.05

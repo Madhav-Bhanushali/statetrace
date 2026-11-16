@@ -1,0 +1,41 @@
+\begin{table}[t]\centering\small
+\begin{tabularx}{\linewidth}{llrX}\toprule
+Prompt type & Feature & Density & Label (from top held-out contexts and logit lens)\\\midrule
+antonym & L0\,\#11713 & 0.09\% & arrow / '->' symbol\\
+antonym & L0\,\#4983 & 0.15\% & the word 'cold'\\
+antonym & L3\,\#2874 & 0.80\% & size / magnitude adjectives (big, great, smaller)\\
+antonym & L14\,\#13153 & 0.03\% & the word 'happy'\\
+antonym & L18\,\#2170 & 0.56\% & 'big and small' pairing; promotes small / large\\
+antonym & L20\,\#13189 & 2.22\% & negative emotions; promotes stress, anxiety, sadness\\
+arithmetic & L0\,\#12437 & 0.11\% & '+' sign in formulas\\
+arithmetic & L1\,\#1208 & 0.15\% & '=' sign in equations\\
+arithmetic & L21\,\#3987 & 0.20\% & number three / third; promotes 3, third\\
+arithmetic & L22\,\#974 & 0.31\% & number three; promotes 3, three\\
+completion & L14\,\#2501 & 1.32\% & weekday names in dates\\
+completion & L21\,\#8057 & 0.52\% & number four / counting; promotes 4, four\\
+completion & L22\,\#620 & 0.07\% & weekday sequence; promotes Friday, Thursday, Monday\\
+completion & L23\,\#13875 & 0.03\% & next weekday, multilingual; promotes Thursday also in Chinese, Indonesian and French\\
+two-hop & L0\,\#2984 & 0.05\% & the word 'capital'\\
+two-hop & L2\,\#9129 & 0.03\% & 'Japanese'\\
+two-hop & L2\,\#9902 & 0.07\% & currency / money\\
+two-hop & L2\,\#3332 & 0.05\% & the word 'language(s)'\\
+two-hop & L3\,\#6402 & 0.58\% & French proper-noun fragments ('Eiff', 'Reynaud')\\
+two-hop & L14\,\#7085 & 0.01\% & 'Japan' / 'Japanese'\\
+two-hop & L16\,\#8760 & 0.14\% & French place-name fragments\\
+two-hop & L18\,\#8470 & 0.77\% & languages; promotes English, Spanish, Mandarin\\
+two-hop & L18\,\#137 & 3.53\% & country/place context; promotes France, Germany, Spain, Italy\\
+two-hop & L18\,\#3590 & 0.11\% & languages; promotes Mandarin, English, Spanish\\
+two-hop & L18\,\#14817 & 0.68\% & currency; promotes Dollar, USD, currency\\
+two-hop & L21\,\#9948 & 0.65\% & 'in' before a place / country\\
+factual & L0\,\#2944 & 0.15\% & 'author (of the paper)'\\
+factual & L0\,\#16288 & 0.38\% & colon after a label ('Fact:', 'Where:')\\
+factual & L2\,\#11374 & 0.06\% & famous surnames (Shakespeare, III)\\
+factual & L18\,\#6932 & 1.57\% & 'city of / suburbs of'; promotes city names (Washington, London)\\
+factual & L21\,\#1823 & 0.01\% & ' William' before a famous surname\\
+factual & L21\,\#807 & 0.07\% & 'of' before a place name\\
+factual & L23\,\#561 & 0.01\% & ' William' before a famous surname\\
+translation & L2\,\#13410 & 0.24\% & the word 'water'\\
+translation & L14\,\#2801 & 0.05\% & the word 'French' (nationality)\\
+\bottomrule\end{tabularx}
+\caption{Hand labels for the most influential Qwen3.5 features in 12 case-study graphs. Density is the fraction of held-out tokens on which the feature fires.}\label{tab:features}
+\end{table}

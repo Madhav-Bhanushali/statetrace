@@ -25,7 +25,9 @@ import numpy as np  # noqa: E402
 from matplotlib.colors import LinearSegmentedColormap  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-RES = ROOT / "results"
+import os  # noqa: E402
+RES = ROOT / os.environ.get("ST_RES", "results")  # e.g. results/np
+Q3 = os.environ.get("ST_Q3", "qwen3")  # baseline folder: qwen3 (public PLTs) or qwen3_matched
 OUT = ROOT / "figures"
 
 THEMES = {
@@ -70,7 +72,7 @@ def _save(fig, name, theme):
 # ----------------------------------------------------------------------------------------------- (a)
 def fig_paths_by_category(t, theme):
     q35 = _rows(RES / "qwen35" / "per_prompt.csv")
-    q3 = _rows(RES / "qwen3" / "per_prompt.csv")
+    q3 = _rows(RES / Q3 / "per_prompt.csv")
     by35, by3 = defaultdict(list), defaultdict(list)
     for r in q35:
         by35[r["category"]].append(r)
@@ -120,7 +122,7 @@ def fig_paths_by_category(t, theme):
 # ----------------------------------------------------------------------------------------------- (b)
 def fig_distance(t, theme):
     d = [r for r in _rows(RES / "qwen35" / "distance_profile.csv")]
-    q3 = _rows(RES / "qwen3" / "per_prompt.csv")
+    q3 = _rows(RES / Q3 / "per_prompt.csv")
     bins = ["1-1", "2-3", "4-7", "8-15", "16-31"]
     labels = ["1", "2–3", "4–7", "8–15", "16–31"]
     x = np.arange(len(bins))
@@ -157,7 +159,7 @@ def fig_distance(t, theme):
 def fig_faithfulness(t, theme):
     r35 = json.load(open(RES / "qwen35" / "faithfulness_real_summary.json"))
     f35 = json.load(open(RES / "qwen35" / "faithfulness_frozen_summary.json"))
-    q3 = json.load(open(RES / "qwen3" / "summary.json"))["faithfulness"]
+    q3 = json.load(open(RES / Q3 / "summary.json"))["faithfulness"]
     bands = ["early", "mid", "late"]
 
     def get35(s):
@@ -205,7 +207,8 @@ def fig_maps(t, theme):
     from matplotlib.patches import Rectangle
 
     top = json.load(open(RES / "qwen35" / "top_head_maps.json"))
-    eif = json.load(open(RES / "qwen35" / "eiffel_heads.json"))
+    ep = RES / "qwen35" / "eiffel_heads.json"
+    eif = json.load(open(ep if ep.exists() else ROOT / "results" / "qwen35" / "eiffel_heads.json"))
     g_best = "L{layer}H{head}".format(**eif["ranking"]["gdn"][0])
     a_best = "L{layer}H{head}".format(**eif["ranking"]["attn"][0])
     cmap = LinearSegmentedColormap.from_list("seq", t["seq"])
@@ -253,7 +256,7 @@ def fig_maps(t, theme):
 # ----------------------------------------------------------------------------------------------- (e)
 def fig_layers(t, theme):
     lm = _rows(RES / "qwen35" / "layer_mass.csv")
-    q3 = _rows(RES / "qwen3" / "per_layer.csv")
+    q3 = _rows(RES / Q3 / "per_layer.csv")
     fig, axes = plt.subplots(2, 1, figsize=(9.0, 5.6), sharey=True)
     ax = axes[0]
     xs = [int(r["layer"]) for r in lm]
@@ -283,6 +286,53 @@ def fig_layers(t, theme):
     _save(fig, "fig_e_layers", theme)
 
 
+
+# ----------------------------------------------------------------------------------------------- (f)
+def fig_long(t, theme):
+    """Needle-sourced influence on long prompts, by family and needle-to-query gap: recurrent vs attention."""
+    sp = ROOT / "results" / "long" / "summary.json"
+    if not sp.exists():
+        return
+    lg = json.load(open(sp))
+    if "qwen35" not in lg:
+        return
+    by = lg["qwen35"]["by"]
+    fams = [("retrieval", "Retrieval"), ("two_hop", "Two-hop"), ("induction", "Induction")]
+    gaps = sorted({int(k.split("/gap")[1]) for k in by if not k.endswith("_all")})
+    fig, axes = plt.subplots(1, len(fams), figsize=(9.6, 3.4), sharey=True)
+    for ax, (fam, title) in zip(axes, fams):
+        rows = [by.get(f"{fam}/gap{g}") for g in gaps]
+        ok = [i for i, r in enumerate(rows) if r]
+        if not ok:
+            continue
+        x = np.array([rows[i]["query_distance"] for i in ok])
+        for key, col, lab in (("needle_gdn_only", t["gdn"], "Qwen3.5 · recurrent-only"),
+                              ("needle_attn_only", t["attn"], "Qwen3.5 · attention-only"),
+                              ("needle_mixed", t["mixed"], "Qwen3.5 · mixed")):
+            ax.plot(x, [rows[i][key] for i in ok], color=col, lw=2, marker="o", ms=5.5,
+                    markeredgecolor=t["surface"], markeredgewidth=1.5, label=lab, zorder=3)
+        for other, ls, lab in (("qwen3_matched", (0, (4, 2.5)), "Qwen3 · attention (matched PLTs)"),):
+            if other in lg:
+                ob = lg[other]["by"]
+                orow = [ob.get(f"{fam}/gap{g}") for g in gaps]
+                ok2 = [i for i, r in enumerate(orow) if r]
+                if ok2:
+                    ax.plot([orow[i]["query_distance"] for i in ok2], [orow[i]["needle_attn_only"] for i in ok2],
+                            color=t["attn"], lw=2, ls=ls, marker="s", ms=5, markeredgecolor=t["surface"],
+                            markeredgewidth=1.5, label=lab, zorder=2)
+        ax.set_title(title, fontsize=10)
+        ax.set_xlabel("tokens between needle and query")
+        ax.yaxis.grid(True)
+        ax.set_axisbelow(True)
+        ax.set_ylim(0, None)
+    axes[0].set_ylabel("needle-sourced share of influence")
+    h1, l1 = axes[0].get_legend_handles_labels()
+    fig.tight_layout(rect=(0, 0, 1, 0.80))
+    fig.legend(h1, l1, ncol=2, loc="lower left", bbox_to_anchor=(0.06, 0.80), fontsize=8.5)
+    fig.suptitle("Where does information from far back in the context travel?", x=0.065, y=0.99, ha="left",
+                 fontsize=11, fontweight="bold", color=t["ink"])
+    _save(fig, "fig_f_long_context", theme)
+
 def main():
     for theme, t in THEMES.items():
         _style(t)
@@ -291,6 +341,7 @@ def main():
         fig_faithfulness(t, theme)
         fig_maps(t, theme)
         fig_layers(t, theme)
+        fig_long(t, theme)
     print("wrote", sorted(p.name for p in OUT.glob("fig_*")))
 
 

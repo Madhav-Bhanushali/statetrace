@@ -1,0 +1,1901 @@
+{
+ "n_prompts": 42,
+ "models": {
+  "qwen35": {
+   "none": {
+    "n_correct": 42,
+    "rows": [
+     {
+      "index": 0,
+      "category": "factual",
+      "top1": " Shakespeare",
+      "p_top1": 0.9860851764678955,
+      "correct": true
+     },
+     {
+      "index": 1,
+      "category": "factual",
+      "top1": " oxygen",
+      "p_top1": 0.9272760152816772,
+      "correct": true
+     },
+     {
+      "index": 2,
+      "category": "factual",
+      "top1": " Paris",
+      "p_top1": 0.46890172362327576,
+      "correct": true
+     },
+     {
+      "index": 3,
+      "category": "factual",
+      "top1": " yen",
+      "p_top1": 0.4459328055381775,
+      "correct": true
+     },
+     {
+      "index": 4,
+      "category": "antonym",
+      "top1": " small",
+      "p_top1": 0.4590721130371094,
+      "correct": true
+     },
+     {
+      "index": 5,
+      "category": "antonym",
+      "top1": " down",
+      "p_top1": 0.5090588331222534,
+      "correct": true
+     },
+     {
+      "index": 6,
+      "category": "antonym",
+      "top1": " slow",
+      "p_top1": 0.4790889620780945,
+      "correct": true
+     },
+     {
+      "index": 7,
+      "category": "antonym",
+      "top1": " night",
+      "p_top1": 0.31324276328086853,
+      "correct": true
+     },
+     {
+      "index": 8,
+      "category": "antonym",
+      "top1": " small",
+      "p_top1": 0.9651153683662415,
+      "correct": true
+     },
+     {
+      "index": 9,
+      "category": "induction",
+      "top1": " Mango",
+      "p_top1": 0.7505150437355042,
+      "correct": true
+     },
+     {
+      "index": 10,
+      "category": "induction",
+      "top1": " ulo",
+      "p_top1": 0.8815618753433228,
+      "correct": true
+     },
+     {
+      "index": 11,
+      "category": "induction",
+      "top1": " cloud",
+      "p_top1": 0.6640397310256958,
+      "correct": true
+     },
+     {
+      "index": 12,
+      "category": "multilingual",
+      "top1": " eau",
+      "p_top1": 0.3357267379760742,
+      "correct": true
+     },
+     {
+      "index": 13,
+      "category": "multilingual",
+      "top1": " casa",
+      "p_top1": 0.6805638074874878,
+      "correct": true
+     },
+     {
+      "index": 14,
+      "category": "multilingual",
+      "top1": " pain",
+      "p_top1": 0.3592526912689209,
+      "correct": true
+     },
+     {
+      "index": 15,
+      "category": "agreement",
+      "top1": " fly",
+      "p_top1": 0.5114595890045166,
+      "correct": true
+     },
+     {
+      "index": 16,
+      "category": "agreement",
+      "top1": " is",
+      "p_top1": 0.39116066694259644,
+      "correct": true
+     },
+     {
+      "index": 17,
+      "category": "completion",
+      "top1": " blue",
+      "p_top1": 0.42119207978248596,
+      "correct": true
+     },
+     {
+      "index": 18,
+      "category": "completion",
+      "top1": " Thursday",
+      "p_top1": 0.706615686416626,
+      "correct": true
+     },
+     {
+      "index": 19,
+      "category": "completion",
+      "top1": " five",
+      "p_top1": 0.8709169030189514,
+      "correct": true
+     },
+     {
+      "index": 20,
+      "category": "completion",
+      "top1": " April",
+      "p_top1": 0.6766080856323242,
+      "correct": true
+     },
+     {
+      "index": 21,
+      "category": "arithmetic",
+      "top1": "4",
+      "p_top1": 0.38617655634880066,
+      "correct": true
+     },
+     {
+      "index": 22,
+      "category": "arithmetic",
+      "top1": "7",
+      "p_top1": 0.5515458583831787,
+      "correct": true
+     },
+     {
+      "index": 23,
+      "category": "arithmetic",
+      "top1": "8",
+      "p_top1": 0.586670458316803,
+      "correct": true
+     },
+     {
+      "index": 24,
+      "category": "arithmetic",
+      "top1": "6",
+      "p_top1": 0.6450045108795166,
+      "correct": true
+     },
+     {
+      "index": 25,
+      "category": "arithmetic",
+      "top1": "3",
+      "p_top1": 0.8127631545066833,
+      "correct": true
+     },
+     {
+      "index": 26,
+      "category": "arithmetic",
+      "top1": "2",
+      "p_top1": 0.43379831314086914,
+      "correct": true
+     },
+     {
+      "index": 27,
+      "category": "arithmetic",
+      "top1": "7",
+      "p_top1": 0.9851657152175903,
+      "correct": true
+     },
+     {
+      "index": 28,
+      "category": "arithmetic",
+      "top1": "1",
+      "p_top1": 0.7798441648483276,
+      "correct": true
+     },
+     {
+      "index": 29,
+      "category": "twohop",
+      "top1": " France",
+      "p_top1": 0.9045223593711853,
+      "correct": true
+     },
+     {
+      "index": 30,
+      "category": "twohop",
+      "top1": " Rome",
+      "p_top1": 0.5367878675460815,
+      "correct": true
+     },
+     {
+      "index": 31,
+      "category": "twohop",
+      "top1": " Yen",
+      "p_top1": 0.6649261116981506,
+      "correct": true
+     },
+     {
+      "index": 32,
+      "category": "twohop",
+      "top1": " Spanish",
+      "p_top1": 0.4527910351753235,
+      "correct": true
+     },
+     {
+      "index": 33,
+      "category": "factual",
+      "top1": " Paris",
+      "p_top1": 0.553543746471405,
+      "correct": true
+     },
+     {
+      "index": 34,
+      "category": "factual",
+      "top1": " Tokyo",
+      "p_top1": 0.5682424306869507,
+      "correct": true
+     },
+     {
+      "index": 35,
+      "category": "antonym",
+      "top1": " cold",
+      "p_top1": 0.6126763820648193,
+      "correct": true
+     },
+     {
+      "index": 36,
+      "category": "antonym",
+      "top1": " sad",
+      "p_top1": 0.9630342721939087,
+      "correct": true
+     },
+     {
+      "index": 37,
+      "category": "antonym",
+      "top1": "cold",
+      "p_top1": 0.5163973569869995,
+      "correct": true
+     },
+     {
+      "index": 38,
+      "category": "antonym",
+      "top1": "sad",
+      "p_top1": 0.6394538879394531,
+      "correct": true
+     },
+     {
+      "index": 39,
+      "category": "multilingual",
+      "top1": " chien",
+      "p_top1": 0.43949130177497864,
+      "correct": true
+     },
+     {
+      "index": 40,
+      "category": "multilingual",
+      "top1": " eau",
+      "p_top1": 0.8831082582473755,
+      "correct": true
+     },
+     {
+      "index": 41,
+      "category": "multilingual",
+      "top1": " chien",
+      "p_top1": 0.7469684481620789,
+      "correct": true
+     }
+    ]
+   },
+   "im_end": {
+    "n_correct": 35,
+    "rows": [
+     {
+      "index": 0,
+      "category": "factual",
+      "top1": " Shakespeare",
+      "p_top1": 0.9940661191940308,
+      "correct": true
+     },
+     {
+      "index": 1,
+      "category": "factual",
+      "top1": " oxygen",
+      "p_top1": 0.8658080101013184,
+      "correct": true
+     },
+     {
+      "index": 2,
+      "category": "factual",
+      "top1": " Paris",
+      "p_top1": 0.5875089764595032,
+      "correct": true
+     },
+     {
+      "index": 3,
+      "category": "factual",
+      "top1": " yen",
+      "p_top1": 0.4748800992965698,
+      "correct": true
+     },
+     {
+      "index": 4,
+      "category": "antonym",
+      "top1": " small",
+      "p_top1": 0.5225439071655273,
+      "correct": true
+     },
+     {
+      "index": 5,
+      "category": "antonym",
+      "top1": " down",
+      "p_top1": 0.7097574472427368,
+      "correct": true
+     },
+     {
+      "index": 6,
+      "category": "antonym",
+      "top1": " slow",
+      "p_top1": 0.6317987442016602,
+      "correct": true
+     },
+     {
+      "index": 7,
+      "category": "antonym",
+      "top1": " night",
+      "p_top1": 0.6629965901374817,
+      "correct": true
+     },
+     {
+      "index": 8,
+      "category": "antonym",
+      "top1": " small",
+      "p_top1": 0.9594888091087341,
+      "correct": true
+     },
+     {
+      "index": 9,
+      "category": "induction",
+      "top1": " Mango",
+      "p_top1": 0.7536947727203369,
+      "correct": true
+     },
+     {
+      "index": 10,
+      "category": "induction",
+      "top1": " ulo",
+      "p_top1": 0.8553841710090637,
+      "correct": true
+     },
+     {
+      "index": 11,
+      "category": "induction",
+      "top1": " cloud",
+      "p_top1": 0.7609614133834839,
+      "correct": true
+     },
+     {
+      "index": 12,
+      "category": "multilingual",
+      "top1": "<|im_end|>",
+      "p_top1": 0.3955737054347992,
+      "correct": false
+     },
+     {
+      "index": 13,
+      "category": "multilingual",
+      "top1": "<|im_end|>",
+      "p_top1": 0.4153687655925751,
+      "correct": false
+     },
+     {
+      "index": 14,
+      "category": "multilingual",
+      "top1": "<|im_end|>",
+      "p_top1": 0.2360193133354187,
+      "correct": false
+     },
+     {
+      "index": 15,
+      "category": "agreement",
+      "top1": " fly",
+      "p_top1": 0.6178767681121826,
+      "correct": true
+     },
+     {
+      "index": 16,
+      "category": "agreement",
+      "top1": " is",
+      "p_top1": 0.3518363833427429,
+      "correct": true
+     },
+     {
+      "index": 17,
+      "category": "completion",
+      "top1": " blue",
+      "p_top1": 0.36024805903434753,
+      "correct": true
+     },
+     {
+      "index": 18,
+      "category": "completion",
+      "top1": " Thursday",
+      "p_top1": 0.8389666676521301,
+      "correct": true
+     },
+     {
+      "index": 19,
+      "category": "completion",
+      "top1": " five",
+      "p_top1": 0.8489711284637451,
+      "correct": true
+     },
+     {
+      "index": 20,
+      "category": "completion",
+      "top1": " April",
+      "p_top1": 0.768559992313385,
+      "correct": true
+     },
+     {
+      "index": 21,
+      "category": "arithmetic",
+      "top1": "4",
+      "p_top1": 0.24425867199897766,
+      "correct": true
+     },
+     {
+      "index": 22,
+      "category": "arithmetic",
+      "top1": "7",
+      "p_top1": 0.5395951867103577,
+      "correct": true
+     },
+     {
+      "index": 23,
+      "category": "arithmetic",
+      "top1": "8",
+      "p_top1": 0.5241113901138306,
+      "correct": true
+     },
+     {
+      "index": 24,
+      "category": "arithmetic",
+      "top1": "1",
+      "p_top1": 0.25011467933654785,
+      "correct": false
+     },
+     {
+      "index": 25,
+      "category": "arithmetic",
+      "top1": "3",
+      "p_top1": 0.8803643584251404,
+      "correct": true
+     },
+     {
+      "index": 26,
+      "category": "arithmetic",
+      "top1": "1",
+      "p_top1": 0.3318960666656494,
+      "correct": false
+     },
+     {
+      "index": 27,
+      "category": "arithmetic",
+      "top1": "7",
+      "p_top1": 0.9921987652778625,
+      "correct": true
+     },
+     {
+      "index": 28,
+      "category": "arithmetic",
+      "top1": "1",
+      "p_top1": 0.6315622925758362,
+      "correct": true
+     },
+     {
+      "index": 29,
+      "category": "twohop",
+      "top1": " France",
+      "p_top1": 0.8748649954795837,
+      "correct": true
+     },
+     {
+      "index": 30,
+      "category": "twohop",
+      "top1": " Rome",
+      "p_top1": 0.4669254422187805,
+      "correct": true
+     },
+     {
+      "index": 31,
+      "category": "twohop",
+      "top1": " Yen",
+      "p_top1": 0.6354974508285522,
+      "correct": true
+     },
+     {
+      "index": 32,
+      "category": "twohop",
+      "top1": "<|im_end|>",
+      "p_top1": 0.3803577125072479,
+      "correct": false
+     },
+     {
+      "index": 33,
+      "category": "factual",
+      "top1": "<|im_end|>",
+      "p_top1": 0.45618587732315063,
+      "correct": false
+     },
+     {
+      "index": 34,
+      "category": "factual",
+      "top1": " Tokyo",
+      "p_top1": 0.3603593707084656,
+      "correct": true
+     },
+     {
+      "index": 35,
+      "category": "antonym",
+      "top1": " cold",
+      "p_top1": 0.6023350358009338,
+      "correct": true
+     },
+     {
+      "index": 36,
+      "category": "antonym",
+      "top1": " sad",
+      "p_top1": 0.9791202545166016,
+      "correct": true
+     },
+     {
+      "index": 37,
+      "category": "antonym",
+      "top1": "cold",
+      "p_top1": 0.7073240280151367,
+      "correct": true
+     },
+     {
+      "index": 38,
+      "category": "antonym",
+      "top1": "sad",
+      "p_top1": 0.8323684930801392,
+      "correct": true
+     },
+     {
+      "index": 39,
+      "category": "multilingual",
+      "top1": " chien",
+      "p_top1": 0.2510839104652405,
+      "correct": true
+     },
+     {
+      "index": 40,
+      "category": "multilingual",
+      "top1": " eau",
+      "p_top1": 0.8131678104400635,
+      "correct": true
+     },
+     {
+      "index": 41,
+      "category": "multilingual",
+      "top1": " chien",
+      "p_top1": 0.7080784440040588,
+      "correct": true
+     }
+    ]
+   },
+   "endoftext": {
+    "n_correct": 22,
+    "rows": [
+     {
+      "index": 0,
+      "category": "factual",
+      "top1": " Shakespeare",
+      "p_top1": 0.6594066619873047,
+      "correct": true
+     },
+     {
+      "index": 1,
+      "category": "factual",
+      "top1": " oxygen",
+      "p_top1": 0.8976098895072937,
+      "correct": true
+     },
+     {
+      "index": 2,
+      "category": "factual",
+      "top1": " the",
+      "p_top1": 0.9313795566558838,
+      "correct": false
+     },
+     {
+      "index": 3,
+      "category": "factual",
+      "top1": " currency",
+      "p_top1": 0.2296314835548401,
+      "correct": false
+     },
+     {
+      "index": 4,
+      "category": "antonym",
+      "top1": " big",
+      "p_top1": 0.5341059565544128,
+      "correct": false
+     },
+     {
+      "index": 5,
+      "category": "antonym",
+      "top1": " down",
+      "p_top1": 0.818845808506012,
+      "correct": true
+     },
+     {
+      "index": 6,
+      "category": "antonym",
+      "top1": " slow",
+      "p_top1": 0.8031172752380371,
+      "correct": true
+     },
+     {
+      "index": 7,
+      "category": "antonym",
+      "top1": " day",
+      "p_top1": 0.6081291437149048,
+      "correct": false
+     },
+     {
+      "index": 8,
+      "category": "antonym",
+      "top1": " down",
+      "p_top1": 0.7194542288780212,
+      "correct": false
+     },
+     {
+      "index": 9,
+      "category": "induction",
+      "top1": " Mango",
+      "p_top1": 0.9630494117736816,
+      "correct": true
+     },
+     {
+      "index": 10,
+      "category": "induction",
+      "top1": " ulo",
+      "p_top1": 0.9515978097915649,
+      "correct": true
+     },
+     {
+      "index": 11,
+      "category": "induction",
+      "top1": " cloud",
+      "p_top1": 0.7322508692741394,
+      "correct": true
+     },
+     {
+      "index": 12,
+      "category": "multilingual",
+      "top1": " water",
+      "p_top1": 0.6544229984283447,
+      "correct": false
+     },
+     {
+      "index": 13,
+      "category": "multilingual",
+      "top1": " house",
+      "p_top1": 0.37673693895339966,
+      "correct": false
+     },
+     {
+      "index": 14,
+      "category": "multilingual",
+      "top1": " bread",
+      "p_top1": 0.4912261366844177,
+      "correct": false
+     },
+     {
+      "index": 15,
+      "category": "agreement",
+      "top1": " fly",
+      "p_top1": 0.15082533657550812,
+      "correct": true
+     },
+     {
+      "index": 16,
+      "category": "agreement",
+      "top1": " is",
+      "p_top1": 0.38872379064559937,
+      "correct": true
+     },
+     {
+      "index": 17,
+      "category": "completion",
+      "top1": " red",
+      "p_top1": 0.43491968512535095,
+      "correct": false
+     },
+     {
+      "index": 18,
+      "category": "completion",
+      "top1": " Thursday",
+      "p_top1": 0.4507371187210083,
+      "correct": true
+     },
+     {
+      "index": 19,
+      "category": "completion",
+      "top1": " five",
+      "p_top1": 0.9745487570762634,
+      "correct": true
+     },
+     {
+      "index": 20,
+      "category": "completion",
+      "top1": " April",
+      "p_top1": 0.6495981216430664,
+      "correct": true
+     },
+     {
+      "index": 21,
+      "category": "arithmetic",
+      "top1": "2",
+      "p_top1": 0.9579979181289673,
+      "correct": false
+     },
+     {
+      "index": 22,
+      "category": "arithmetic",
+      "top1": "5",
+      "p_top1": 0.37304067611694336,
+      "correct": false
+     },
+     {
+      "index": 23,
+      "category": "arithmetic",
+      "top1": "3",
+      "p_top1": 0.5061922073364258,
+      "correct": false
+     },
+     {
+      "index": 24,
+      "category": "arithmetic",
+      "top1": "3",
+      "p_top1": 0.4297719895839691,
+      "correct": false
+     },
+     {
+      "index": 25,
+      "category": "arithmetic",
+      "top1": "=",
+      "p_top1": 0.27122971415519714,
+      "correct": false
+     },
+     {
+      "index": 26,
+      "category": "arithmetic",
+      "top1": "1",
+      "p_top1": 0.9707716703414917,
+      "correct": false
+     },
+     {
+      "index": 27,
+      "category": "arithmetic",
+      "top1": "5",
+      "p_top1": 0.49698707461357117,
+      "correct": false
+     },
+     {
+      "index": 28,
+      "category": "arithmetic",
+      "top1": "1",
+      "p_top1": 0.4642058312892914,
+      "correct": true
+     },
+     {
+      "index": 29,
+      "category": "twohop",
+      "top1": " France",
+      "p_top1": 0.8467251658439636,
+      "correct": true
+     },
+     {
+      "index": 30,
+      "category": "twohop",
+      "top1": " Rome",
+      "p_top1": 0.693802535533905,
+      "correct": true
+     },
+     {
+      "index": 31,
+      "category": "twohop",
+      "top1": " Yen",
+      "p_top1": 0.34408438205718994,
+      "correct": true
+     },
+     {
+      "index": 32,
+      "category": "twohop",
+      "top1": " Spanish",
+      "p_top1": 0.37251517176628113,
+      "correct": true
+     },
+     {
+      "index": 33,
+      "category": "factual",
+      "top1": " Paris",
+      "p_top1": 0.5727256536483765,
+      "correct": true
+     },
+     {
+      "index": 34,
+      "category": "factual",
+      "top1": " Tokyo",
+      "p_top1": 0.43191489577293396,
+      "correct": true
+     },
+     {
+      "index": 35,
+      "category": "antonym",
+      "top1": " cold",
+      "p_top1": 0.7531419992446899,
+      "correct": true
+     },
+     {
+      "index": 36,
+      "category": "antonym",
+      "top1": " small",
+      "p_top1": 0.710210919380188,
+      "correct": false
+     },
+     {
+      "index": 37,
+      "category": "antonym",
+      "top1": "cold",
+      "p_top1": 0.8116209506988525,
+      "correct": true
+     },
+     {
+      "index": 38,
+      "category": "antonym",
+      "top1": "sad",
+      "p_top1": 0.5721073150634766,
+      "correct": true
+     },
+     {
+      "index": 39,
+      "category": "multilingual",
+      "top1": " cat",
+      "p_top1": 0.4694998264312744,
+      "correct": false
+     },
+     {
+      "index": 40,
+      "category": "multilingual",
+      "top1": " water",
+      "p_top1": 0.5301359295845032,
+      "correct": false
+     },
+     {
+      "index": 41,
+      "category": "multilingual",
+      "top1": " dog",
+      "p_top1": 0.20349107682704926,
+      "correct": false
+     }
+    ]
+   }
+  },
+  "qwen3": {
+   "none": {
+    "n_correct": 36,
+    "rows": [
+     {
+      "index": 0,
+      "category": "factual",
+      "top1": " Shakespeare",
+      "p_top1": 0.9983044862747192,
+      "correct": true
+     },
+     {
+      "index": 1,
+      "category": "factual",
+      "top1": " oxygen",
+      "p_top1": 0.9947920441627502,
+      "correct": true
+     },
+     {
+      "index": 2,
+      "category": "factual",
+      "top1": " Paris",
+      "p_top1": 0.9118826985359192,
+      "correct": true
+     },
+     {
+      "index": 3,
+      "category": "factual",
+      "top1": " yen",
+      "p_top1": 0.8918560743331909,
+      "correct": true
+     },
+     {
+      "index": 4,
+      "category": "antonym",
+      "top1": " small",
+      "p_top1": 0.3803516924381256,
+      "correct": true
+     },
+     {
+      "index": 5,
+      "category": "antonym",
+      "top1": " down",
+      "p_top1": 0.6612001657485962,
+      "correct": true
+     },
+     {
+      "index": 6,
+      "category": "antonym",
+      "top1": " slow",
+      "p_top1": 0.3415015935897827,
+      "correct": true
+     },
+     {
+      "index": 7,
+      "category": "antonym",
+      "top1": " the",
+      "p_top1": 0.11545407027006149,
+      "correct": false
+     },
+     {
+      "index": 8,
+      "category": "antonym",
+      "top1": " small",
+      "p_top1": 0.9492723941802979,
+      "correct": true
+     },
+     {
+      "index": 9,
+      "category": "induction",
+      "top1": " Mango",
+      "p_top1": 0.5281533002853394,
+      "correct": true
+     },
+     {
+      "index": 10,
+      "category": "induction",
+      "top1": " ul",
+      "p_top1": 0.8186542987823486,
+      "correct": true
+     },
+     {
+      "index": 11,
+      "category": "induction",
+      "top1": " cloud",
+      "p_top1": 0.6226320266723633,
+      "correct": true
+     },
+     {
+      "index": 12,
+      "category": "multilingual",
+      "top1": " water",
+      "p_top1": 0.1634000688791275,
+      "correct": false
+     },
+     {
+      "index": 13,
+      "category": "multilingual",
+      "top1": " casa",
+      "p_top1": 0.24194654822349548,
+      "correct": true
+     },
+     {
+      "index": 14,
+      "category": "multilingual",
+      "top1": " \"",
+      "p_top1": 0.06436274945735931,
+      "correct": false
+     },
+     {
+      "index": 15,
+      "category": "agreement",
+      "top1": " fly",
+      "p_top1": 0.6471940279006958,
+      "correct": true
+     },
+     {
+      "index": 16,
+      "category": "agreement",
+      "top1": " is",
+      "p_top1": 0.4193934500217438,
+      "correct": true
+     },
+     {
+      "index": 17,
+      "category": "completion",
+      "top1": " blue",
+      "p_top1": 0.9110981225967407,
+      "correct": true
+     },
+     {
+      "index": 18,
+      "category": "completion",
+      "top1": " Thursday",
+      "p_top1": 0.640163004398346,
+      "correct": true
+     },
+     {
+      "index": 19,
+      "category": "completion",
+      "top1": " five",
+      "p_top1": 0.933880627155304,
+      "correct": true
+     },
+     {
+      "index": 20,
+      "category": "completion",
+      "top1": " April",
+      "p_top1": 0.840503454208374,
+      "correct": true
+     },
+     {
+      "index": 21,
+      "category": "arithmetic",
+      "top1": "4",
+      "p_top1": 0.29991796612739563,
+      "correct": true
+     },
+     {
+      "index": 22,
+      "category": "arithmetic",
+      "top1": "7",
+      "p_top1": 0.3224797248840332,
+      "correct": true
+     },
+     {
+      "index": 23,
+      "category": "arithmetic",
+      "top1": "8",
+      "p_top1": 0.5876538753509521,
+      "correct": true
+     },
+     {
+      "index": 24,
+      "category": "arithmetic",
+      "top1": "?\n\n",
+      "p_top1": 0.3464021384716034,
+      "correct": false
+     },
+     {
+      "index": 25,
+      "category": "arithmetic",
+      "top1": "4",
+      "p_top1": 0.46829754114151,
+      "correct": false
+     },
+     {
+      "index": 26,
+      "category": "arithmetic",
+      "top1": "2",
+      "p_top1": 0.7722607254981995,
+      "correct": true
+     },
+     {
+      "index": 27,
+      "category": "arithmetic",
+      "top1": "7",
+      "p_top1": 0.9406781196594238,
+      "correct": true
+     },
+     {
+      "index": 28,
+      "category": "arithmetic",
+      "top1": "1",
+      "p_top1": 0.3776296079158783,
+      "correct": true
+     },
+     {
+      "index": 29,
+      "category": "twohop",
+      "top1": " France",
+      "p_top1": 0.4171997308731079,
+      "correct": true
+     },
+     {
+      "index": 30,
+      "category": "twohop",
+      "top1": " the",
+      "p_top1": 0.15249979496002197,
+      "correct": false
+     },
+     {
+      "index": 31,
+      "category": "twohop",
+      "top1": " Y",
+      "p_top1": 0.58579421043396,
+      "correct": true
+     },
+     {
+      "index": 32,
+      "category": "twohop",
+      "top1": " Spanish",
+      "p_top1": 0.8790913820266724,
+      "correct": true
+     },
+     {
+      "index": 33,
+      "category": "factual",
+      "top1": " Paris",
+      "p_top1": 0.898840606212616,
+      "correct": true
+     },
+     {
+      "index": 34,
+      "category": "factual",
+      "top1": " Tokyo",
+      "p_top1": 0.5879642367362976,
+      "correct": true
+     },
+     {
+      "index": 35,
+      "category": "antonym",
+      "top1": " cold",
+      "p_top1": 0.9477419257164001,
+      "correct": true
+     },
+     {
+      "index": 36,
+      "category": "antonym",
+      "top1": " sad",
+      "p_top1": 0.9323145151138306,
+      "correct": true
+     },
+     {
+      "index": 37,
+      "category": "antonym",
+      "top1": "cold",
+      "p_top1": 0.9202405214309692,
+      "correct": true
+     },
+     {
+      "index": 38,
+      "category": "antonym",
+      "top1": "sad",
+      "p_top1": 0.869316816329956,
+      "correct": true
+     },
+     {
+      "index": 39,
+      "category": "multilingual",
+      "top1": " ch",
+      "p_top1": 0.9251739978790283,
+      "correct": true
+     },
+     {
+      "index": 40,
+      "category": "multilingual",
+      "top1": " e",
+      "p_top1": 0.9409334659576416,
+      "correct": true
+     },
+     {
+      "index": 41,
+      "category": "multilingual",
+      "top1": " ch",
+      "p_top1": 0.7067041397094727,
+      "correct": true
+     }
+    ]
+   },
+   "im_end": {
+    "n_correct": 29,
+    "rows": [
+     {
+      "index": 0,
+      "category": "factual",
+      "top1": " Shakespeare",
+      "p_top1": 0.9975312948226929,
+      "correct": true
+     },
+     {
+      "index": 1,
+      "category": "factual",
+      "top1": " oxygen",
+      "p_top1": 0.9715209007263184,
+      "correct": true
+     },
+     {
+      "index": 2,
+      "category": "factual",
+      "top1": " Paris",
+      "p_top1": 0.9449682831764221,
+      "correct": true
+     },
+     {
+      "index": 3,
+      "category": "factual",
+      "top1": " yen",
+      "p_top1": 0.9206106662750244,
+      "correct": true
+     },
+     {
+      "index": 4,
+      "category": "antonym",
+      "top1": " small",
+      "p_top1": 0.9184946417808533,
+      "correct": true
+     },
+     {
+      "index": 5,
+      "category": "antonym",
+      "top1": " down",
+      "p_top1": 0.8587400913238525,
+      "correct": true
+     },
+     {
+      "index": 6,
+      "category": "antonym",
+      "top1": " slow",
+      "p_top1": 0.9442273378372192,
+      "correct": true
+     },
+     {
+      "index": 7,
+      "category": "antonym",
+      "top1": " night",
+      "p_top1": 0.7424927949905396,
+      "correct": true
+     },
+     {
+      "index": 8,
+      "category": "antonym",
+      "top1": " small",
+      "p_top1": 0.9495378732681274,
+      "correct": true
+     },
+     {
+      "index": 9,
+      "category": "induction",
+      "top1": " Mango",
+      "p_top1": 0.834930419921875,
+      "correct": true
+     },
+     {
+      "index": 10,
+      "category": "induction",
+      "top1": " ul",
+      "p_top1": 0.7435897588729858,
+      "correct": true
+     },
+     {
+      "index": 11,
+      "category": "induction",
+      "top1": " cloud",
+      "p_top1": 0.44372838735580444,
+      "correct": true
+     },
+     {
+      "index": 12,
+      "category": "multilingual",
+      "top1": " water",
+      "p_top1": 0.4536096751689911,
+      "correct": false
+     },
+     {
+      "index": 13,
+      "category": "multilingual",
+      "top1": " house",
+      "p_top1": 0.10648667812347412,
+      "correct": false
+     },
+     {
+      "index": 14,
+      "category": "multilingual",
+      "top1": " bread",
+      "p_top1": 0.29136893153190613,
+      "correct": false
+     },
+     {
+      "index": 15,
+      "category": "agreement",
+      "top1": " fly",
+      "p_top1": 0.664765477180481,
+      "correct": true
+     },
+     {
+      "index": 16,
+      "category": "agreement",
+      "top1": " is",
+      "p_top1": 0.2771191895008087,
+      "correct": true
+     },
+     {
+      "index": 17,
+      "category": "completion",
+      "top1": " blue",
+      "p_top1": 0.9519271850585938,
+      "correct": true
+     },
+     {
+      "index": 18,
+      "category": "completion",
+      "top1": " Thursday",
+      "p_top1": 0.9470961689949036,
+      "correct": true
+     },
+     {
+      "index": 19,
+      "category": "completion",
+      "top1": " five",
+      "p_top1": 0.9352312088012695,
+      "correct": true
+     },
+     {
+      "index": 20,
+      "category": "completion",
+      "top1": " April",
+      "p_top1": 0.8320192098617554,
+      "correct": true
+     },
+     {
+      "index": 21,
+      "category": "arithmetic",
+      "top1": "2",
+      "p_top1": 0.24752280116081238,
+      "correct": false
+     },
+     {
+      "index": 22,
+      "category": "arithmetic",
+      "top1": "?\n\n",
+      "p_top1": 0.10163507610559464,
+      "correct": false
+     },
+     {
+      "index": 23,
+      "category": "arithmetic",
+      "top1": "1",
+      "p_top1": 0.14250226318836212,
+      "correct": false
+     },
+     {
+      "index": 24,
+      "category": "arithmetic",
+      "top1": "1",
+      "p_top1": 0.15487390756607056,
+      "correct": false
+     },
+     {
+      "index": 25,
+      "category": "arithmetic",
+      "top1": "0",
+      "p_top1": 0.16221071779727936,
+      "correct": false
+     },
+     {
+      "index": 26,
+      "category": "arithmetic",
+      "top1": "1",
+      "p_top1": 0.40875622630119324,
+      "correct": false
+     },
+     {
+      "index": 27,
+      "category": "arithmetic",
+      "top1": "7",
+      "p_top1": 0.79978346824646,
+      "correct": true
+     },
+     {
+      "index": 28,
+      "category": "arithmetic",
+      "top1": "7",
+      "p_top1": 0.1728792041540146,
+      "correct": false
+     },
+     {
+      "index": 29,
+      "category": "twohop",
+      "top1": " France",
+      "p_top1": 0.49557265639305115,
+      "correct": true
+     },
+     {
+      "index": 30,
+      "category": "twohop",
+      "top1": " a",
+      "p_top1": 0.20654986798763275,
+      "correct": false
+     },
+     {
+      "index": 31,
+      "category": "twohop",
+      "top1": " yen",
+      "p_top1": 0.5681228041648865,
+      "correct": true
+     },
+     {
+      "index": 32,
+      "category": "twohop",
+      "top1": " Spanish",
+      "p_top1": 0.6538544297218323,
+      "correct": true
+     },
+     {
+      "index": 33,
+      "category": "factual",
+      "top1": " Paris",
+      "p_top1": 0.7052291631698608,
+      "correct": true
+     },
+     {
+      "index": 34,
+      "category": "factual",
+      "top1": " Tokyo",
+      "p_top1": 0.43371516466140747,
+      "correct": true
+     },
+     {
+      "index": 35,
+      "category": "antonym",
+      "top1": " cold",
+      "p_top1": 0.9175976514816284,
+      "correct": true
+     },
+     {
+      "index": 36,
+      "category": "antonym",
+      "top1": " sad",
+      "p_top1": 0.8259912729263306,
+      "correct": true
+     },
+     {
+      "index": 37,
+      "category": "antonym",
+      "top1": "cold",
+      "p_top1": 0.9746817350387573,
+      "correct": true
+     },
+     {
+      "index": 38,
+      "category": "antonym",
+      "top1": "sad",
+      "p_top1": 0.8628643155097961,
+      "correct": true
+     },
+     {
+      "index": 39,
+      "category": "multilingual",
+      "top1": " dog",
+      "p_top1": 0.24509942531585693,
+      "correct": false
+     },
+     {
+      "index": 40,
+      "category": "multilingual",
+      "top1": " water",
+      "p_top1": 0.20332340896129608,
+      "correct": false
+     },
+     {
+      "index": 41,
+      "category": "multilingual",
+      "top1": " ch",
+      "p_top1": 0.5402106642723083,
+      "correct": true
+     }
+    ]
+   },
+   "endoftext": {
+    "n_correct": 31,
+    "rows": [
+     {
+      "index": 0,
+      "category": "factual",
+      "top1": " Shakespeare",
+      "p_top1": 0.9921785593032837,
+      "correct": true
+     },
+     {
+      "index": 1,
+      "category": "factual",
+      "top1": " oxygen",
+      "p_top1": 0.9465785026550293,
+      "correct": true
+     },
+     {
+      "index": 2,
+      "category": "factual",
+      "top1": " Paris",
+      "p_top1": 0.9774936437606812,
+      "correct": true
+     },
+     {
+      "index": 3,
+      "category": "factual",
+      "top1": " yen",
+      "p_top1": 0.8403820395469666,
+      "correct": true
+     },
+     {
+      "index": 4,
+      "category": "antonym",
+      "top1": " small",
+      "p_top1": 0.758891761302948,
+      "correct": true
+     },
+     {
+      "index": 5,
+      "category": "antonym",
+      "top1": " down",
+      "p_top1": 0.8962214589118958,
+      "correct": true
+     },
+     {
+      "index": 6,
+      "category": "antonym",
+      "top1": " slow",
+      "p_top1": 0.9202042818069458,
+      "correct": true
+     },
+     {
+      "index": 7,
+      "category": "antonym",
+      "top1": " night",
+      "p_top1": 0.7958307266235352,
+      "correct": true
+     },
+     {
+      "index": 8,
+      "category": "antonym",
+      "top1": " small",
+      "p_top1": 0.4986679255962372,
+      "correct": true
+     },
+     {
+      "index": 9,
+      "category": "induction",
+      "top1": " Mango",
+      "p_top1": 0.21771319210529327,
+      "correct": true
+     },
+     {
+      "index": 10,
+      "category": "induction",
+      "top1": " ul",
+      "p_top1": 0.7414929866790771,
+      "correct": true
+     },
+     {
+      "index": 11,
+      "category": "induction",
+      "top1": "\n\n",
+      "p_top1": 0.10246005654335022,
+      "correct": false
+     },
+     {
+      "index": 12,
+      "category": "multilingual",
+      "top1": " e",
+      "p_top1": 0.6522902846336365,
+      "correct": true
+     },
+     {
+      "index": 13,
+      "category": "multilingual",
+      "top1": " casa",
+      "p_top1": 0.4827870726585388,
+      "correct": true
+     },
+     {
+      "index": 14,
+      "category": "multilingual",
+      "top1": " pain",
+      "p_top1": 0.2631089389324188,
+      "correct": true
+     },
+     {
+      "index": 15,
+      "category": "agreement",
+      "top1": " fly",
+      "p_top1": 0.6000713109970093,
+      "correct": true
+     },
+     {
+      "index": 16,
+      "category": "agreement",
+      "top1": " is",
+      "p_top1": 0.2992786765098572,
+      "correct": true
+     },
+     {
+      "index": 17,
+      "category": "completion",
+      "top1": " blue",
+      "p_top1": 0.7708293199539185,
+      "correct": true
+     },
+     {
+      "index": 18,
+      "category": "completion",
+      "top1": " Thursday",
+      "p_top1": 0.8556771874427795,
+      "correct": true
+     },
+     {
+      "index": 19,
+      "category": "completion",
+      "top1": " five",
+      "p_top1": 0.9698770046234131,
+      "correct": true
+     },
+     {
+      "index": 20,
+      "category": "completion",
+      "top1": " April",
+      "p_top1": 0.9613798260688782,
+      "correct": true
+     },
+     {
+      "index": 21,
+      "category": "arithmetic",
+      "top1": "2",
+      "p_top1": 0.37151631712913513,
+      "correct": false
+     },
+     {
+      "index": 22,
+      "category": "arithmetic",
+      "top1": "?\n\n",
+      "p_top1": 0.40096157789230347,
+      "correct": false
+     },
+     {
+      "index": 23,
+      "category": "arithmetic",
+      "top1": "1",
+      "p_top1": 0.14443378150463104,
+      "correct": false
+     },
+     {
+      "index": 24,
+      "category": "arithmetic",
+      "top1": "?\n\n",
+      "p_top1": 0.22499607503414154,
+      "correct": false
+     },
+     {
+      "index": 25,
+      "category": "arithmetic",
+      "top1": "0",
+      "p_top1": 0.2739452123641968,
+      "correct": false
+     },
+     {
+      "index": 26,
+      "category": "arithmetic",
+      "top1": "1",
+      "p_top1": 0.4040335714817047,
+      "correct": false
+     },
+     {
+      "index": 27,
+      "category": "arithmetic",
+      "top1": "7",
+      "p_top1": 0.7516646385192871,
+      "correct": true
+     },
+     {
+      "index": 28,
+      "category": "arithmetic",
+      "top1": "?\n\n",
+      "p_top1": 0.45394963026046753,
+      "correct": false
+     },
+     {
+      "index": 29,
+      "category": "twohop",
+      "top1": " the",
+      "p_top1": 0.4547445476055145,
+      "correct": false
+     },
+     {
+      "index": 30,
+      "category": "twohop",
+      "top1": " the",
+      "p_top1": 0.17528341710567474,
+      "correct": false
+     },
+     {
+      "index": 31,
+      "category": "twohop",
+      "top1": " Y",
+      "p_top1": 0.6245768666267395,
+      "correct": true
+     },
+     {
+      "index": 32,
+      "category": "twohop",
+      "top1": " Spanish",
+      "p_top1": 0.9056186676025391,
+      "correct": true
+     },
+     {
+      "index": 33,
+      "category": "factual",
+      "top1": " Paris",
+      "p_top1": 0.741452157497406,
+      "correct": true
+     },
+     {
+      "index": 34,
+      "category": "factual",
+      "top1": " Tokyo",
+      "p_top1": 0.5734023451805115,
+      "correct": true
+     },
+     {
+      "index": 35,
+      "category": "antonym",
+      "top1": " cold",
+      "p_top1": 0.9431318640708923,
+      "correct": true
+     },
+     {
+      "index": 36,
+      "category": "antonym",
+      "top1": " cold",
+      "p_top1": 0.19585289061069489,
+      "correct": false
+     },
+     {
+      "index": 37,
+      "category": "antonym",
+      "top1": "cold",
+      "p_top1": 0.9744052290916443,
+      "correct": true
+     },
+     {
+      "index": 38,
+      "category": "antonym",
+      "top1": "sad",
+      "p_top1": 0.8556516766548157,
+      "correct": true
+     },
+     {
+      "index": 39,
+      "category": "multilingual",
+      "top1": " ch",
+      "p_top1": 0.8742533922195435,
+      "correct": true
+     },
+     {
+      "index": 40,
+      "category": "multilingual",
+      "top1": " e",
+      "p_top1": 0.9236158728599548,
+      "correct": true
+     },
+     {
+      "index": 41,
+      "category": "multilingual",
+      "top1": " ch",
+      "p_top1": 0.8377689123153687,
+      "correct": true
+     }
+    ]
+   }
+  }
+ },
+ "both_correct": {
+  "none": {
+   "n": 36,
+   "indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    26,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+   ]
+  },
+  "im_end": {
+   "n": 27,
+   "indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    27,
+    29,
+    31,
+    34,
+    35,
+    36,
+    37,
+    38,
+    41
+   ]
+  },
+  "endoftext": {
+   "n": 18,
+   "indices": [
+    0,
+    1,
+    5,
+    6,
+    9,
+    10,
+    15,
+    16,
+    18,
+    19,
+    20,
+    31,
+    32,
+    33,
+    34,
+    35,
+    37,
+    38
+   ]
+  }
+ }
+}

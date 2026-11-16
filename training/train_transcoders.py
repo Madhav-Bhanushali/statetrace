@@ -83,6 +83,8 @@ def parse_args():
     p.add_argument("--mem-gb", type=float, default=30.0, help="hard cap on this process's CUDA memory")
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--pilot", action="store_true", help="short run: no checkpoints, one final eval")
+    p.add_argument("--no-resume", action="store_true",
+                   help="do not write resume.pt (optimizer state) at checkpoints: saves disk for large models")
     p.add_argument("--resume", action="store_true")
     return p.parse_args()
 
@@ -621,7 +623,7 @@ def main():
         ckpts = sorted(out.glob("ckpt_*M"))
         for old in ckpts[: -args.keep_ckpts]:
             shutil.rmtree(old)
-        if not args.pilot:
+        if not args.pilot and not getattr(args, "no_resume", False):
             tmp = out / "resume.pt.tmp"
             torch.save(trainer.state(), tmp)
             os.replace(tmp, resume_path)

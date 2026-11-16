@@ -117,6 +117,38 @@ def variant_adjacency(rm, ctx, backend, n_logits_vecs: torch.Tensor, batch_size:
 
 
 @torch.no_grad()
+def variant_adjacency_selected(rm, ctx, backend, n_logits_vecs: torch.Tensor, selected: torch.Tensor,
+                               batch_size: int = 64) -> torch.Tensor:
+    """Like ``variant_adjacency`` but in the layout of a graph that keeps only ``selected`` active features:
+    [selected features, errors (L*T), tokens (T), logits]. Memory is O(N_graph^2) instead of O(n_active^2), so it
+    works for long prompts and for graphs built with max_feature_nodes."""
+    old = rm.backend
+    rm.backend = backend
+    try:
+        eng = AttributionEngine(rm, ctx, batch_size)
+        nf = eng.n_active
+        sel = selected.cpu().long()
+        cols = torch.cat([sel, torch.arange(nf, eng.row_size)])
+        ns, nl = len(sel), n_logits_vecs.shape[0]
+        N = len(cols) + nl
+        out = torch.zeros(N, N)
+        L, T = ctx.n_layers, ctx.n_pos
+        for i in range(0, nl, batch_size):
+            v = n_logits_vecs[i:i + batch_size]
+            r = eng.compute_batch(torch.full((len(v),), L), torch.full((len(v),), T - 1), v)
+            out[N - nl + i:N - nl + i + len(v), :len(cols)] = r[:, cols.to(r.device)].cpu()
+        fl, fp = ctx.feat_layers.cpu(), ctx.feat_pos.cpu()
+        for i in range(0, ns, batch_size):
+            idx = sel[i:i + batch_size]
+            r = eng.compute_batch(fl[idx], fp[idx], ctx.encoder_vecs[idx.to(ctx.encoder_vecs.device)])
+            out[i:i + len(idx), :len(cols)] = r[:, cols.to(r.device)].cpu()
+        del eng
+    finally:
+        rm.backend = old
+    return out
+
+
+@torch.no_grad()
 def exact_path_split(graph, A_gdn: torch.Tensor, A_attn: torch.Tensor, device="cpu", chunk: int = 1 << 21,
                      top_n: int = 25) -> dict:
     """Fractions of total edge influence (circuit-tracer edge influence on the unpruned graph, as analysis_common)

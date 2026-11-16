@@ -8,6 +8,7 @@ the same way for every model. Faithfulness is Spearman(predicted total effect, m
 14-prompt subset, banded by relative depth; "reweighted" pools the per-band Spearman values with a common band mix.
 """
 
+import argparse
 import csv
 import json
 import statistics
@@ -74,14 +75,22 @@ def reweight(f, mix):
 
 
 def main():
-    models = {"qwen35_ours": qwen35(), "qwen3_ours_matched": qwen3_like("qwen3_matched"),
-              "qwen3_mwhanna": qwen3_like("qwen3")}
+    global RES
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--res", default="results", help="results root holding qwen35/, qwen3_matched/, qwen3/")
+    ap.add_argument("--sinks", default="results/qwen35_sinks/summary.json")
+    a = ap.parse_args()
+    RES = ROOT / a.res
+    models = {"qwen35_ours": qwen35()}
+    for key, name in (("qwen3_ours_matched", "qwen3_matched"), ("qwen3_mwhanna", "qwen3")):
+        if (RES / name / "summary.json").exists():
+            models[key] = qwen3_like(name)
     mixes = {f"mix_of_{m}": models[m]["faith"]["real"]["n"] for m in models}
     for m, v in models.items():
         for kind in ("real", "frozen"):
             v["faith"][kind]["reweighted"] = {mx: reweight(v["faith"][kind], n) for mx, n in mixes.items()}
     out = dict(models=models, band_mixes=mixes)
-    sp = RES / "qwen35_sinks" / "summary.json"
+    sp = ROOT / a.sinks
     if sp.exists():
         out["sinks"] = json.load(open(sp))
     json.dump(out, open(RES / "matched_comparison.json", "w"), indent=1)

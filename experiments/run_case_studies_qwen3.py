@@ -115,6 +115,9 @@ def main():
     ap.add_argument("--only", default=None)
     ap.add_argument("--max-gb", type=float, default=15.0)
     ap.add_argument("--transcoders", default=TC, help="HF repo id or local circuit-tracer-format transcoder dir")
+    ap.add_argument("--no-prefix", action="store_true", help="trace the raw prompt (no prepended special token)")
+    ap.add_argument("--faith-all", action="store_true", help="faithfulness on all prompts, not the shared subset")
+    ap.add_argument("--top-k", type=int, default=None, help="ablations per prompt (default: subset file)")
     a = ap.parse_args()
     torch.cuda.set_per_process_memory_fraction(a.max_gb / (torch.cuda.get_device_properties(0).total_memory / 2**30))
 
@@ -130,6 +133,11 @@ def main():
     fsub = json.load(open(ROOT / "experiments" / "faithfulness_subset.json"))
     t0 = time.time()
     rm = ReplacementModel.from_pretrained(MODEL, a.transcoders, dtype=torch.float32)
+    rm.prepend_special = not a.no_prefix
+    if a.faith_all:
+        fsub["indices"] = list(range(len(cases)))
+    if a.top_k is not None:
+        fsub["top_k"] = a.top_k
     print(f"loaded in {time.time() - t0:.1f}s", flush=True)
     ltypes = ac.layer_types_of(rm.model)
 
@@ -188,12 +196,34 @@ def main():
             fr["seconds"] = round(time.time() - tf, 1)
             json.dump(fr, open(out / f"{slug}.faithfulness.json", "w"), indent=1, default=str)
             res["faithfulness"] = {k: fr[k] for k in ("real", "frozen", "n_ablated", "n_pos0_skipped_frozen")}
-        gp = pruned_graph(g, prune_graph, Graph)
+        # memory-light pruning (identical result to statetrace.graph.prune_graph; see qwen35_paths.fast_prune):
+        # the library version sorts the full dense edge matrix and needs >60 GB RAM on the largest graphs
+        import qwen35_paths as QP
+        import statetrace.graph as G
+        try:
+            nm, em, cum = QP.fast_prune(g, SET["node_threshold"], SET["edge_threshold"], device="cuda")
+        except torch.OutOfMemoryError:
+            torch.cuda.empty_cache()
+            nm, em, cum = QP.fast_prune(g, SET["node_threshold"], SET["edge_threshold"], device="cpu")
+        nm, em = nm.cpu(), em.cpu()
+        torch.cuda.empty_cache()
+        keep_feat = nm[:nf].nonzero().flatten()
+        keep = torch.cat([keep_feat, torch.arange(nf, g.adjacency_matrix.shape[0])])
+        gp = Graph(input_string=g.input_string, input_tokens=g.input_tokens, active_features=g.active_features,
+                   adjacency_matrix=(g.adjacency_matrix[keep][:, keep] * em[keep][:, keep]).contiguous(), cfg=g.cfg,
+                   selected_features=g.selected_features[keep_feat], activation_values=g.activation_values,
+                   logit_targets=g.logit_targets, logit_probabilities=g.logit_probabilities,
+                   scan_name=g.scan_name, vocab_size=g.vocab_size)
         gp.to_pt(str(out / f"{slug}.pruned.pt"))
         res["pruned_feature_nodes"] = int(gp.n_features)
         del gp
-        res["graph_files"] = create_graph_files(g, slug, str(out), scan_name=Path(a.transcoders.rstrip("/")).name,
-                                                tokenizer=rm.tokenizer)
+        orig = G.prune_graph
+        G.prune_graph = lambda *_a, **_k: G.PruneResult(nm, em, cum)
+        try:
+            res["graph_files"] = G.create_graph_files(g, slug, str(out), scan_name=Path(a.transcoders.rstrip("/")).name,
+                                                      tokenizer=rm.tokenizer)
+        finally:
+            G.prune_graph = orig
         import gzip, shutil
         with open(out / f"{slug}.json", "rb") as fi, gzip.open(out / f"{slug}.json.gz", "wb") as fo:
             shutil.copyfileobj(fi, fo)
