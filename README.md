@@ -13,7 +13,7 @@
   <img alt="Left: share of a far-back sentence's influence carried on recurrent and attention paths. Right: whether the model still answers correctly after each route is cut." src="figures/fig_g_route_cuts_light.png">
 </picture>
 
-**The surprise.** In Qwen3.5, the circuit graphs say information from far back in the context travels more through the recurrent layers than through attention. But block those layers and the model still answers every prompt. Block the six attention layers and it fails at exact recall every time. What a graph shows and what a model needs are different things, and this holds at two model sizes.
+**The surprise.** In Qwen3.5, the circuit graphs say information from far back in the context travels more through the recurrent layers than through attention. But block those layers and the model still answers 98% of 660 test prompts. Block the six attention layers and it fails at exact recall every time. What a graph shows and what a model needs are different things, and this holds at two model sizes.
 
 ## What this is
 
@@ -26,16 +26,16 @@
 1. **The hybrid moves more computation between token positions** than the pure-attention model: 50% of edge influence against 39%. Most of it travels on recurrent paths.
 2. **In the graphs, the two layer types specialise.** Copying (induction) runs through attention heads; two-hop recall runs mostly through the recurrent state.
 3. **Recurrent influence fades with distance; attention does not.** Over 100–370 token contexts, the recurrent share of influence from a far-back sentence falls as the gap grows, while the attention share stays flat.
-4. **What the graphs show is not what the model needs.** When we cut each route in the real model, exact recall depends on the six attention layers. The recurrent route is a backup.
+4. **What the graphs show is not what the model needs.** When we cut each route in the real model, exact recall depends on the attention layers, and on two of the six in particular: layer 15 does the copying, layer 19 the retrieval. The recurrent route is a backup.
 5. **All of this holds at two model sizes**, Qwen3.5-0.8B and Qwen3.5-2B.
 
 The causal test behind finding 4. A far-back "needle" sentence holds the answer; we block it from travelling through one layer type and check whether the model still answers correctly.
 
 | Answer still correct after cutting… | the recurrent route | the attention route | both |
 |---|---|---|---|
-| Retrieval (24 prompts) | 100% | 0% | 0% |
-| Copying / induction (15) | 100% | 0% | 0% |
-| Two-hop (18) | 100% | 78% | 17% |
+| Retrieval (240 prompts) | 95% | 0% | 0% |
+| Copying / induction (240) | 100% | 0% | 0% |
+| Two-hop (180) | 98% | 83% | 24% |
 
 ## Quickstart
 
@@ -105,7 +105,7 @@ tests/            exactness, linearity, agreement with circuit-tracer
 ## Limitations
 
 - **One architecture family.** Qwen3.5 at two sizes. Other recurrent layers (Mamba-2, Kimi Delta Attention) need their own linearisation.
-- **Small, hand-built prompt sets.** 42 short prompts and 57 long ones.
+- **Template prompts.** 42 short and 42 long hand-built prompts for the graphs, and 660 generated from three templates for the causal test.
 - **Graphs show influence, not necessity.** As finding 4 shows, a route can carry a large share of influence and still be dispensable.
 - **Per-layer transcoders.** The 2B dictionaries are the same size as the 0.8B ones and reconstruct less well.
 

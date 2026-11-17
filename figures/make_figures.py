@@ -340,6 +340,9 @@ def fig_route(t, theme):
         return
     by = json.load(open(sp)).get("qwen35", {}).get("by", {})
     ra = json.load(open(rp))["summary"]["by"]
+    lp = ROOT / "results" / "route_ablation" / "large_qwen35.json"
+    if lp.exists():                                   # larger generated prompt set (same cuts)
+        ra = json.load(open(lp))["summary"]["by"]
     fams = [("retrieval", "Retrieval"), ("induction", "Copying"), ("two_hop", "Two-hop")]
     if any(f"{f}/gap_all" not in by or f"{f}/gap_all" not in ra for f, _ in fams):
         return

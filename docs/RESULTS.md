@@ -42,6 +42,33 @@ All numbers are means over prompts and come from [results/np](../results/np).
 | Induction (15) | −0.02 / 100% | −10.41 / 0% | −11.30 / 0% | −0.00 |
 | Two-hop (18) | −0.44 / 100% | −1.07 / 78% | −3.34 / 17% | +0.00 |
 
+**Larger generated set (660 prompts per model).** Same three templates with 40 secret words, 30 person–city–country triples and 40 random nonsense codes, three gaps, two filler offsets ([experiments/route_ablation_large.py](../experiments/route_ablation_large.py)).
+
+| Δ log p(answer), nats / answer still top-1 | cut recurrent | cut attention | cut both | control |
+|---|---|---|---|---|
+| 0.8B · Retrieval (240) | −0.13 / 95% | −10.29 / 0% | −12.89 / 0% | +0.02 |
+| 0.8B · Induction (240) | −0.01 / 100% | −8.89 / 0% | −9.59 / 0% | −0.00 |
+| 0.8B · Two-hop (180) | −0.37 / 98% | −0.99 / 83% | −2.85 / 24% | +0.04 |
+| 2B · Retrieval (240) | −0.26 / 98% | −8.78 / 0% | −11.63 / 0% | +0.01 |
+| 2B · Induction (240) | −0.02 / 100% | −8.79 / 0% | −9.31 / 0% | −0.00 |
+| 2B · Two-hop (179) | −0.08 / 100% | −1.08 / 81% | −2.66 / 32% | +0.05 |
+
+Over all 660 prompts on the 0.8B: cutting the recurrent route costs 0.15 nats (95% interval 0.13 to 0.17), cutting attention 7.24 (6.91 to 7.58).
+
+**Which attention layers.** Δ log p when the needle is cut out of every attention layer except one. Values near zero mean that layer alone suffices.
+
+| | all cut | L3 | L7 | L11 | L15 | L19 | L23 |
+|---|---|---|---|---|---|---|---|
+| 0.8B · Retrieval | −10.29 | −10.83 | −9.61 | −9.69 | −7.28 | **−4.13** | −8.73 |
+| 0.8B · Induction | −8.89 | −8.78 | −8.49 | −8.47 | **−2.57** | −6.63 | −7.17 |
+| 0.8B · Two-hop | −0.99 | −0.81 | −0.90 | −0.81 | −0.62 | **+0.19** | −1.27 |
+| 2B · Retrieval | −8.78 | −8.30 | −7.64 | −7.33 | −5.29 | **−2.37** | −5.04 |
+| 2B · Induction | −8.79 | −8.64 | −8.66 | −7.73 | **−2.99** | −5.58 | −6.87 |
+| 2B · Two-hop | −1.08 | −0.87 | −0.81 | −0.57 | −0.51 | **+0.09** | −1.07 |
+
+- Layer 15 does the copying and layer 19 the retrieval and two-hop recall, at both sizes.
+- No single part is necessary on its own: the worst single GDN layer costs 0.13 nats, and the most important single head (L19 H1, retrieval) costs 0.74.
+
 - On two-hop prompts the routes back each other up: either alone mostly suffices, and only cutting both breaks most answers.
 - Recurrent paths carry about half of the needle's *attributed* influence, but the network does not *depend* on them while attention is available. They matter once attention is gone: cutting both routes costs 2.7 nats more than cutting attention alone on retrieval, and 2.3 nats more on two-hop.
 - Attribution and necessity diverge whenever computation is redundant, and hybrids are a natural case of it. Read attribution graphs of hybrids as "where influence flows", not "what is required".

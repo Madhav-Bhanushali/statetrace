@@ -322,6 +322,43 @@ def main():
         put("p.diff.cross_ci", f"$[{lo:.1f},\\,{hi:.1f}]$", str)
         put("p.diff.n", str(len(common)), str)
 
+    # --- large causal test and layer/head localisation ---------------------------------------------------------
+    for tag, path in (("rl", "results/route_ablation/large_qwen35.json"), ("rl2", "results/route_ablation/large_qwen35_2b.json")):
+        d = load(path)
+        if not d:
+            continue
+        sm = d["summary"]
+        nat = lambda x: f"${x:+.2f}$"  # noqa: E731
+        put(f"{tag}.n_generated", str(sm["n_generated"]), str)
+        for fam, k in (("retrieval", "ret"), ("two_hop", "two"), ("induction", "ind"), ("_all", "all")):
+            v = sm["by"].get(f"{fam}/gap_all")
+            if not v:
+                continue
+            put(f"{tag}.{k}.n", str(v["n"]), str)
+            for r in ("gdn", "attn", "both", "ctrl_both"):
+                put(f"{tag}.{k}.{r}", v[f"dlogp_{r}"], nat)
+            for r in ("gdn", "attn", "both"):
+                lo, hi = v[f"dlogp_{r}_ci"]
+                put(f"{tag}.{k}.{r}_ci", f"$[{lo:+.2f},\\,{hi:+.2f}]$", str)
+                put(f"{tag}.{k}.{r}_top1", v[f"{r}_top1"], pct)
+            for L in sm["attn_layers"]:
+                put(f"{tag}.{k}.keep{L}", v["keep"][str(L)]["dlogp"], nat)
+                put(f"{tag}.{k}.keep{L}_top1", v["keep"][str(L)]["top1"], pct)
+                put(f"{tag}.{k}.only{L}", v["only"][str(L)]["dlogp"], nat)
+                put(f"{tag}.{k}.only{L}_top1", v["only"][str(L)]["top1"], pct)
+            go = min((v["only"][i]["dlogp"], i) for i in v["only"] if int(i) not in sm["attn_layers"])
+            put(f"{tag}.{k}.worst_gdn_only", go[0], nat)
+            if "head" in v:
+                hb = min(v["head"].items(), key=lambda kv: kv[1]["dlogp"])
+                put(f"{tag}.{k}.head", "L" + hb[0].replace(".", " H"), str)
+                put(f"{tag}.{k}.head_d", hb[1]["dlogp"], nat)
+                put(f"{tag}.{k}.head_n", str(v["head_n"]), str)
+        for g in (1, 6):
+            v = sm["by"].get(f"_all/gap{g}")
+            if v:
+                put(f"{tag}.gap{g}.gdn", v["dlogp_gdn"], nat)
+                put(f"{tag}.gap{g}.attn", v["dlogp_attn"], nat)
+
     out = ROOT / a.out
     out.parent.mkdir(parents=True, exist_ok=True)
     with open(out, "w") as f:

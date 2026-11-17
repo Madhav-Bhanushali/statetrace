@@ -22,3 +22,7 @@ paper/*.out
 paper/*.toc
 paper/*.synctex.gz
 paper/build.log
+
+# private launch material (not published)
+launch/
+demo_graphs/
