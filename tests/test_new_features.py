@@ -3,7 +3,7 @@
   1. ReplacementModel.prepend_special (statetrace.replacement.ReplacementModel.ensure_tokenized)
   2. experiments/qwen35_paths.py: variant_adjacency_selected + PathMaskBackend
   3. experiments/sink_paths.py: sink_path_split (synthetic graph, CPU)
-  4. scripts/queue.py: done / killed / failed job states (subprocess, CPU)
+  4. scripts/job_queue.py: done / killed / failed job states (subprocess, CPU)
 
 Tests 1-2 use Qwen/Qwen3.5-0.8B (fp32, GPU) with the trained transcoders in runs/transcoders/qwen35_plt16k_k48/
 ckpt_000399M (read only) when they exist and fit in the GPU budget, otherwise with the random toy transcoders of
@@ -313,7 +313,7 @@ def test_queue_states(queue_name, tmp_path):
     jp = tmp_path / "jobs.json"
     jp.write_text(json.dumps(jobs))
     env = dict(os.environ, QUEUE_NAME=queue_name)
-    proc = subprocess.run([sys.executable, str(ROOT / "scripts" / "queue.py"), str(jp)], cwd=ROOT, env=env,
+    proc = subprocess.run([sys.executable, str(ROOT / "scripts" / "job_queue.py"), str(jp)], cwd=ROOT, env=env,
                           capture_output=True, text=True, timeout=240)
     assert proc.returncode == 0, proc.stdout + proc.stderr
     qdir = ROOT / "runs" / queue_name

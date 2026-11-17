@@ -1,6 +1,6 @@
 """Sequential GPU job queue with a resource watcher, for a shared server.
 
-    nohup python scripts/queue.py runs/queue/jobs.json > runs/queue/queue.log 2>&1 &
+    nohup python scripts/job_queue.py runs/queue/jobs.json > runs/queue/queue.log 2>&1 &
 
 jobs.json is a list of {"name", "cmd", "needs": [paths that must exist first], "gpu_gb": free VRAM required to
 start, "max_rss_gb": kill the job's own process tree above this RSS, "timeout_min"}. Jobs run one at a time in

@@ -34,7 +34,8 @@ def check_checkpoint(ckpt: Path) -> list[Path]:
         sys.exit(f"missing {cfg_path}")
     cfg = yaml.safe_load(cfg_path.read_text())
     problems = []
-    if cfg.get("model_name") != "Qwen/Qwen3.5-0.8B":
+    widths = {"Qwen/Qwen3.5-0.8B": 1024, "Qwen/Qwen3.5-2B": 2048}
+    if cfg.get("model_name") not in widths:
         problems.append(f"config model_name is {cfg.get('model_name')!r}")
     if (cfg.get("feature_input_hook"), cfg.get("feature_output_hook")) != ("mlp.hook_in", "mlp.hook_out"):
         problems.append("unexpected hooks in config.yaml")
@@ -48,7 +49,8 @@ def check_checkpoint(ckpt: Path) -> list[Path]:
 
     from safetensors import safe_open
 
-    want = {"W_enc": (16384, 1024), "W_dec": (16384, 1024), "b_enc": (16384,), "b_dec": (1024,),
+    d = widths[cfg["model_name"]]
+    want = {"W_enc": (16384, d), "W_dec": (16384, d), "b_enc": (16384,), "b_dec": (d,),
             "activation_function.threshold": (16384,)}
     with safe_open(str(layers[0]), "pt") as f:
         shapes = {k: tuple(f.get_slice(k).get_shape()) for k in f.keys()}

@@ -16,4 +16,4 @@ All steps run on one H200.
 | Aggregate | `python experiments/qwen35_aggregate.py --run runs/np/qwen35 --results results/np/qwen35`, `python experiments/summarize_qwen3.py ...`, `python experiments/matched_comparison.py --res results/np` |
 | Figures and paper | `ST_RES=results/np ST_Q3=qwen3_matched python figures/make_figures.py`; `python scripts/make_paper_numbers.py`; `python scripts/make_paper_tables.py`; `cd paper && pdflatex main && bibtex main && pdflatex main && pdflatex main` |
 
-Long GPU jobs can be run through `scripts/queue.py` (sequential queue with a RAM and time watcher).
+Long GPU jobs can be run through `scripts/job_queue.py` (sequential queue with a RAM and time watcher).
