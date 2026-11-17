@@ -48,8 +48,8 @@ def qwen3_like(name):
         n_answer_rank0=s.get("n_answer_rank0"), faith=faith)
 
 
-def qwen35():
-    d = RES / "qwen35"
+def qwen35(name="qwen35"):
+    d = RES / name
     rs = rows(d / "per_prompt.csv")
     dist = {r["distance"]: sum(float(r[k]) for k in ("gdn_only", "attn_only", "mixed"))
             for r in rows(d / "distance_profile.csv") if r["subset"] == "all"}
@@ -60,7 +60,7 @@ def qwen35():
         faith[kind] = dict(pooled=fk["pooled"]["total"]["spearman"], **{b: bd[b]["total"]["spearman"] for b in BANDS},
                            n={b: bd[b]["n"] for b in BANDS})
     return dict(
-        label="ours (qwen35_plt16k_k48, ckpt_000399M)",
+        label=f"ours ({name})",
         replacement=mean(rs, "replacement_score"), completeness=mean(rs, "completeness_score"),
         error_mass=mean(rs, "error_mass"), cross_position=mean(rs, "cross_position"),
         distance={k: dist.get(k) for k in DIST},
@@ -82,10 +82,12 @@ def main():
     a = ap.parse_args()
     RES = ROOT / a.res
     models = {"qwen35_ours": qwen35()}
+    if (RES / "qwen35_2b" / "summary.json").exists():
+        models["qwen35_2b_ours"] = qwen35("qwen35_2b")
     for key, name in (("qwen3_ours_matched", "qwen3_matched"), ("qwen3_mwhanna", "qwen3")):
         if (RES / name / "summary.json").exists():
             models[key] = qwen3_like(name)
-    mixes = {f"mix_of_{m}": models[m]["faith"]["real"]["n"] for m in models}
+    mixes = {f"mix_of_{m}": models[m]["faith"]["real"]["n"] for m in models if m != "qwen35_2b_ours"}
     for m, v in models.items():
         for kind in ("real", "frozen"):
             v["faith"][kind]["reweighted"] = {mx: reweight(v["faith"][kind], n) for mx, n in mixes.items()}

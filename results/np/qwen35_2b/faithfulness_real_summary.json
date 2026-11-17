@@ -1,0 +1,1137 @@
+{
+ "per_prompt": [
+  {
+   "direct": {
+    "spearman": 0.3172789319732994,
+    "pearson": 0.42525677078819063,
+    "sign": 0.6
+   },
+   "total": {
+    "spearman": 0.21267981699542493,
+    "pearson": 0.2647664689553158,
+    "sign": 0.575
+   },
+   "spearman_total_vs_demeaned": 0.21267981699542493,
+   "spearman_direct_vs_demeaned": 0.3172789319732994,
+   "sign_total_vs_demeaned": 0.575,
+   "spearman_total_vs_logprob": 0.25956048901222534,
+   "index": 0,
+   "category": "factual",
+   "input": "The author of Romeo and Juliet is William",
+   "n_ablated": 200,
+   "n_last_pos": 134,
+   "n_tokens": 8
+  },
+  {
+   "direct": {
+    "spearman": 0.26072001800045,
+    "pearson": 0.5904123251883667,
+    "sign": 0.575
+   },
+   "total": {
+    "spearman": 0.10404410110252757,
+    "pearson": 0.307247789728505,
+    "sign": 0.605
+   },
+   "spearman_total_vs_demeaned": 0.10404410110252757,
+   "spearman_direct_vs_demeaned": 0.26072001800045,
+   "sign_total_vs_demeaned": 0.605,
+   "spearman_total_vs_logprob": 0.11620790519762995,
+   "index": 1,
+   "category": "factual",
+   "input": "Water is made of hydrogen and",
+   "n_ablated": 200,
+   "n_last_pos": 89,
+   "n_tokens": 6
+  },
+  {
+   "direct": {
+    "spearman": 0.525790144753619,
+    "pearson": 0.7511438971452749,
+    "sign": 0.69
+   },
+   "total": {
+    "spearman": 0.4799654991374785,
+    "pearson": 0.7115254276714077,
+    "sign": 0.695
+   },
+   "spearman_total_vs_demeaned": 0.4799654991374785,
+   "spearman_direct_vs_demeaned": 0.525790144753619,
+   "sign_total_vs_demeaned": 0.695,
+   "spearman_total_vs_logprob": 0.4873621840546014,
+   "index": 2,
+   "category": "factual",
+   "input": "The Eiffel Tower is located in the city of",
+   "n_ablated": 200,
+   "n_last_pos": 111,
+   "n_tokens": 10
+  },
+  {
+   "direct": {
+    "spearman": 0.3620295507387685,
+    "pearson": 0.3255515013573818,
+    "sign": 0.605
+   },
+   "total": {
+    "spearman": 0.24103352583814597,
+    "pearson": 0.2129405486876206,
+    "sign": 0.595
+   },
+   "spearman_total_vs_demeaned": 0.24103352583814597,
+   "spearman_direct_vs_demeaned": 0.3620295507387685,
+   "sign_total_vs_demeaned": 0.595,
+   "spearman_total_vs_logprob": 0.18207605190129755,
+   "index": 3,
+   "category": "factual",
+   "input": "The currency of Japan is the",
+   "n_ablated": 200,
+   "n_last_pos": 116,
+   "n_tokens": 6
+  },
+  {
+   "direct": {
+    "spearman": 0.34899722493062335,
+    "pearson": 0.2948639811190703,
+    "sign": 0.64
+   },
+   "total": {
+    "spearman": 0.3588599714992875,
+    "pearson": 0.28127024384571453,
+    "sign": 0.655
+   },
+   "spearman_total_vs_demeaned": 0.3588599714992875,
+   "spearman_direct_vs_demeaned": 0.34899722493062335,
+   "sign_total_vs_demeaned": 0.655,
+   "spearman_total_vs_logprob": 0.33217280432010804,
+   "index": 4,
+   "category": "antonym",
+   "input": "The opposite of big is",
+   "n_ablated": 200,
+   "n_last_pos": 119,
+   "n_tokens": 5
+  },
+  {
+   "direct": {
+    "spearman": 0.1874146853671342,
+    "pearson": 0.46166026925855713,
+    "sign": 0.58
+   },
+   "total": {
+    "spearman": 0.08327608190204756,
+    "pearson": 0.3743113698426008,
+    "sign": 0.555
+   },
+   "spearman_total_vs_demeaned": 0.08327608190204756,
+   "spearman_direct_vs_demeaned": 0.1874146853671342,
+   "sign_total_vs_demeaned": 0.555,
+   "spearman_total_vs_logprob": 0.06627765694142355,
+   "index": 5,
+   "category": "antonym",
+   "input": "The opposite of up is",
+   "n_ablated": 200,
+   "n_last_pos": 89,
+   "n_tokens": 5
+  },
+  {
+   "direct": {
+    "spearman": 0.1743223580589515,
+    "pearson": 0.6812092790566289,
+    "sign": 0.545
+   },
+   "total": {
+    "spearman": 0.14651166279156982,
+    "pearson": 0.530811841957517,
+    "sign": 0.555
+   },
+   "spearman_total_vs_demeaned": 0.14651166279156982,
+   "spearman_direct_vs_demeaned": 0.1743223580589515,
+   "sign_total_vs_demeaned": 0.555,
+   "spearman_total_vs_logprob": 0.1745878646966174,
+   "index": 6,
+   "category": "antonym",
+   "input": "The opposite of fast is",
+   "n_ablated": 200,
+   "n_last_pos": 89,
+   "n_tokens": 5
+  },
+  {
+   "direct": {
+    "spearman": 0.10578114452861322,
+    "pearson": 0.47050444848808537,
+    "sign": 0.605
+   },
+   "total": {
+    "spearman": 0.14771769294232356,
+    "pearson": 0.37578288430131174,
+    "sign": 0.61
+   },
+   "spearman_total_vs_demeaned": 0.14771769294232356,
+   "spearman_direct_vs_demeaned": 0.10578114452861322,
+   "sign_total_vs_demeaned": 0.61,
+   "spearman_total_vs_logprob": 0.2564194104852622,
+   "index": 7,
+   "category": "antonym",
+   "input": "The opposite of day is",
+   "n_ablated": 200,
+   "n_last_pos": 99,
+   "n_tokens": 5
+  },
+  {
+   "direct": {
+    "spearman": 0.3802715067876697,
+    "pearson": 0.48578143602496077,
+    "sign": 0.6180904522613065
+   },
+   "total": {
+    "spearman": 0.3078076951923799,
+    "pearson": 0.3190454677892955,
+    "sign": 0.6733668341708543
+   },
+   "spearman_total_vs_demeaned": 0.3078076951923799,
+   "spearman_direct_vs_demeaned": 0.3802715067876697,
+   "sign_total_vs_demeaned": 0.6733668341708543,
+   "spearman_total_vs_logprob": 0.3177724443111078,
+   "index": 8,
+   "category": "antonym",
+   "input": "hot -> cold, up -> down, big ->",
+   "n_ablated": 200,
+   "n_last_pos": 85,
+   "n_tokens": 10
+  },
+  {
+   "direct": {
+    "spearman": 0.3980259506487663,
+    "pearson": 0.5583996969267809,
+    "sign": 0.58
+   },
+   "total": {
+    "spearman": 0.2591344783619591,
+    "pearson": 0.45613186388889126,
+    "sign": 0.615
+   },
+   "spearman_total_vs_demeaned": 0.2591344783619591,
+   "spearman_direct_vs_demeaned": 0.3980259506487663,
+   "sign_total_vs_demeaned": 0.615,
+   "spearman_total_vs_logprob": 0.21246081152028803,
+   "index": 9,
+   "category": "induction",
+   "input": "Alpha Bravo Kilo Delta Mango Alpha Bravo Kilo Delta",
+   "n_ablated": 200,
+   "n_last_pos": 71,
+   "n_tokens": 11
+  },
+  {
+   "direct": {
+    "spearman": 0.19028125703142582,
+    "pearson": 0.2762232297721528,
+    "sign": 0.605
+   },
+   "total": {
+    "spearman": 0.255438385959649,
+    "pearson": 0.3426843912821086,
+    "sign": 0.65
+   },
+   "spearman_total_vs_demeaned": 0.255438385959649,
+   "spearman_direct_vs_demeaned": 0.19028125703142582,
+   "sign_total_vs_demeaned": 0.65,
+   "spearman_total_vs_logprob": 0.2704417610440261,
+   "index": 10,
+   "category": "induction",
+   "input": "blorp fenk dax ulo blorp fenk dax",
+   "n_ablated": 200,
+   "n_last_pos": 62,
+   "n_tokens": 11
+  },
+  {
+   "direct": {
+    "spearman": 0.33481287032175805,
+    "pearson": 0.5677621185222036,
+    "sign": 0.57
+   },
+   "total": {
+    "spearman": 0.2395514887872197,
+    "pearson": 0.5745463516112809,
+    "sign": 0.59
+   },
+   "spearman_total_vs_demeaned": 0.2395514887872197,
+   "spearman_direct_vs_demeaned": 0.33481287032175805,
+   "sign_total_vs_demeaned": 0.59,
+   "spearman_total_vs_logprob": 0.1925313132828321,
+   "index": 11,
+   "category": "induction",
+   "input": "red tree jump cloud red tree jump",
+   "n_ablated": 200,
+   "n_last_pos": 70,
+   "n_tokens": 7
+  },
+  {
+   "direct": {
+    "spearman": 0.29670591764794124,
+    "pearson": 0.3989783899281281,
+    "sign": 0.625
+   },
+   "total": {
+    "spearman": 0.14124353108827725,
+    "pearson": 0.2470726521240705,
+    "sign": 0.605
+   },
+   "spearman_total_vs_demeaned": 0.14124353108827725,
+   "spearman_direct_vs_demeaned": 0.29670591764794124,
+   "sign_total_vs_demeaned": 0.605,
+   "spearman_total_vs_logprob": 0.11218780469511738,
+   "index": 12,
+   "category": "multilingual",
+   "input": "English: water. French:",
+   "n_ablated": 200,
+   "n_last_pos": 101,
+   "n_tokens": 6
+  },
+  {
+   "direct": {
+    "spearman": 0.4740493512337809,
+    "pearson": 0.7388530916207592,
+    "sign": 0.66
+   },
+   "total": {
+    "spearman": 0.37704792619815497,
+    "pearson": 0.5316799642802598,
+    "sign": 0.655
+   },
+   "spearman_total_vs_demeaned": 0.37704792619815497,
+   "spearman_direct_vs_demeaned": 0.4740493512337809,
+   "sign_total_vs_demeaned": 0.655,
+   "spearman_total_vs_logprob": 0.3586124653116328,
+   "index": 13,
+   "category": "multilingual",
+   "input": "English: house. Spanish:",
+   "n_ablated": 200,
+   "n_last_pos": 97,
+   "n_tokens": 6
+  },
+  {
+   "direct": {
+    "spearman": 0.464561614040351,
+    "pearson": 0.7083553303182286,
+    "sign": 0.66
+   },
+   "total": {
+    "spearman": 0.36871671791794797,
+    "pearson": 0.4251196621670798,
+    "sign": 0.65
+   },
+   "spearman_total_vs_demeaned": 0.36871671791794797,
+   "spearman_direct_vs_demeaned": 0.464561614040351,
+   "sign_total_vs_demeaned": 0.65,
+   "spearman_total_vs_logprob": 0.3211250281257032,
+   "index": 14,
+   "category": "multilingual",
+   "input": "English: bread. French:",
+   "n_ablated": 200,
+   "n_last_pos": 110,
+   "n_tokens": 6
+  },
+  {
+   "direct": {
+    "spearman": 0.32126303157578945,
+    "pearson": 0.667703014531151,
+    "sign": 0.615
+   },
+   "total": {
+    "spearman": 0.24538963474086856,
+    "pearson": 0.43614068470828626,
+    "sign": 0.645
+   },
+   "spearman_total_vs_demeaned": 0.24538963474086856,
+   "spearman_direct_vs_demeaned": 0.32126303157578945,
+   "sign_total_vs_demeaned": 0.645,
+   "spearman_total_vs_logprob": 0.22130653266331662,
+   "index": 15,
+   "category": "agreement",
+   "input": "The bird flies and the birds",
+   "n_ablated": 200,
+   "n_last_pos": 136,
+   "n_tokens": 6
+  },
+  {
+   "direct": {
+    "spearman": 0.22690167254181356,
+    "pearson": 0.8074317979934559,
+    "sign": 0.57
+   },
+   "total": {
+    "spearman": 0.21014025350633772,
+    "pearson": 0.5666390853718002,
+    "sign": 0.595
+   },
+   "spearman_total_vs_demeaned": 0.21014025350633772,
+   "spearman_direct_vs_demeaned": 0.22690167254181356,
+   "sign_total_vs_demeaned": 0.595,
+   "spearman_total_vs_logprob": 0.1802865071626791,
+   "index": 16,
+   "category": "agreement",
+   "input": "The price of the apples",
+   "n_ablated": 200,
+   "n_last_pos": 148,
+   "n_tokens": 5
+  },
+  {
+   "direct": {
+    "spearman": 0.2846546163654092,
+    "pearson": 0.3150243040045136,
+    "sign": 0.58
+   },
+   "total": {
+    "spearman": 0.12367809195229881,
+    "pearson": 0.2003844179667904,
+    "sign": 0.56
+   },
+   "spearman_total_vs_demeaned": 0.12367809195229881,
+   "spearman_direct_vs_demeaned": 0.2846546163654092,
+   "sign_total_vs_demeaned": 0.56,
+   "spearman_total_vs_logprob": 0.11847746193654844,
+   "index": 17,
+   "category": "completion",
+   "input": "Roses are red, violets are",
+   "n_ablated": 200,
+   "n_last_pos": 61,
+   "n_tokens": 8
+  },
+  {
+   "direct": {
+    "spearman": 0.34465761644041104,
+    "pearson": 0.6061219734353073,
+    "sign": 0.585
+   },
+   "total": {
+    "spearman": 0.41082427060676524,
+    "pearson": 0.5764711708108938,
+    "sign": 0.66
+   },
+   "spearman_total_vs_demeaned": 0.41082427060676524,
+   "spearman_direct_vs_demeaned": 0.34465761644041104,
+   "sign_total_vs_demeaned": 0.66,
+   "spearman_total_vs_logprob": 0.4207470186754669,
+   "index": 18,
+   "category": "completion",
+   "input": "Monday, Tuesday, Wednesday,",
+   "n_ablated": 200,
+   "n_last_pos": 80,
+   "n_tokens": 6
+  },
+  {
+   "direct": {
+    "spearman": 0.22870021750543768,
+    "pearson": 0.557357213797401,
+    "sign": 0.565
+   },
+   "total": {
+    "spearman": 0.2564299107477687,
+    "pearson": 0.6498342203986212,
+    "sign": 0.61
+   },
+   "spearman_total_vs_demeaned": 0.2564299107477687,
+   "spearman_direct_vs_demeaned": 0.22870021750543768,
+   "sign_total_vs_demeaned": 0.61,
+   "spearman_total_vs_logprob": 0.27653641341033525,
+   "index": 19,
+   "category": "completion",
+   "input": "One, two, three, four,",
+   "n_ablated": 200,
+   "n_last_pos": 91,
+   "n_tokens": 8
+  },
+  {
+   "direct": {
+    "spearman": 0.3551683792094803,
+    "pearson": 0.4862380897481959,
+    "sign": 0.62
+   },
+   "total": {
+    "spearman": 0.3468326708167705,
+    "pearson": 0.3912034318633156,
+    "sign": 0.615
+   },
+   "spearman_total_vs_demeaned": 0.3468326708167705,
+   "spearman_direct_vs_demeaned": 0.3551683792094803,
+   "sign_total_vs_demeaned": 0.615,
+   "spearman_total_vs_logprob": 0.3617835445886147,
+   "index": 20,
+   "category": "completion",
+   "input": "January, February, March,",
+   "n_ablated": 200,
+   "n_last_pos": 97,
+   "n_tokens": 6
+  },
+  {
+   "direct": {
+    "spearman": 0.517838445961149,
+    "pearson": 0.7179252103005438,
+    "sign": 0.665
+   },
+   "total": {
+    "spearman": 0.5339083477086928,
+    "pearson": 0.7742618231008906,
+    "sign": 0.73
+   },
+   "spearman_total_vs_demeaned": 0.5339083477086928,
+   "spearman_direct_vs_demeaned": 0.517838445961149,
+   "sign_total_vs_demeaned": 0.73,
+   "spearman_total_vs_logprob": 0.3968964224105603,
+   "index": 21,
+   "category": "arithmetic",
+   "input": "2+2=",
+   "n_ablated": 200,
+   "n_last_pos": 160,
+   "n_tokens": 4
+  },
+  {
+   "direct": {
+    "spearman": 0.38953423835595896,
+    "pearson": 0.5969992044606585,
+    "sign": 0.63
+   },
+   "total": {
+    "spearman": 0.3045601140028501,
+    "pearson": 0.65823604901093,
+    "sign": 0.69
+   },
+   "spearman_total_vs_demeaned": 0.3045601140028501,
+   "spearman_direct_vs_demeaned": 0.38953423835595896,
+   "sign_total_vs_demeaned": 0.69,
+   "spearman_total_vs_logprob": 0.29302182554563866,
+   "index": 22,
+   "category": "arithmetic",
+   "input": "3+4=",
+   "n_ablated": 200,
+   "n_last_pos": 171,
+   "n_tokens": 4
+  },
+  {
+   "direct": {
+    "spearman": 0.478345458636466,
+    "pearson": 0.6642139719926353,
+    "sign": 0.69
+   },
+   "total": {
+    "spearman": 0.46999774994374865,
+    "pearson": 0.766329115173166,
+    "sign": 0.67
+   },
+   "spearman_total_vs_demeaned": 0.46999774994374865,
+   "spearman_direct_vs_demeaned": 0.478345458636466,
+   "sign_total_vs_demeaned": 0.67,
+   "spearman_total_vs_logprob": 0.4760219005475137,
+   "index": 23,
+   "category": "arithmetic",
+   "input": "5+3=",
+   "n_ablated": 200,
+   "n_last_pos": 168,
+   "n_tokens": 4
+  },
+  {
+   "direct": {
+    "spearman": 0.39200330008250217,
+    "pearson": 0.7106310002816499,
+    "sign": 0.61
+   },
+   "total": {
+    "spearman": 0.38670366759168984,
+    "pearson": 0.6360955916744386,
+    "sign": 0.685
+   },
+   "spearman_total_vs_demeaned": 0.38670366759168984,
+   "spearman_direct_vs_demeaned": 0.39200330008250217,
+   "sign_total_vs_demeaned": 0.685,
+   "spearman_total_vs_logprob": 0.4025890647266182,
+   "index": 24,
+   "category": "arithmetic",
+   "input": "9-3=",
+   "n_ablated": 200,
+   "n_last_pos": 178,
+   "n_tokens": 4
+  },
+  {
+   "direct": {
+    "spearman": 0.21612540313507841,
+    "pearson": 0.34766693544905786,
+    "sign": 0.565
+   },
+   "total": {
+    "spearman": 0.09767944198604966,
+    "pearson": 0.40414991723096605,
+    "sign": 0.53
+   },
+   "spearman_total_vs_demeaned": 0.09767944198604966,
+   "spearman_direct_vs_demeaned": 0.21612540313507841,
+   "sign_total_vs_demeaned": 0.53,
+   "spearman_total_vs_logprob": 0.2438685967149179,
+   "index": 25,
+   "category": "arithmetic",
+   "input": "6+7=1",
+   "n_ablated": 200,
+   "n_last_pos": 126,
+   "n_tokens": 5
+  },
+  {
+   "direct": {
+    "spearman": 0.48859971499287486,
+    "pearson": 0.7887154358815235,
+    "sign": 0.675
+   },
+   "total": {
+    "spearman": 0.4554383859596491,
+    "pearson": 0.701545376255972,
+    "sign": 0.71
+   },
+   "spearman_total_vs_demeaned": 0.4554383859596491,
+   "spearman_direct_vs_demeaned": 0.48859971499287486,
+   "sign_total_vs_demeaned": 0.71,
+   "spearman_total_vs_logprob": 0.2596189904747619,
+   "index": 26,
+   "category": "arithmetic",
+   "input": "1+1=",
+   "n_ablated": 200,
+   "n_last_pos": 166,
+   "n_tokens": 4
+  },
+  {
+   "direct": {
+    "spearman": 0.3634560864021601,
+    "pearson": 0.45695861627427214,
+    "sign": 0.595
+   },
+   "total": {
+    "spearman": 0.35324233105827657,
+    "pearson": 0.5098904427185336,
+    "sign": 0.66
+   },
+   "spearman_total_vs_demeaned": 0.35324233105827657,
+   "spearman_direct_vs_demeaned": 0.3634560864021601,
+   "sign_total_vs_demeaned": 0.66,
+   "spearman_total_vs_logprob": 0.24139353483837098,
+   "index": 27,
+   "category": "arithmetic",
+   "input": "1+2=3, 2+3=5, 3+4=",
+   "n_ablated": 200,
+   "n_last_pos": 149,
+   "n_tokens": 18
+  },
+  {
+   "direct": {
+    "spearman": 0.4081017025425636,
+    "pearson": 0.6284063252160563,
+    "sign": 0.665
+   },
+   "total": {
+    "spearman": 0.4033015825395635,
+    "pearson": 0.5882953361374853,
+    "sign": 0.675
+   },
+   "spearman_total_vs_demeaned": 0.4033015825395635,
+   "spearman_direct_vs_demeaned": 0.4081017025425636,
+   "sign_total_vs_demeaned": 0.675,
+   "spearman_total_vs_logprob": 0.4494337358433961,
+   "index": 28,
+   "category": "arithmetic",
+   "input": "12+5=",
+   "n_ablated": 200,
+   "n_last_pos": 169,
+   "n_tokens": 5
+  },
+  {
+   "direct": {
+    "spearman": 0.35185779644491116,
+    "pearson": 0.8195764889786922,
+    "sign": 0.615
+   },
+   "total": {
+    "spearman": 0.2948848721218031,
+    "pearson": 0.4880280026134443,
+    "sign": 0.615
+   },
+   "spearman_total_vs_demeaned": 0.2948848721218031,
+   "spearman_direct_vs_demeaned": 0.35185779644491116,
+   "sign_total_vs_demeaned": 0.615,
+   "spearman_total_vs_logprob": 0.2795784894622366,
+   "index": 29,
+   "category": "twohop",
+   "input": "Fact: the Eiffel Tower is in Paris. Fact: Paris is in France. The Eiffel Tower is in the country of",
+   "n_ablated": 200,
+   "n_last_pos": 128,
+   "n_tokens": 26
+  },
+  {
+   "direct": {
+    "spearman": 0.31805745143628594,
+    "pearson": 0.8194108744977368,
+    "sign": 0.645
+   },
+   "total": {
+    "spearman": 0.15770944273606843,
+    "pearson": 0.561690420490103,
+    "sign": 0.585
+   },
+   "spearman_total_vs_demeaned": 0.15770944273606843,
+   "spearman_direct_vs_demeaned": 0.31805745143628594,
+   "sign_total_vs_demeaned": 0.585,
+   "spearman_total_vs_logprob": 0.19350633765844147,
+   "index": 30,
+   "category": "twohop",
+   "input": "Fact: the capital of the country where the Colosseum stands is",
+   "n_ablated": 200,
+   "n_last_pos": 92,
+   "n_tokens": 14
+  },
+  {
+   "direct": {
+    "spearman": 0.45476936923423095,
+    "pearson": 0.6250759095703332,
+    "sign": 0.64
+   },
+   "total": {
+    "spearman": 0.2515397884947124,
+    "pearson": 0.15497809209786748,
+    "sign": 0.635
+   },
+   "spearman_total_vs_demeaned": 0.2515397884947124,
+   "spearman_direct_vs_demeaned": 0.45476936923423095,
+   "sign_total_vs_demeaned": 0.635,
+   "spearman_total_vs_logprob": 0.09279081977049428,
+   "index": 31,
+   "category": "twohop",
+   "input": "The currency used in the country whose capital is Tokyo is the Japanese",
+   "n_ablated": 200,
+   "n_last_pos": 139,
+   "n_tokens": 13
+  },
+  {
+   "direct": {
+    "spearman": 0.36684017100427513,
+    "pearson": 0.6778199767409454,
+    "sign": 0.62
+   },
+   "total": {
+    "spearman": 0.3984444611115278,
+    "pearson": 0.5036039566398653,
+    "sign": 0.665
+   },
+   "spearman_total_vs_demeaned": 0.3984444611115278,
+   "spearman_direct_vs_demeaned": 0.36684017100427513,
+   "sign_total_vs_demeaned": 0.665,
+   "spearman_total_vs_logprob": 0.35701042526063154,
+   "index": 32,
+   "category": "twohop",
+   "input": "Fact: the official language of the country whose capital is Madrid is",
+   "n_ablated": 200,
+   "n_last_pos": 119,
+   "n_tokens": 13
+  },
+  {
+   "direct": {
+    "spearman": 0.24607365184129604,
+    "pearson": 0.7440649637686578,
+    "sign": 0.575
+   },
+   "total": {
+    "spearman": 0.2248241206030151,
+    "pearson": 0.6123403989514833,
+    "sign": 0.595
+   },
+   "spearman_total_vs_demeaned": 0.2248241206030151,
+   "spearman_direct_vs_demeaned": 0.24607365184129604,
+   "sign_total_vs_demeaned": 0.595,
+   "spearman_total_vs_logprob": 0.20870321758043955,
+   "index": 33,
+   "category": "factual",
+   "input": "Fact: the capital of France is",
+   "n_ablated": 200,
+   "n_last_pos": 109,
+   "n_tokens": 7
+  },
+  {
+   "direct": {
+    "spearman": 0.3236600915022876,
+    "pearson": 0.6608699154082336,
+    "sign": 0.6
+   },
+   "total": {
+    "spearman": 0.3068461711542789,
+    "pearson": 0.4855546974313755,
+    "sign": 0.62
+   },
+   "spearman_total_vs_demeaned": 0.3068461711542789,
+   "spearman_direct_vs_demeaned": 0.3236600915022876,
+   "sign_total_vs_demeaned": 0.62,
+   "spearman_total_vs_logprob": 0.3015660391509788,
+   "index": 34,
+   "category": "factual",
+   "input": "Fact: the capital of Japan is",
+   "n_ablated": 200,
+   "n_last_pos": 109,
+   "n_tokens": 7
+  },
+  {
+   "direct": {
+    "spearman": 0.16070051751293785,
+    "pearson": 0.4411501651694348,
+    "sign": 0.58
+   },
+   "total": {
+    "spearman": 0.11198229955748895,
+    "pearson": 0.2881543908314857,
+    "sign": 0.53
+   },
+   "spearman_total_vs_demeaned": 0.11198229955748895,
+   "spearman_direct_vs_demeaned": 0.16070051751293785,
+   "sign_total_vs_demeaned": 0.53,
+   "spearman_total_vs_logprob": 0.04367809195229881,
+   "index": 35,
+   "category": "antonym",
+   "input": "Fact: the opposite of hot is",
+   "n_ablated": 200,
+   "n_last_pos": 94,
+   "n_tokens": 7
+  },
+  {
+   "direct": {
+    "spearman": 0.40311857796444917,
+    "pearson": 0.5704984917956081,
+    "sign": 0.61
+   },
+   "total": {
+    "spearman": 0.19848646216155405,
+    "pearson": 0.08740922763273516,
+    "sign": 0.615
+   },
+   "spearman_total_vs_demeaned": 0.19848646216155405,
+   "spearman_direct_vs_demeaned": 0.40311857796444917,
+   "sign_total_vs_demeaned": 0.615,
+   "spearman_total_vs_logprob": 0.2502812570314258,
+   "index": 36,
+   "category": "antonym",
+   "input": "hot -> cold, big -> small, happy ->",
+   "n_ablated": 200,
+   "n_last_pos": 70,
+   "n_tokens": 10
+  },
+  {
+   "direct": {
+    "spearman": 0.25604590114752873,
+    "pearson": 0.689678183220373,
+    "sign": 0.65
+   },
+   "total": {
+    "spearman": 0.3138408460211506,
+    "pearson": 0.4965369664558778,
+    "sign": 0.63
+   },
+   "spearman_total_vs_demeaned": 0.3138408460211506,
+   "spearman_direct_vs_demeaned": 0.25604590114752873,
+   "sign_total_vs_demeaned": 0.63,
+   "spearman_total_vs_logprob": 0.17871446786169654,
+   "index": 37,
+   "category": "antonym",
+   "input": "The opposite of \"hot\" is \"",
+   "n_ablated": 200,
+   "n_last_pos": 109,
+   "n_tokens": 8
+  },
+  {
+   "direct": {
+    "spearman": 0.4585764644116103,
+    "pearson": 0.7272223414567698,
+    "sign": 0.64
+   },
+   "total": {
+    "spearman": 0.37859146478661965,
+    "pearson": 0.3313047032830326,
+    "sign": 0.63
+   },
+   "spearman_total_vs_demeaned": 0.37859146478661965,
+   "spearman_direct_vs_demeaned": 0.4585764644116103,
+   "sign_total_vs_demeaned": 0.63,
+   "spearman_total_vs_logprob": 0.30764269106727665,
+   "index": 38,
+   "category": "antonym",
+   "input": "The opposite of \"happy\" is \"",
+   "n_ablated": 200,
+   "n_last_pos": 99,
+   "n_tokens": 8
+  },
+  {
+   "direct": {
+    "spearman": 0.3564839120978025,
+    "pearson": 0.5487635343468155,
+    "sign": 0.66
+   },
+   "total": {
+    "spearman": 0.2824660616515413,
+    "pearson": 0.3671320587311983,
+    "sign": 0.715
+   },
+   "spearman_total_vs_demeaned": 0.2824660616515413,
+   "spearman_direct_vs_demeaned": 0.3564839120978025,
+   "sign_total_vs_demeaned": 0.715,
+   "spearman_total_vs_logprob": 0.21252081302032555,
+   "index": 39,
+   "category": "multilingual",
+   "input": "English: cat. French: chat. English: dog. French:",
+   "n_ablated": 200,
+   "n_last_pos": 91,
+   "n_tokens": 14
+  },
+  {
+   "direct": {
+    "spearman": 0.31806045151128776,
+    "pearson": 0.4733744181420045,
+    "sign": 0.585
+   },
+   "total": {
+    "spearman": 0.25904447611190284,
+    "pearson": 0.24040796389201197,
+    "sign": 0.6
+   },
+   "spearman_total_vs_demeaned": 0.25904447611190284,
+   "spearman_direct_vs_demeaned": 0.31806045151128776,
+   "sign_total_vs_demeaned": 0.6,
+   "spearman_total_vs_logprob": 0.20418810470261758,
+   "index": 40,
+   "category": "multilingual",
+   "input": "English: dog. French: chien. English: water. French:",
+   "n_ablated": 200,
+   "n_last_pos": 86,
+   "n_tokens": 14
+  },
+  {
+   "direct": {
+    "spearman": 0.35605040126003157,
+    "pearson": 0.6081318290583666,
+    "sign": 0.63
+   },
+   "total": {
+    "spearman": 0.2250686267156679,
+    "pearson": 0.3616301214138552,
+    "sign": 0.68
+   },
+   "spearman_total_vs_demeaned": 0.2250686267156679,
+   "spearman_direct_vs_demeaned": 0.35605040126003157,
+   "sign_total_vs_demeaned": 0.68,
+   "spearman_total_vs_logprob": 0.18255156378909476,
+   "index": 41,
+   "category": "multilingual",
+   "input": "English: cat -> French: chat\nEnglish: dog -> French:",
+   "n_ablated": 200,
+   "n_last_pos": 103,
+   "n_tokens": 14
+  }
+ ],
+ "pooled": {
+  "direct": {
+   "spearman": 0.33963844599827736,
+   "pearson": 0.604042428553517,
+   "sign": 0.615192284795809
+  },
+  "total": {
+   "spearman": 0.2766844689358425,
+   "pearson": 0.41662005418909714,
+   "sign": 0.6293606381712109
+  },
+  "spearman_total_vs_demeaned": 0.2766844689358425,
+  "spearman_direct_vs_demeaned": 0.33963844599827736,
+  "sign_total_vs_demeaned": 0.6293606381712109,
+  "spearman_total_vs_logprob": 0.2369681990176089,
+  "n": 8400,
+  "frac_last_pos": 0.5583333333333333
+ },
+ "top_k": 200,
+ "bands_relative_depth": {
+  "early": {
+   "n": 3451,
+   "direct": {
+    "spearman": 0.06626871126789935,
+    "pearson": 0.09013620604278033,
+    "sign": 0.5357867284844973
+   },
+   "total": {
+    "spearman": 0.10421846605154925,
+    "pearson": 0.13249828991013993,
+    "sign": 0.5499855114459576
+   },
+   "spearman_total_vs_demeaned": 0.10421846605154925,
+   "spearman_direct_vs_demeaned": 0.06626871126789935,
+   "sign_total_vs_demeaned": 0.5499855114459576,
+   "spearman_total_vs_logprob": 0.06403199268940074,
+   "median_abs_pred_over_measured": 8.073304603314963
+  },
+  "mid": {
+   "n": 1447,
+   "direct": {
+    "spearman": -0.003347348422922983,
+    "pearson": -0.006249001100596091,
+    "sign": 0.5369730476848652
+   },
+   "total": {
+    "spearman": 0.1196922121812996,
+    "pearson": 0.1417310795346065,
+    "sign": 0.5749827228749136
+   },
+   "spearman_total_vs_demeaned": 0.1196922121812996,
+   "spearman_direct_vs_demeaned": -0.003347348422922983,
+   "sign_total_vs_demeaned": 0.5749827228749136,
+   "spearman_total_vs_logprob": 0.1068882904762986,
+   "median_abs_pred_over_measured": 5.096092644504953
+  },
+  "late": {
+   "n": 3502,
+   "direct": {
+    "spearman": 0.49754156107115854,
+    "pearson": 0.651499317355608,
+    "sign": 0.7257926306769494
+   },
+   "total": {
+    "spearman": 0.47359980119366346,
+    "pearson": 0.666246900106662,
+    "sign": 0.7300771208226221
+   },
+   "spearman_total_vs_demeaned": 0.47359980119366346,
+   "spearman_direct_vs_demeaned": 0.49754156107115854,
+   "sign_total_vs_demeaned": 0.7300771208226221,
+   "spearman_total_vs_logprob": 0.4283795254972349,
+   "median_abs_pred_over_measured": 2.545490533562823
+  }
+ },
+ "by_mixer_type_of_feature_layer": {
+  "gdn": {
+   "n": 6021,
+   "direct": {
+    "spearman": 0.2540596110270609,
+    "pearson": 0.33693003892120393,
+    "sign": 0.5928571428571429
+   },
+   "total": {
+    "spearman": 0.22515677486398913,
+    "pearson": 0.23987182466885268,
+    "sign": 0.6071428571428571
+   },
+   "spearman_total_vs_demeaned": 0.22515677486398913,
+   "spearman_direct_vs_demeaned": 0.2540596110270609,
+   "sign_total_vs_demeaned": 0.6071428571428571,
+   "spearman_total_vs_logprob": 0.19836770917593596
+  },
+  "attn": {
+   "n": 2379,
+   "direct": {
+    "spearman": 0.501915741293256,
+    "pearson": 0.7612385843194148,
+    "sign": 0.6717108028583438
+   },
+   "total": {
+    "spearman": 0.3990386120477694,
+    "pearson": 0.6840879590196244,
+    "sign": 0.6855821773854561
+   },
+   "spearman_total_vs_demeaned": 0.3990386120477694,
+   "spearman_direct_vs_demeaned": 0.501915741293256,
+   "sign_total_vs_demeaned": 0.6855821773854561,
+   "spearman_total_vs_logprob": 0.32934024036552595
+  }
+ },
+ "per_layer": {
+  "0": {
+   "n": 791,
+   "spearman_total": 0.09574482684710084
+  },
+  "1": {
+   "n": 548,
+   "spearman_total": 0.06335608334851874
+  },
+  "2": {
+   "n": 620,
+   "spearman_total": 0.14159345015247515
+  },
+  "3": {
+   "n": 501,
+   "spearman_total": 0.09377245508982036
+  },
+  "4": {
+   "n": 417,
+   "spearman_total": 0.10533415372964787
+  },
+  "5": {
+   "n": 265,
+   "spearman_total": 0.14086395233366436
+  },
+  "6": {
+   "n": 234,
+   "spearman_total": 0.11826527960214384
+  },
+  "7": {
+   "n": 75,
+   "spearman_total": 0.16671408250355618
+  },
+  "8": {
+   "n": 71,
+   "spearman_total": 0.2957411133467471
+  },
+  "9": {
+   "n": 29,
+   "spearman_total": 0.405911330049261
+  },
+  "10": {
+   "n": 65,
+   "spearman_total": 0.006861888111888112
+  },
+  "11": {
+   "n": 104,
+   "spearman_total": 0.22542409047263415
+  },
+  "12": {
+   "n": 76,
+   "spearman_total": 0.21036226930963772
+  },
+  "13": {
+   "n": 160,
+   "spearman_total": 0.0070432438767139335
+  },
+  "14": {
+   "n": 501,
+   "spearman_total": 0.0923211107665148
+  },
+  "15": {
+   "n": 441,
+   "spearman_total": 0.05320449858264985
+  },
+  "16": {
+   "n": 362,
+   "spearman_total": 0.17519899735159258
+  },
+  "17": {
+   "n": 314,
+   "spearman_total": 0.17004344156416762
+  },
+  "18": {
+   "n": 346,
+   "spearman_total": 0.3268031806754916
+  },
+  "19": {
+   "n": 396,
+   "spearman_total": 0.32316694348387753
+  },
+  "20": {
+   "n": 367,
+   "spearman_total": 0.4936371263602129
+  },
+  "21": {
+   "n": 363,
+   "spearman_total": 0.6006028125566046
+  },
+  "22": {
+   "n": 492,
+   "spearman_total": 0.5027803183267247
+  },
+  "23": {
+   "n": 862,
+   "spearman_total": 0.652218901322168
+  }
+ }
+}

@@ -190,7 +190,8 @@ def run_qwen35(a):
             A_a = QP.variant_adjacency(rm, ctx, QP.PathMaskBackend(diag_gdn=True, diag_attn=False), lv)
             res = _dev_try(sink_path_split, g, A_g, A_a)
             # cross-check variant (a) against the stored exact split of runs/qwen35
-            ref_p = ROOT / "runs" / ("np/qwen35" if a.no_prefix else "qwen35") / "prompts" / f"p{i:02d}" / "summary.json"
+            ref_dir = ("np/" + a.out_tag[3:] if (a.out_tag or "").startswith("np_") else "np/qwen35") if a.no_prefix else "qwen35"
+            ref_p = ROOT / "runs" / ref_dir / "prompts" / f"p{i:02d}" / "summary.json"
             if ref_p.exists():
                 ref = json.load(open(ref_p)).get("exact_paths", {}).get("cross_split")
                 if ref:
@@ -275,7 +276,7 @@ def aggregate(a):
         rows = [json.load(open(p)) for p in sorted(d.glob("p*.json"))]
         if rows:
             models[m] = rows
-    n_layers = {m: ({"gdn": 18, "attn": 6} if m.endswith("qwen35") else {"gdn": 0, "attn": 28}) for m in models}
+    n_layers = {m: ({"gdn": 18, "attn": 6} if "qwen35" in m else {"gdn": 0, "attn": 28}) for m in models}
     groups = {"all": lambda r: True,
               "induction+twohop": lambda r: r["category"] in ("induction", "twohop"),
               "induction": lambda r: r["category"] == "induction",
@@ -283,7 +284,7 @@ def aggregate(a):
     summary = {"definition": __doc__.split("\n\n")[1].strip(), "far_means_distance_ge": 4, "models": {}}
     for m, rows in models.items():
         md = {"n_prompts": len(rows)}
-        if not m.endswith("qwen35"):
+        if "qwen35" not in m:
             md["n_prompts_qwen3_correct"] = sum(bool(r.get("qwen3_correct")) for r in rows)
         for gname, f in groups.items():
             rs = [r for r in rows if f(r)]

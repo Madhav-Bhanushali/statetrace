@@ -333,6 +333,50 @@ def fig_long(t, theme):
                  fontsize=11, fontweight="bold", color=t["ink"])
     _save(fig, "fig_f_long_context", theme)
 
+def fig_route(t, theme):
+    """Attribution vs necessity: the needle's attributed influence by route, next to top-1 survival when the route is cut."""
+    sp, rp = ROOT / "results" / "long" / "summary.json", ROOT / "results" / "route_ablation" / "qwen35.json"
+    if not (sp.exists() and rp.exists()):
+        return
+    by = json.load(open(sp)).get("qwen35", {}).get("by", {})
+    ra = json.load(open(rp))["summary"]["by"]
+    fams = [("retrieval", "Retrieval"), ("induction", "Copying"), ("two_hop", "Two-hop")]
+    if any(f"{f}/gap_all" not in by or f"{f}/gap_all" not in ra for f, _ in fams):
+        return
+    x, w = np.arange(len(fams)), 0.36
+    fig, axes = plt.subplots(1, 2, figsize=(9.6, 3.5))
+    share = {k: [] for k in ("gdn", "attn")}
+    for f, _ in fams:
+        r = by[f"{f}/gap_all"]
+        tot = r["needle_gdn_only"] + r["needle_attn_only"] + r["needle_mixed"]
+        share["gdn"].append(100 * r["needle_gdn_only"] / tot)
+        share["attn"].append(100 * r["needle_attn_only"] / tot)
+    surv = {"gdn": [100 * ra[f"{f}/gap_all"]["gdn_top1"] for f, _ in fams],
+            "attn": [100 * ra[f"{f}/gap_all"]["attn_top1"] for f, _ in fams]}
+    panels = ((axes[0], share, "What the graph shows", "share of the needle's influence (%)",
+               ("on recurrent-only paths", "on attention-only paths")),
+              (axes[1], surv, "What the model needs", "answer still correct (%)",
+               ("after cutting the recurrent route", "after cutting the attention route")))
+    for ax, d, title, ylab, labs in panels:
+        for i, (k, col) in enumerate((("gdn", t["gdn"]), ("attn", t["attn"]))):
+            bars = ax.bar(x + (i - 0.5) * w, d[k], w * 0.94, color=col, label=labs[i], zorder=3)
+            for b, v in zip(bars, d[k]):
+                ax.text(b.get_x() + b.get_width() / 2, v + 2, f"{v:.0f}", ha="center", va="bottom", fontsize=8.5,
+                        color=t["ink2"])
+        ax.set_xticks(x, [n for _, n in fams])
+        ax.set_ylim(0, 118)
+        ax.set_yticks([0, 25, 50, 75, 100])
+        ax.set_ylabel(ylab)
+        ax.set_title(title, fontsize=10)
+        ax.yaxis.grid(True)
+        ax.set_axisbelow(True)
+        ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.13), ncol=1, fontsize=8.5, frameon=False)
+    fig.suptitle("Recurrent paths carry more of the influence, but the model only needs attention", x=0.065, y=0.99,
+                 ha="left", fontsize=11, fontweight="bold", color=t["ink"])
+    fig.tight_layout(rect=(0, 0, 1, 0.94))
+    _save(fig, "fig_g_route_cuts", theme)
+
+
 def main():
     for theme, t in THEMES.items():
         _style(t)
@@ -342,6 +386,7 @@ def main():
         fig_maps(t, theme)
         fig_layers(t, theme)
         fig_long(t, theme)
+        fig_route(t, theme)
     print("wrote", sorted(p.name for p in OUT.glob("fig_*")))
 
 
