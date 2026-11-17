@@ -55,7 +55,7 @@ def rm35():
     from statetrace.replacement import ReplacementModel
 
     rm, kind = None, "toy-random"
-    if CKPT.is_dir() and os.environ.get("STATETRACE_TEST_TOY") != "1":
+    if any(CKPT.glob("layer_*.safetensors")) and os.environ.get("STATETRACE_TEST_TOY") != "1":
         try:
             rm = ReplacementModel.from_pretrained(Q35, CKPT, dtype=torch.float32)
             kind = "qwen35_plt16k_k48/ckpt_000399M"
