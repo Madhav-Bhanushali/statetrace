@@ -63,11 +63,14 @@ The dictionary has the same size as the 0.8B one for a residual stream twice as 
 ## Citation
 
 ```bibtex
-@misc{statetrace2026,
-  author = {Madhav Bhanushali},
-  title  = {statetrace: Exact Circuit Tracing for Hybrid Linear-Attention Language Models},
-  year   = {2026},
-  url    = {https://github.com/Madhav-Bhanushali/statetrace}
+@misc{bhanushali2026statetrace,
+  author    = {Madhav Bhanushali},
+  title     = {Circuit Tracing Through Recurrent State: Exact Attribution Graphs for Hybrid Linear-Attention Language Models},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24715992},
+  url       = {https://doi.org/10.5281/zenodo.24715992},
+  note      = {Code: https://github.com/Madhav-Bhanushali/statetrace}
 }
 ```
 

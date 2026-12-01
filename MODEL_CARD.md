@@ -102,10 +102,14 @@ Attribution graphs built with these transcoders on 42 short prompts have a mean 
 ## Citation
 
 ```bibtex
-@software{statetrace2026,
-  title  = {statetrace: circuit tracing for hybrid linear-attention language models},
-  year   = {2026},
-  url    = {https://github.com/Madhav-Bhanushali/statetrace}
+@misc{bhanushali2026statetrace,
+  author    = {Madhav Bhanushali},
+  title     = {Circuit Tracing Through Recurrent State: Exact Attribution Graphs for Hybrid Linear-Attention Language Models},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24715992},
+  url       = {https://doi.org/10.5281/zenodo.24715992},
+  note      = {Code: https://github.com/Madhav-Bhanushali/statetrace}
 }
 ```
 

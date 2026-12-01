@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/Madhav-Bhanushali/statetrace"
 url: "https://huggingface.co/Fealtyy/statetrace-qwen3.5-0.8b-transcoders"
 license: Apache-2.0
+doi: "10.5281/zenodo.24715992"
 version: 0.0.1
 date-released: 2026-11-16
 keywords:
@@ -18,3 +19,15 @@ keywords:
   - transcoders
   - linear attention
   - Gated DeltaNet
+preferred-citation:
+  type: article
+  title: "Circuit Tracing Through Recurrent State: Exact Attribution Graphs for Hybrid Linear-Attention Language Models"
+  authors:
+    - family-names: Bhanushali
+      given-names: Madhav
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.24715992"
+  url: "https://doi.org/10.5281/zenodo.24715992"
+  repository-code: "https://github.com/Madhav-Bhanushali/statetrace"

@@ -1,0 +1,27 @@
+{
+  "title": "statetrace: Exact Circuit Tracing for Hybrid Linear-Attention Language Models",
+  "upload_type": "software",
+  "description": "Code, transcoder training and experiments for the paper \"Circuit Tracing Through Recurrent State: Exact Attribution Graphs for Hybrid Linear-Attention Language Models\". statetrace builds exact attribution graphs for hybrid models that interleave Gated DeltaNet layers with softmax attention, such as Qwen3.5.",
+  "creators": [
+    { "name": "Bhanushali, Madhav" }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "interpretability",
+    "mechanistic interpretability",
+    "circuit tracing",
+    "attribution graphs",
+    "transcoders",
+    "linear attention",
+    "Gated DeltaNet",
+    "Qwen3.5"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24715992",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}

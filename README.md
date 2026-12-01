@@ -3,6 +3,7 @@
 **See inside hybrid language models.** statetrace builds exact attribution graphs (circuit tracing) for models that mix recurrent linear-attention layers with a few attention layers, such as Qwen3.5. Until now this only worked for pure-attention transformers.
 
 [![Paper](https://img.shields.io/badge/paper-PDF-b31b1b)](paper/main.pdf)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24715992.svg)](https://doi.org/10.5281/zenodo.24715992)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776ab)](pyproject.toml)
 
@@ -112,11 +113,14 @@ tests/            exactness, linearity, agreement with circuit-tracer
 ## Citation
 
 ```bibtex
-@misc{statetrace2026,
-  author = {Madhav Bhanushali},
-  title  = {statetrace: Exact Circuit Tracing for Hybrid Linear-Attention Language Models},
-  year   = {2026},
-  url    = {https://github.com/Madhav-Bhanushali/statetrace}
+@misc{bhanushali2026statetrace,
+  author    = {Madhav Bhanushali},
+  title     = {Circuit Tracing Through Recurrent State: Exact Attribution Graphs for Hybrid Linear-Attention Language Models},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24715992},
+  url       = {https://doi.org/10.5281/zenodo.24715992},
+  note      = {Code: https://github.com/Madhav-Bhanushali/statetrace}
 }
 ```
 
